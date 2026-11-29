@@ -1,7 +1,7 @@
 Klas Krüger hat vor der Eheschließung eine detailierte Aufstellung seines Vermögens gemacht.
 
 Gesamt Anfangsvermögen 20.11.1992 780.000 DM
-Dazhu kommen Lebensversichtungen 86.400 DM
+Dazu kommen Lebensversicherungen 88.854 DM
 
 
 
@@ -22,4 +22,4 @@ Gesamtsaldo der Mutter am 30.11.1998 Sparkasse 70272 DM
 Zusätzlich S. Renten Saldo 49.587 DM
 
 Erbe von der Schester Gundula Krüger, gestorben zwischen dem 05.05.2009 und dem 10.05.2009
-Noch keine Information was vererbt wurde.
+Vererbt wurden 85.500 Euro. (mögliche Werte 35.500 / 85.500 / 89.000 -> erbschaft_klas_von_gundula.txt)
