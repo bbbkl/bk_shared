@@ -76,16 +76,25 @@ Die Buchungen ab 2010 in der CSV sind nicht zuverlaessig.
      Die Steuerruecklage von 8.430 EUR ist genau dreimal 2.810 EUR. Die
      beiden anderen bekamen je 2.810 EUR, das dritte Drittel blieb
      vermutlich bei Klas.
-     Das passt zu drei Erbanteilen: Klas und zwei weitere. Kolkmeyer und
-     Delaneau koennten Nichten sein, die fuer ein verstorbenes Geschwister
-     nachruecken. Belegt ist das nicht.
+     Das passt zu drei Erbanteilen: Klas und zwei weitere.
+     KORREKTUR 22.11.2026: Laut Erbschein der Mutter (else_krueger.
+     erbschein.pdf) sind Birgit Kolkmeyer geb. Krueger und Anna-Katharina
+     Delaneau geb. Krueger SCHWESTERN von Klas (Dorsten bzw. Paris). Die
+     drei Geschwister erbten also wohl je 1/3 nach Gundula.
 
   c) "HAUSANTEIL HL"
-     HL ist das Kennzeichen fuer Luebeck. Dort starb 1998 die Mutter, und
-     Gundula hat vermutlich dort gelebt. 50.000 EUR ein halbes Jahr nach
-     ihrem Tod sprechen fuer Klas' Anteil am Verkauf ihres Hauses oder
-     ihrer Wohnung.
-     Das ist eine gut begruendete Vermutung, aber kein Beleg.
+     KORREKTUR 22.11.2026: Gundula lebte in HAMBURG (Erbschein 1998:
+     Viewenburger Weg 8; Sterbeurkunde Standesamt Hamburg-Eimsbuettel,
+     Tod 10.05.2009). HL = Luebeck. Klas besass nach seiner Aufstellung
+     1991 SELBST 3/8 am Haus Luebeck (161.300 DM, Teil seines Anfangs-
+     vermoegens). Wahrscheinlicher ist daher: Die 50.000 EUR waren Klas'
+     Erloes aus SEINEM EIGENEN Anteil am Haus Luebeck. Dann sind sie KEIN
+     Erbe von Gundula und duerfen nicht zusaetzlich angesetzt werden
+     (Doppelzaehlung). Nur falls Gundula ebenfalls einen Anteil hatte,
+     koennte ein Teil vererbt sein. Klaeren: Grundbuch Luebeck,
+     Kaufvertrag 2009, Eigentuemer. Nachlassgericht fuer Gundula
+     vermutlich AG HAMBURG, nicht Luebeck.
+     Fuer die Rechnung vorsichtig: 35.500 EUR (ohne HL).
 
 
 -------------------------------------------------------------------------------

@@ -1,7 +1,30 @@
 ===============================================================================
 GROBE BERECHNUNG ZUGEWINNAUSGLEICH + KLEINER PFLICHTTEIL
-Stand 21.11.2026, abends (inkl. comdirect-Auswertung und "Ackerglueck")
+Stand 22.11.2026 (inkl. Originale der Aufstellungen 1991/92 und neue
+Unterlagen, siehe auswertung_neue_unterlagen.20261122.txt)
 ===============================================================================
+
+UPDATE 22.11.2026 - NEUE UNTERLAGEN
+  - Spanne praktisch unveraendert. Planungswert Szenario A (§ 1380:
+    67.000, Gundula 35.500): ca. 376.000 EUR ohne, ca. 289.000 EUR mit
+    latenter Steuer.
+  - HAUS GIFHORN BELEGT: Verkauft fuer 595.000 DM (in DM, also vor 2002).
+    3/4 = 446.250 DM - Klas' Schaetzung 450.000 DM ist bestaetigt
+    (Wirkung ca. +1.600 EUR). Das bisher groesste Risiko (bis ca.
+    +186.000 EUR) ist damit weitgehend entschaerft. Noch noetig: der
+    Kaufvertrag (Datum, Verkaeufer, Anteile).
+  - Die Aufstellungen sind NICHT von Hille unterschrieben und auf Januar
+    1991 datiert: § 1377 Abs. 1 BGB greift nicht.
+  - "Hausanteil HL" ist vermutlich Klas' eigener Anteil am Haus Luebeck,
+    kein Erbe von Gundula -> vorsichtig mit 35.500 EUR rechnen.
+  - Hoeven-Erbe lag VOR der Ehe (in Hilles Aufstellung 1991 enthalten):
+    keine Wirkung. Schenkungen Hilles 2022: 30.000 statt 24.000 EUR.
+  - Treuhand Fabian: schriftliche Notiz von Klas vom 31.01.2019 liegt vor.
+  - Die Tabellen unten sind mit dem aktualisierten Skript nur um wenige
+    tausend Euro verschoben; massgeblich ist die Ausgabe von
+    berechnung_grob.py.
+
+  (Bisheriger Stand 21.11.2026:)
 
 KURZ GESAGT
 Die Forderung (Zugewinnausgleich + kleiner Pflichtteil) liegt nach
@@ -74,8 +97,8 @@ Rechenskript: berechnung_grob.py (Werte dort anpassen und neu rechnen).
   Endvermoegen Hille           | ca. 400.000 EUR inkl. | Bernd, 21.11.2026
                                | Uferstrasse           |
   -----------------------------+-----------------------+------------------------
-  Schenkungen Hilles (10 J.)   | 24.000 EUR (07/2022)  | zugewinnausgleich_kto_
-                               |                       | comdirect.txt, Abschn. 5
+  Schenkungen Hilles (10 J.)   | 30.000 EUR (05/2022,  | 20220530.hille_
+                               | ausgezahlt 07/2022)   | endvermoegen.pdf
   Schenkungen Klas (10 J.)     | nicht angesetzt       | dito (Merle, Huettner:
                                |                       | Anstand/sittl. Pflicht)
   -----------------------------+-----------------------+------------------------
@@ -192,7 +215,23 @@ Rechenskript: berechnung_grob.py (Werte dort anpassen und neu rechnen).
   - KLEINER POSTEN. Vom Anwalt mitnehmen lassen, nicht von sich aus
     verfolgen. Nicht im Skript.
 
-  WICHTIGER: GEMEINSAMES KONTO AM STICHTAG
+  WICHTIGER: GEMEINSAMES KONTO AM STICHTAG - GEKLAERT 22.11.2026
+  - Saldenbestaetigung LzO (30.09.2026, nachlass\saldenbestaetigung\
+    lzo_saldenbestaetigung.pdf): DE08 2805 0100 0011 1360 90, Inhaber
+    KLAS UND HILLE KRUEGER, Sichteinlage, Saldo 05.02.2026 6.577,54 EUR.
+  - Klas' Haelfte 3.288,77 EUR steht BEREITS im Nachlassverzeichnis
+    ("50% LZO Konto"). Nichts nachzutragen; keine weitere Wirkung.
+  - Die Konten ...4587150725 ("Hauszinsen") und ...4587351323
+    ("Enkelfuehrerscheine") erhielten von 08/2010 bis 02/2019 Dauer-
+    auftraege. Ab 03/2019 lief beides als "Fortsetzung ... weiter" bzw.
+    "nachf." ueber Klas' comdirect-Tagesgeld. Die beiden LzO-Konten wurden
+    also vermutlich Anfang 2019 aufgeloest. Bei der LzO bestaetigen
+    lassen (lzo_anfrage.txt).
+  - FOLGE FUER VERTRAG 03 / VERGLEICH: Das dort genannte Zahlungskonto
+    ...1136090 ist ein GEMEINSCHAFTSKONTO, nicht Hilles Einzelkonto.
+    Eine Abfindung darauf faellt wirtschaftlich zur Haelfte an Klas'
+    Erben. Im Vergleich ein Konto nur von Hille bzw. ihren Erben angeben.
+  (Alter Text, ueberholt:)
   - Gilt die Haelfte-Vermutung, gehoert die HAELFTE DES GUTHABENS am
     05.02.2026 zu Klas' Nachlass und Endvermoegen, die andere Haelfte zu
     Hille.
@@ -303,18 +342,16 @@ Rechenskript: berechnung_grob.py (Werte dort anpassen und neu rechnen).
 
   Rang | Punkt                        | Wirkung (grob)      | Was zu tun ist
   -----+------------------------------+---------------------+-------------------
-   1   | BEWEISKRAFT DER AUFSTELLUNG  | ca. 350.000 EUR     | Original suchen:
-       | VON 1992                     | (alles oder nichts) | Datum, wer hat
-       |                              |                     | unterschrieben?
-       |                              |                     | Mit Hilles
-       |                              |                     | Unterschrift gilt
-       |                              |                     | sie als richtig
-       |                              |                     | (§ 1377 Abs. 1).
-       |                              |                     | Stuetzen:
-       |                              |                     | Grundakte Gifhorn,
-       |                              |                     | Vermoegensteuer
-       |                              |                     | 1992/93, Depot
-       |                              |                     | 2001 (467.750 DM)
+   1   | BEWEISKRAFT DER AUFSTELLUNG  | ca. 350.000 EUR     | ERLEDIGT: Original
+       | VON 1992 - HAUS GIFHORN      | insgesamt; Gifhorn  | liegt vor (Jan.
+       | WEITGEHEND BELEGT            | jetzt durch         | 1991, nur Klas).
+       | (Verkauf 595.000 DM)         | Verkaufspreis       | Gifhorn: Verkauf
+       |                              | gestuetzt           | 595.000 DM.
+       |                              |                     | Noch: Kaufvertrag;
+       |                              |                     | Geldvermoegen 1989
+       |                              |                     | auf 1992 fort-
+       |                              |                     | schreiben (ESt-
+       |                              |                     | Bescheide 1992/93)
   -----+------------------------------+---------------------+-------------------
    2   | LATENTE STEUER (FISHER)      | ca. -88.000 EUR     | Einstandskurse je
        |                              | bei 200.000 EUR     | Position zum
@@ -339,10 +376,11 @@ Rechenskript: berechnung_grob.py (Werte dort anpassen und neu rechnen).
        |                              |                     | Oldenburg; Datum
        |                              |                     | der Aufstellung
   -----+------------------------------+---------------------+-------------------
-   5   | ERBE GUNDULA BELEGEN         | ca. -33.000 EUR     | Nachlassakte
-       |                              | (hoch statt         | Luebeck; LzO-
-       |                              | niedrig)            | Auszuege 2009/10;
-       |                              |                     | Kolkmeyer/Delaneau
+   5   | ERBE GUNDULA BELEGEN         | ca. -22.000 EUR     | Nachlassakte
+       | ("Hausanteil HL" vermutlich  | (85.500 statt       | vermutlich AG
+       | Klas' eigener Luebeck-Anteil)| 35.500), nur wenn   | HAMBURG; Grundbuch
+       |                              | HL wirklich Erbe    | Luebeck; LzO-
+       |                              |                     | Auszuege 2009/10
   -----+------------------------------+---------------------+-------------------
    6   | LEBENSVERSICHERUNGEN 1992    | je 10.000 DM        | Policen; Rueck-
        |                              | weniger: ca.        | kaufswert 1992
@@ -373,11 +411,12 @@ Rechenskript: berechnung_grob.py (Werte dort anpassen und neu rechnen).
   -----+------------------------------+---------------------+-------------------
   11   | GENAUE KAUFKRAFTFAKTOREN     | einige tausend EUR  | Notarin (VPI)
   -----+------------------------------+---------------------+-------------------
-  12   | GEMEINSAMES LZO-KONTO AM     | je 10.000 EUR Klas' | LzO-Auszuege;
-       | STICHTAG (Klas' Haelfte im   | Haelfte ca. +5.600  | Nachlassverzeich-
-       | Nachlass?)                   | (unguenstig, aber   | nis pruefen und
-       |                              | fuer Vollstaendig-  | ggf. ergaenzen
-       |                              | keit noetig)        |
+  12   | GEMEINSAMES LZO-KONTO AM     | ERLEDIGT: Saldo     | Saldenbestaetigung
+       | STICHTAG                     | 6.577,54 EUR, Klas' | liegt vor. Offen:
+       |                              | Haelfte 3.288,77    | Aufloesung der
+       |                              | steht im Nachlass-  | Konten ...7150725
+       |                              | verzeichnis         | und ...7351323
+       |                              |                     | (vermutl. 2019)
   -----+------------------------------+---------------------+-------------------
   13   | RENOVIERUNG UFERSTRASSE      | ca. -1.400 bis      | Anne: Rechnungen,
        | (§ 1380), Meyerdierks        | -8.000 (nur A)      | Konto; Meyerdierks

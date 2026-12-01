@@ -88,8 +88,13 @@ TEIL A - SACHVERHALT
     gemeinsamen Konto Hille/Klas). Daneben Immobilien-
     fonds SD Plaza (ca. 1/3 von 50.000) und Agrargrundstueck Hoeven (vom
     Vater geerbt, Zeitpunkt offen).
-  - Gemeinsame LzO-Konten Hille/Klas (...1136090, ...4587351323): Stand am
-    05.02.2026 und ob Klas' Haelfte im Nachlassverzeichnis steht, offen.
+  - LzO-Konto DE08 2805 0100 0011 1360 90: Gemeinschaftskonto Klas und
+    Hille (Saldenbestaetigung 30.09.2026), Saldo 05.02.2026 6.577,54 EUR;
+    Klas' Haelfte 3.288,77 EUR steht im Nachlassverzeichnis. Dasselbe
+    Konto ist in Vertrag 03 als Zahlungskonto "Kontoinhaber: Hille
+    Krueger" angegeben. Zwei weitere LzO-Konten (...4587150725 Klas,
+    ...4587351323 Hille u. Klas) erhielten bis 02/2019 Dauerauftraege,
+    danach nicht mehr - vermutlich aufgeloest.
   - Postweg: in den 90er-Jahren an Anne und Jan ueberschrieben, Datum
     offen (vor oder nach 20.11.1992?).
   - Kauf Uferstrasse 12/2004: ca. 222.500 EUR ueber Klas' comdirect-Konto,
@@ -103,19 +108,28 @@ TEIL A - SACHVERHALT
   - 04.03.2015: je 49.478,20 EUR an Bernd und Fabian ("vorweggenommenes
     Erbe"), 30.000 EUR an Fabian ("Spritze fuer Hauserwerb").
   - 10.09.2018: +100.000 EUR von Fabian; 05.09.2023: -166.111,34 EUR an
-    Fabian ("Rueckzahlung") - nach Angabe Treuhandanlage im Fisher-Depot,
-    keine schriftliche Abrede.
+    Fabian ("Rueckzahlung") - Treuhandanlage im Fisher-Depot; schriftliche
+    Notiz von Klas vom 31.01.2019 (20190131.treuhand_fabi.pdf): Fabian
+    17,35 %, Klas 82,65 %.
   - 08.10.2020: 3.000 EUR an Merle Weniger (Hochzeit).
   - 12.10.2020 / 16.06.2021: Darlehen 60.000 EUR an Jan, zurueckgezahlt.
-  - 07/2022: 24.000 EUR "Schenkung von Hille an Anne und Jan", ueber
-    Klas' Konto finanziert.
+  - 05/2022: 30.000 EUR "Schenkung von Hille an Anne und Jan" (je 15.000),
+    ausgezahlt 07/2022, teils ueber Klas' Konto finanziert.
 
 
 -------------------------------------------------------------------------------
 TEIL B - FRAGEN AN DEN ANWALT (nach Gewicht)
 -------------------------------------------------------------------------------
 
-  1. AUFSTELLUNG 1992
+  1. AUFSTELLUNG 1991/92 (Originale liegen vor, siehe
+     auswertung_neue_unterlagen.20261122.txt)
+     0) Datiert "Januar 1991", Basis Status 21.08.1989, nur von Klas
+        unterschrieben. Haus Gifhorn (3/4, 450.000 DM) von Klas geschaetzt;
+        das Haus wurde fuer 595.000 DM verkauft (vor 2002, Datum offen).
+        Genuegt der Verkaufspreis als Beleg fuer den Wert 1992? Wie auf
+        den 20.11.1992 fortschreiben? Schulden 1989 (225.608 DM) zum Stichtag?
+        Hilles Belege 1992/93 (Commerzbank, Bundesschuld, Deka) liegen bei
+        uns - wie damit umgehen?
      a) Wie stark ist sie als Beweis (§ 1377 BGB), je nachdem wer sie
         unterschrieben hat?
      b) Wie legen wir sie vor? Muss/sollte Hilles Teil mitvorgelegt werden?
@@ -140,10 +154,14 @@ TEIL B - FRAGEN AN DEN ANWALT (nach Gewicht)
   3a. GEMEINSAMES KONTO HILLE/KLAS (LzO)
      a) Gilt die Haelfte-Vermutung (§ 430 BGB), auch wenn Klas das Konto
         ueberwiegend befuellt hat?
-     b) Muss Klas' Haelfte am 05.02.2026 ins Nachlassverzeichnis
-        nachgetragen werden? Folgen fuer Pflichtteil und Zugewinn?
+     b) Klas' Haelfte (3.288,77 EUR) ist im Nachlassverzeichnis. Genuegt
+        die Haelfte, oder ist eine andere Aufteilung anzusetzen?
      c) Zusammenhang mit dem Streit um das comdirect-Konto (Annes These
         "Gemeinschaftskonto")?
+     d) Vertrag 03 nennt das Gemeinschaftskonto ...1136090 als Hilles
+        Zahlungskonto. Welches Konto im Vergleich? Wem steht das Guthaben
+        seit dem 05.02.2026 zu, und wer verfuegt darueber (Anne als
+        Betreuerin, Bernd und Fabian als Erben)?
 
   4. RECHENWEG
      a) Stichtage, Indexierung, Endvermoegen am 05.02.2026
@@ -162,7 +180,8 @@ TEIL B - FRAGEN AN DEN ANWALT (nach Gewicht)
           Auszahlung an Jan (Datum, Betrag, Gestaltung)?
         - Annes Vorschlag, Postweg und Gifhorn 1:1 zu rechnen: Wie
           ablehnen bzw. was ist ein besseres Gegenangebot?
-     c) Hilles Erbe vom Vater (Hoeven): Bedeutung des Zeitpunkts
+     c) Hilles Erbe vom Vater (Hoeven): lag vor der Ehe (Hoevener Marsch in
+        Hilles Aufstellung 1991) - bestaetigen, dass ohne Wirkung
      d) Erbe Gundula: genuegen Kontobewegungen, oder Nachlassakte noetig?
 
   5. DOPPELZAHLUNG

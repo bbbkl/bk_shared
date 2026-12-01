@@ -1,0 +1,84 @@
+An:      Christian Hoffmann - Fisher Investments GmbH
+         <Christian.Hoffmann@fisherinvestments.de>
+Cc:      Fabian Krueger <fabiankrueg@gmx.de>
+Betreff: Depot Klas Krueger (KNR 1181314814) - unrealisierte Kursgewinne
+         und latente Steuer zum 05.02.2026
+
+
+Hallo Herr Hoffmann,
+
+vielen Dank fuer Ihre bisherige Unterstuetzung und die Antwort von Herrn
+Aslan vom 21.10.2026.
+
+Fuer die Nachlassregelung nach meinem Vater brauchen wir noch Angaben zur
+steuerlichen Situation des Depots am Todestag, dem 05.02.2026. Den
+Depotauszug zu diesem Stichtag haben wir bereits. Was uns fehlt, ist die
+Steuer, die anfallen wuerde, wenn die Positionen verkauft werden. Koennten
+Sie uns bitte - ggf. in Abstimmung mit der depotfuehrenden Bank - folgende
+Informationen zusammenstellen:
+
+1. Fuer jede Position im Depot zum 05.02.2026:
+   - Bezeichnung, ISIN, Stueckzahl
+   - Kurswert am 05.02.2026
+   - steuerliche Anschaffungskosten (Einstandswert, inkl. Nebenkosten)
+   - Anschaffungsdatum bzw. bei Teilkaeufen die Kaufdaten
+   - unrealisierter Gewinn bzw. Verlust
+   - Hinweis, falls Altbestand vor dem 01.01.2009 (steuerfrei) oder falls
+     eine Teilfreistellung gilt (z. B. Aktienfonds 30 %)
+
+2. Gesamtbetrag der unrealisierten Kursgewinne und -verluste zum
+   05.02.2026.
+
+3. Stand der Verlustverrechnungstoepfe (Aktien und Sonstige) und eine
+   etwaige Quellensteueranrechnung zum 05.02.2026.
+
+4. Wenn moeglich eine Schaetzung der Steuer, die bei einem vollstaendigen
+   Verkauf zum 05.02.2026 angefallen waere (Abgeltungsteuer und
+   Solidaritaetszuschlag; Kirchensteuer: keine bzw. bitte angeben, falls
+   bei meinem Vater hinterlegt).
+
+5. Zusaetzlich den Depotwert (Gesamtvermoegen im Mandat) zum Zeitpunkt
+   der Auszahlung an meinen Bruder Fabian im September 2023, moeglichst
+   zum Stichtag unmittelbar vor der Auszahlung (z. B. Quartalsbericht
+   Q3/2023 oder Vermoegensstand Ende August 2023).
+
+Es reicht uns, wenn die Werte so vorliegen, wie die Bank sie fuer die
+steuerliche Berechnung fuehrt. Eine Excel- oder PDF-Aufstellung ist ideal.
+Falls einzelne Angaben nur ueber die Bank zu bekommen sind, nennen Sie
+uns gern einen Ansprechpartner dort.
+
+Als Erben weisen wir uns gern noch einmal mit dem Eroeffnungsprotokoll
+des Nachlassgerichts aus, falls das fuer die Auskunft noetig ist.
+
+Vielen Dank und viele Gruesse
+Bernd Krueger
+
+
+-------------------------------------------------------------------------------
+HINWEISE (NICHT MITSENDEN)
+-------------------------------------------------------------------------------
+
+  - Name: In den Mails heisst er Christian HOFFMANN (mit zwei f),
+    Adresse aus AW_ Fisher Investments GmbH.html.
+  - Kundennummer KNR 1181314814 aus dem Nachlassverzeichnis
+    (Nachlass_klas_krueger.xlsx); bitte vor dem Senden pruefen.
+  - Kein Hinweis auf Zugewinnausgleich, Anne oder Verhandlung. Der Zweck
+    "Nachlassregelung" genuegt und ist wahr.
+  - Kirchensteuer: Der comdirect-Report weist bis 2025 Kirchensteuer aus.
+    Wenn Klas kirchensteuerpflichtig war, den Satz in Punkt 4 anpassen
+    ("Kirchensteuer bitte mit einrechnen").
+  - Zweck der Angaben: latente Steuer im Zugewinnausgleich (siehe
+    situation\24_latente_steuer_aktien.txt, berechnung_grob.txt Punkt 2).
+    Wirkung grob ca. -88.000 EUR bei 200.000 EUR Steuer.
+  - Fisher ist Vermoegensverwalter, die Daten liegen bei der depotfuehrenden
+    Bank (Verrechnungskonto DE60 2004 1111 0131 4814 00, also comdirect).
+    Notfalls dort direkt anfragen.
+  - Die Antwort an den Anwalt weitergeben, nicht direkt an Anne oder die
+    Notarin.
+  - Punkt 5 (ergaenzt 22.11.2026): Depotwert 09/2023 fuer die Pruefung der
+    Treuhand (20190131.treuhand_fabi.pdf: Fabian 17,35 %). Erwartung:
+    166.111,34 EUR / 17,35 % = ca. 957.000 EUR Depotwert. Weicht der Wert
+    deutlich ab, ist nur der Mehrbetrag ein Thema (ca. +29.000 EUR
+    Forderung, falls die Treuhand insgesamt nicht anerkannt wird).
+    Der Hinweis "Auszahlung an Fabian" ist neutral und wahr; Fisher kennt
+    die Aufteilung vermutlich (Fabian traegt 17,35 % der Gebuehren).
