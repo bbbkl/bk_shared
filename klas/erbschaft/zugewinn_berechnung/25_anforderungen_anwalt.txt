@@ -1,0 +1,146 @@
+===============================================================================
+ANFORDERUNGEN AN DEN ANWALT - WAS ER KOENNEN MUSS
+Stand 01.12.2026
+===============================================================================
+
+KURZ GESAGT
+Er sollte drei Rechtsgebiete abdecken, sich mit Zahlen wohlfuehlen, im
+Hintergrund arbeiten und gerade im Dezember und Januar erreichbar sein.
+
+KEINE RECHTSBERATUNG.
+
+
+-------------------------------------------------------------------------------
+1. FACHLICHE ANFORDERUNGEN
+-------------------------------------------------------------------------------
+
+  UNVERZICHTBAR
+
+  Gebiet               | Warum              | Konkret bei Bernd
+  ---------------------+--------------------+---------------------------------
+  Erbrecht             | Kern des Falls     | Ausschlagung durch Hilles Erben
+  (Fachanwalt)         |                    | (§ 1952 BGB), Pflichtteil nach
+                       |                    | Ausschlagung (§ 2306), Pflicht-
+                       |                    | teilsergaenzung (§ 2325), Aus-
+                       |                    | legung von Vertrag 03, Gestaltung
+                       |                    | des Vergleichs
+  ---------------------+--------------------+---------------------------------
+  Familienrecht,       | Der groesste Posten| § 1371 Abs. 3, Anfangsvermoegen
+  Zugewinnausgleich    | der Forderung      | und Erwerbe in der Ehe (§ 1374),
+                       |                    | Belege (§ 1377), Schenkungen
+                       |                    | (§ 1375), Anrechnung von Zuwen-
+                       |                    | dungen (§ 1380), Indexierung
+  ---------------------+--------------------+---------------------------------
+  Bewertung und Steuer | Hebel von ca.      | latente Steuer (BGH XII ZR
+                       | 88.000 EUR         | 40/09), Bewertung der Beteiligung
+                       |                    | beim FA Duesseldorf
+  ---------------------+--------------------+---------------------------------
+
+  Ideal: FACHANWALT FUER ERBRECHT, der auch Fachanwalt fuer Familienrecht
+  ist oder in einer Kanzlei mit einem Familienrechtler eng zusammen-
+  arbeitet. Fuer latente Steuer und § 35b EStG reicht die Zusammenarbeit
+  mit einem Steuerberater.
+
+  WICHTIG
+  - Betreuungsrecht: wie das Gericht genehmigt, Massstab (§ 1821 BGB),
+    Rolle von Binder als Verfahrenspfleger, Bedeutung des Ruhens.
+  - Vertragsgestaltung: Erledigungsklausel, die haelt; Zahlung nur gegen
+    Ausschlagung; Umgang mit der Vollstreckungsunterwerfung in Vertrag 03
+    (notfalls § 767 ZPO).
+  - Konten und Treuhand: Gemeinschaftskonto (§ 430 BGB), Treuhand Fabian.
+
+
+-------------------------------------------------------------------------------
+2. FRAGEN, DIE ER BEANTWORTEN KOENNEN MUSS
+-------------------------------------------------------------------------------
+
+  1. Wie stark sind die Aufstellungen von 1991 als Beleg, wenn Hille sie
+     nicht unterschrieben hat?
+  2. Wie wird die Beteiligung beim FA Duesseldorf angesetzt, und kann das
+     Anfangsvermoegen dadurch negativ werden (§ 1374 Abs. 3)?
+  3. Wie setzt Bernd den Abzug der latenten Steuer durch, beim Zugewinn-
+     ausgleich und beim Pflichtteil?
+  4. Mit welchem Betrag wird Klas' Beitrag zur Uferstrasse 2004
+     angerechnet (§ 1380)?
+  5. Was muss offengelegt werden und was nicht? Wie umgehen mit Hilles
+     Belegen, die bei Bernd liegen?
+  6. Wie ist die Doppelzahlung sicher ausgeschlossen?
+  7. Wie laeuft der Vergleich in Fall 3 ab, und was muss vorbereitet sein,
+     bevor die sechs Wochen beginnen?
+
+  Ausfuehrliche Fragenliste: 25_anwalt_sachverhalt_fragen.txt, Teil B.
+
+
+-------------------------------------------------------------------------------
+3. WIE ER ARBEITEN SOLLTE
+-------------------------------------------------------------------------------
+
+  - IM HINTERGRUND UND DEESKALIEREND. Er schreibt Entwuerfe, Bernd und
+    Fabian treten selbst auf (Fabians Linie "fair geht vor").
+  - KANN MIT ZAHLEN UMGEHEN. Er muss die Rechnung der Notarin nachpruefen
+    und Fehler finden koennen (Indexierung, Stichtage, § 1380).
+  - ARBEITET SACHLICH MIT DER NOTARIN ZUSAMMEN, nicht gegen sie.
+  - SCHNELL ERREICHBAR, gerade im Dezember und Januar. Stirbt Hille,
+    bleiben nur sechs Wochen.
+  - ARBEITET AUCH PER VIDEO ODER E-MAIL (Bernd in Kaiserslautern, Fabian
+    in Oldenburg).
+  - KOSTEN KLAR GEREGELT: schriftliche Verguetungsvereinbarung mit
+    Stundensatz und Obergrenze.
+
+
+-------------------------------------------------------------------------------
+4. UNABHAENGIGKEIT
+-------------------------------------------------------------------------------
+
+  AUSGESCHLOSSEN
+  - Kanzlei Kreft, Wehage, Schwackenberg & Freericks (dort sitzt die
+    Notarin, die rechnet)
+  - RA Binder
+  - Notarin Lockmann und ihre Kanzlei
+  - jeder, der Anne, Jan oder Hille vertritt oder vertreten hat
+
+  ZU KLAEREN
+  Er vertritt Bernd und Fabian gemeinsam. Bei der Treuhand koennten die
+  Interessen auseinandergehen. Ein guter Anwalt spricht das von sich aus
+  an.
+
+  ORT
+  Ein Anwalt aus Oldenburg ist von Vorteil (Betreuungsgericht, Nachlass-
+  gericht und Notariat sind dort). Zwingend ist das nicht.
+
+
+-------------------------------------------------------------------------------
+5. SO PRUEFT BERND IHN IM ERSTGESPRAECH
+-------------------------------------------------------------------------------
+
+  FRAGEN AN IHN
+  [ ] Wie oft haben Sie einen Zugewinnausgleich im Todesfall nach
+      § 1371 Abs. 3 BGB bearbeitet?
+  [ ] Wie sehen Sie die latente Steuer beim Zugewinnausgleich und beim
+      Pflichtteil?
+  [ ] Haben Sie Erfahrung mit Genehmigungen durch das Betreuungsgericht?
+  [ ] Mit welchem Steuerberater arbeiten Sie zusammen?
+  [ ] Sind Sie im Dezember und Januar erreichbar? Wer vertritt Sie, wenn
+      nicht?
+  [ ] Wie wuerden Sie vorgehen, und was kostet das ungefaehr?
+
+  WARNZEICHEN
+  - Er will sofort an Anne oder die Notarin schreiben.
+  - Er verspricht, dass der Anspruch ganz wegfaellt.
+  - Er draengt zu einem Prozess.
+  - Er nennt keine klaren Kosten.
+  - Er ist nicht erreichbar oder hat keinen Vertreter.
+
+  WO SUCHEN
+  - Anwaltssuche des Deutschen Anwaltvereins, vor allem die Arbeits-
+    gemeinschaft Erbrecht
+  - Deutsche Vereinigung fuer Erbrecht und Vermoegensnachfolge (DVEV)
+  - Fachanwaltssuche der Rechtsanwaltskammer Oldenburg
+
+
+===============================================================================
+Grundlagen: 25_strategie_anwalt.txt, 25_anwalt_sachverhalt_fragen.txt,
+            info_anfragen\anwalt_terminanfrage.txt, berechnung_grob.txt,
+            auswertung_steuerbescheide.txt
+Erstellt: 01.12.2026. Keine Rechtsberatung.
+===============================================================================

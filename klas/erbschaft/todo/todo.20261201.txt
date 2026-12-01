@@ -1,0 +1,130 @@
+===============================================================================
+TODO BERND - STAND 01.12.2026
+===============================================================================
+
+ZIEL: Den Anwalt beauftragen, bevor Anne am 13.12.2026 aus Sri Lanka
+zurueckkommt. Bis dahin sollen Strategie und Positionen von ihm geprueft
+sein.
+Ersetzt todo.20261114.txt.
+
+KERN IN EINEM SATZ
+Erst Anwalt und Fisher, parallel Klas' Ordner durchsehen - an Anne oder
+die Notarin geht nichts, bevor der Anwalt es gesehen hat.
+
+KEINE RECHTSBERATUNG.
+
+
+-------------------------------------------------------------------------------
+DIESE WOCHE
+-------------------------------------------------------------------------------
+
+[ ] 1. ANWALT BEAUFTRAGEN
+       - Terminanfrage mit Fabian abstimmen und an einen Fachanwalt fuer
+         Erbrecht schicken (zugewinn_berechnung\info_anfragen\
+         anwalt_terminanfrage.txt).
+       - Ziel: Termin vor dem 13.12.
+       - Sachverhaltsuebersicht und Fragenliste mitschicken
+         (zugewinn_berechnung\25_anwalt_sachverhalt_fragen.txt).
+
+[ ] 2. ANFRAGE AN FISHER ABSCHICKEN
+       (zugewinn_berechnung\info_anfragen\fischer_steuer_anfrage.txt)
+       - Einstandskurse fuer die latente Steuer (ca. -88.000 EUR)
+       - Depotwert 09/2023 fuer die Pruefung der Treuhand mit Fabian
+       - Vorher die Hinweise unter dem Text loeschen und den Satz zur
+         Kirchensteuer pruefen.
+
+[ ] 3. RUHEN DES VERFAHRENS MIT ANNE KLAEREN
+       Der Ruhensantrag laeuft nur bis nach dem 13.12. Endet er ohne
+       Verlaengerung, kann das Gericht entscheiden, bevor die Erledigungs-
+       klausel steht. Falls die Mail "Wie besprochen"
+       (erbschaft_kontext\24b_mail_erinnerungsprotokoll.20261119.txt)
+       noch nicht verschickt ist: jetzt nachholen.
+
+
+-------------------------------------------------------------------------------
+PARALLEL: KLAS' ORDNER DURCHSEHEN (nach Wirkung)
+-------------------------------------------------------------------------------
+
+[ ] 4. BETEILIGUNG BAUHERREN-/ERWERBERGEMEINSCHAFT (FA DUESSELDORF)
+       Neuer offener Punkt (auswertung_steuerbescheide.txt).
+       - Zeichnungsschein mit Datum
+       - Kreditvertrag mit Schuldenstand 1992
+       - jaehrliche Mitteilungen
+       - Unterlagen zu Verkauf oder Abwicklung
+
+[ ] 5. KAUFVERTRAG HAUS GIFHORN
+       Datum, Verkaeufer, Anteile (3/4 Klas, je 1/8 Bernd und Fabian).
+
+[ ] 6. LEBENSVERSICHERUNGEN 1992
+       - Police der Victoria (22.400 DM nur geschaetzt)
+       - Hannoversche -35: 7.899 oder 9.899 DM?
+
+[ ] 7. HAUS LUEBECK
+       Gutachten 12.12.1985 und Verkauf 2009 - klaert, was "Hausanteil HL"
+       war (eigener Anteil oder Erbe Gundula).
+
+[ ] 8. SCHULDENSTAND AM 20.11.1992
+       Bausparkasse und Arbeitgeber (1989: 225.608 DM).
+
+[ ] 9. NACHLASSAKTE GUNDULA
+       Kann schon jetzt beim AG Hamburg angefordert werden. Betrifft nur
+       Klas' Seite.
+
+
+-------------------------------------------------------------------------------
+ERST NACH DEM GESPRAECH MIT DEM ANWALT
+-------------------------------------------------------------------------------
+
+[ ] 10. ANFRAGE AN DIE LZO
+        (zugewinn_berechnung\info_anfragen\lzo_anfrage.txt)
+        Betrifft die gemeinsamen Konten, also auch Hille.
+
+[ ] 11. UNTERLAGEN UND ZAHLEN AN ANNE ODER DIE NOTARIN
+        Vor allem Hilles Bankbelege 1992/93, die Aufstellungen 1991/92
+        und die Steuerbescheide.
+
+[ ] 12. EIGENE POSITIONEN AN DIE NOTARIN
+        Latente Steuer, § 1380 BGB, Indexierung. Muessen bei ihr sein,
+        BEVOR sie rechnet.
+
+
+-------------------------------------------------------------------------------
+NACH ANNES RUECKKEHR AM 13.12.2026
+-------------------------------------------------------------------------------
+
+[ ] 13. FRAGEN AN ANNE
+        Siehe zugewinn_berechnung\info_anfragen\offene_informationen.txt,
+        Abschnitt 2.
+
+[ ] 14. GLEICHZEITIGER BELEGAUSTAUSCH
+        Mit Anne und der Notarin einen Termin vereinbaren, an dem beide
+        Seiten ihre Belege schicken.
+
+
+-------------------------------------------------------------------------------
+BIS DAHIN NICHT TUN
+-------------------------------------------------------------------------------
+
+  - Keine Zahlen und keine Belege an Anne oder die Notarin.
+  - WhatsApp-Nachrichten von Anne wie bisher freundlich und unverbindlich
+    beantworten.
+  - Annes 1:1-Vorschlag (Postweg und Gifhorn) nicht zustimmen.
+
+
+-------------------------------------------------------------------------------
+FALL 3 IM BLICK BEHALTEN
+-------------------------------------------------------------------------------
+
+  Bis Mitte Dezember sollte zumindest feststehen, was im Vergleich stehen
+  muss. Stirbt Hille, haben Anne und Jan nur sechs Wochen fuer die
+  Ausschlagung. Dann muss es schnell gehen.
+
+
+===============================================================================
+Grundlagen: zugewinn_berechnung\berechnung_grob.txt,
+            auswertung_neue_unterlagen.20261122.txt,
+            auswertung_steuerbescheide.txt,
+            25_strategie_anwalt.txt, 25_anwalt_sachverhalt_fragen.txt,
+            info_anfragen\offene_informationen.txt
+Erstellt: 01.12.2026. Keine Rechtsberatung.
+===============================================================================
