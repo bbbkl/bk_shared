@@ -1,0 +1,57 @@
+Mein Vater Klas Krüger ist dieses Jahr am 05.02.2026 gestorben und hinterlässt ein Aktiendepot von 1450000 Euro.
+
+Die Ehefrau ist Hille Krüger.
+Klas Krüger hinterlässt zwei Kinder, Bernd und Fabian Krüger.
+Hille Krüger ist die Stiefmutter von Bernd und Fabian Krüger.
+Hille Krüger ist zu 100% dement, 89 Jahre alt und lebt in einer Dementen-WG.
+Es gab keinen Ehevertrag.
+Hille Krüge hat ein eigenes Vermögen von 400000 Euro.
+Die monatlichen Einnahmen von Hille Krüger übersteigen die Ausgaben um 1000 Euro.
+
+Die Ehefrau ist nicht befreite Vorerbin.
+Die Kinder sind Nacherben.
+Die Nacherbfolge tritt ein mit dem Tod des Vorerben.
+
+Es gibt ein Testament "D:\bk\bk_shared\klas\erbschaft\testamtent_krueger.txt"
+
+Fristgerecht haben Anne, Bernd und Fabian eine Erbausschlagung gegen Abfindung eingerecht: "D:\bk\bk_shared\klas\erbschaft\abfindungsvertrag.txt"
+Da Anne die Auschlagung einreicht, muss diese vom Betreuungsgericht geprüft und genehmigt werden.
+Vom Betreuungsgericht ist Ende September ein Anwalt Binder zur Beurteilung hinzugezogen worden. Seine Beurteilung lautet "D:\bk\bk_shared\klas\erbschaft\rechtsanwalt_binder.20260928.txt"
+Folgender Vorschlag für eine Ergänzung des Abfindungsvertrages liegt vor: "D:\bk\bk_shared\klas\erbschaft\abfindungsvertrag_ergaenzung.txt"
+
+Wie ist diese Ergänzung aus Bernd und Fabians Sicht zu bewerten? Was sollten sie tun oder verlangen?
+
+
+Ist es möglich, dass durch ihre Betreuerin mit Vereinbarun einer Abfindung das Erbe ausgeschlägt?
+Was für ein Betrag wäre für die Abfindung sinnvoll?
+
+
+Falls dir wichtig ist, dass die Abfindung erkennbar „aus dem Nachlass" fließt (z. B. aus steuerlichen Gründen oder zur Klarstellung des wirtschaftlichen Zusammenhangs), müsste das als zusätzliche Klausel ergänzt werden – aktuell ist diese Frage offen.
+
+Kernaussage: Ohne Entscheidung des Betreuungsgerichts bekommen Bernd und Fabian wirtschaftlich praktisch dasselbe (den vollen Klas-Nachlass von ca. 1.450.000 €) – ohne die 190.000 € zahlen zu müssen, aber mit der vollen Erbschaftsteuerlast auf die Vorerbschaft, die durch die Ausschlagungskonstruktion gerade vermieden werden sollte. Das Ausbleiben der Entscheidung wäre also für Bernd/Fabian finanziell nicht schlechter (eher besser, da keine Abfindung fällig wird), konterkariert aber das eigentliche steuerliche Ziel der gesamten Konstruktion – und für Hille/ihre Linie (Anne/Jan) bedeutet es den Verlust der vereinbarten Abfindung zugunsten des gesetzlich/testamentarisch ohnehin zugewiesenen Nießbrauchsertrags, der mit ihrem Tod endet.
+
+
+
+===================
+Die Grundstruktur ist richtig: Hille erhält mindestens 190.000 € (Floor aus dem Ursprungsvertrag) plus jeden tatsächlich nachgewiesenen Überschuss darüber (Upside-Schutz). Das entspricht genau dem, was der Verfahrenspfleger verlangt hat – strukturell eine saubere Umsetzung.
+2. Verbleibende Schwachstellen
+a) Keine Vollstreckungssicherung für die Nachzahlungsansprüche
+Die Zwangsvollstreckungsunterwerfung aus §4 des ursprünglichen Vertrags bezieht sich ausdrücklich nur auf „die in §3 vereinbarte" Zahlung von 190.000 €. Die neue Nachzahlungspflicht aus §3 der Ergänzung ist nicht durch eine entsprechende Unterwerfungserklärung abgesichert. Hille müsste etwaige Nachzahlungsansprüche im Streitfall erst gerichtlich einklagen – ein Sicherungsgefälle gegenüber dem Basisbetrag.
+b) Selbstauskunft ohne Kontrolle
+Bernd und Fabian „stellen" die entgangenen Zuflüsse selbst fest (§2 Abs. 2) und teilen sie der Betreuerin mit. Es gibt kein Prüf- oder Einsichtsrecht eines Dritten (z. B. Steuerberater, Wirtschaftsprüfer) und keine Sanktion bei unrichtiger/unvollständiger Angabe. Genau das war aber der Kernkritikpunkt von RA Binder – „nicht sicher feststellbar, wie sich die Zahlung zu den realen Zuflüssen verhält". Dieses Problem ist nur verfahrensmäßig verschoben, nicht inhaltlich gelöst.
+c) „Vermögensstamm erhalten" ist unbestimmt
+Es fehlt eine Definition: nominal oder real (inflationsbereinigt)? Brutto oder nach Entnahmen für eigenen Bedarf von Bernd/Fabian? Das birgt Streitpotenzial bei der jährlichen Feststellung.
+d) Kostenregelung bleibt zu Lasten Hilles (§4, 50 %)
+Wie schon im Ursprungsvertrag trägt Hille die Hälfte der Notarkosten für eine Vereinbarung, die in ihrem alleinigen Interesse ergänzt wird, um die Genehmigungsfähigkeit herzustellen. Das bleibt ein (kleinerer) Minuspunkt zu ihren Lasten.
+e) Abweichender Stichtag vom Vorschlag des Verfahrenspflegers
+RA Binder schlug den Todestag des Erblassers + 1 Monat (also ca. 05.03.) als Stichtag vor; die Ergänzung verwendet das Kalenderjahresende (31.12.). Das ist sachlich vertretbar (einfachere Buchhaltungslogik), aber eine Abweichung vom Vorschlag, die ggf. kurz zu begründen wäre.
+3. Das eigentliche, ungelöste Kernrisiko bleibt bestehen
+Entscheidend: Die Ergänzung ändert nichts an dem von RA Binder in Abschnitt IV benannten Zeitrisiko. Die Zahlungspflicht aus §3 der Ergänzung ist – genau wie die ursprüngliche Abfindung – aufschiebend bedingt auf die Wirksamkeit der Erbausschlagung (§3 letzter Satz der Ergänzung). Stirbt Hille, bevor die betreuungsgerichtliche Genehmigung erteilt ist, endet das Genehmigungsverfahren automatisch, die Ausschlagung bleibt unwirksam, und sowohl der Grundbetrag von 190.000 € als auch alle Nachzahlungsansprüche entfallen ersatzlos – unabhängig davon, wie gut die Ergänzung sonst ausgearbeitet ist.
+Angesichts der fortgeschrittenen Krebserkrankung ist das weiterhin das dominante Risiko, nicht die inhaltliche Qualität dieser Ergänzung.
+Gesamtfazit
+Die Ergänzung setzt die inhaltlichen Vorgaben von RA Binder im Kern sachgerecht und genehmigungsfördernd um – insbesondere die Mehrerlösklausel ist für Hille vorteilhaft strukturiert (Floor + Upside). Für eine zügige Genehmigungserteilung dürfte sie ausreichen. Verbesserungswürdig vor der nächsten Beurkundung wären:
+1. Eine Vollstreckungsunterwerfung auch für die Nachzahlungsansprüche aus §3,
+2. ein Prüf-/Einsichtsrecht (z. B. Steuerberater) bei der jährlichen Feststellung,
+3. eine klarere Definition "Vermögensstamm erhalten".
+Diese Punkte sind aber nachrangig gegenüber der zeitlichen Dringlichkeit: Das Betreuungsgericht sollte unverzüglich auf die Eilbedürftigkeit wegen der Prognose hingewiesen werden, damit die Genehmigung noch rechtzeitig erteilt werden kann.
+

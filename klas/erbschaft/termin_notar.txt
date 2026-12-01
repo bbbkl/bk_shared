@@ -1,0 +1,106 @@
+===============================================================================
+TELEFONAT MIT NOTAR SCHWACKENBERG, OLDENBURG - TERMINANFRAGE
+Stand 19.10.2026
+===============================================================================
+
+ZIEL DES ANRUFS
+Einen zeitnahen Besprechungstermin bekommen und den Notar mit dem Entwurf
+einer Vereinbarung zum § 1952-Weg beauftragen. Am Telefon keine
+Rechtsfragen besprechen, das passiert im Termin.
+
+
+-------------------------------------------------------------------------------
+1. KURZFASSUNG (ca. 30 Sekunden)
+-------------------------------------------------------------------------------
+
+  "Guten Tag, mein Name ist Bernd Krueger. Herr Schwackenberg hat 2013
+   das gemeinschaftliche Testament meines Vaters Klas Krueger und seiner
+   Frau Hille beurkundet, UR-Nr. 61/2013.
+
+   Mein Vater ist im Februar verstorben. Hille ist Vorerbin, mein Bruder
+   Fabian und ich sind Nacherben. Hille hat ueber ihre Betreuerin gegen
+   eine Abfindung ausgeschlagen. Dieser Abfindungsvertrag hat eine Luecke
+   und soll durch eine neue notarielle Vereinbarung ersetzt werden.
+
+   Alle Beteiligten, also mein Bruder und ich sowie Hilles Kinder, sind
+   sich einig und moechten, dass Herr Schwackenberg diese Vereinbarung
+   als neutraler Notar entwirft und beurkundet.
+
+   Die Sache eilt etwas, weil Hille schwer krank ist. Ich haette gern
+   moeglichst in den naechsten ein bis zwei Wochen einen
+   Besprechungstermin."
+
+
+-------------------------------------------------------------------------------
+2. WENN NACHGEFRAGT WIRD
+-------------------------------------------------------------------------------
+
+  Beteiligte
+    - Bernd Krueger, Kaiserslautern, und Fabian Krueger, Oldenburg
+      (Nacherben)
+    - Dr. Anne Weniger, Wardenburg: Betreuerin von Hille (Vermoegenssorge,
+      AG Oldenburg 110 XVII (K) 1375) und Hilles Tochter
+    - Jan Trueper, Berlin: Hilles Sohn. Er muss mitunterschreiben,
+      eventuell ueber einen Berliner Notar.
+
+  Worum es geht
+    - Der bisherige Abfindungsvertrag vom 13.03.2026 (190.000 EUR) regelt
+      nicht, dass damit alle Ansprueche abgegolten sind, vor allem nicht
+      der Pflichtteil.
+    - Die Ausschlagung liegt noch beim Betreuungsgericht zur Genehmigung.
+      Wir wollen den Weg nach § 1952 BGB gehen: Hilles Erben schlagen nach
+      ihrem Tod aus, und die Abfindung wird nur gegen eine vollstaendige
+      Abgeltung gezahlt.
+
+  Warum nicht die Notarin des ersten Vertrags (Dr. Lockmann)?
+    "Wir moechten einen Notar, der in der Sache noch nicht taetig war. Das
+     schuetzt alle Beteiligten."
+
+  Gerichtsakten
+    - Nachlassgericht: AG Oldenburg 307 IV 1353/13
+    - Betreuungsgericht: AG Oldenburg 110 XVII (K) 1375
+
+
+-------------------------------------------------------------------------------
+3. MEINE FRAGEN AM TELEFON
+-------------------------------------------------------------------------------
+
+  1. Ist Herr Schwackenberg noch im Amt? Falls nicht: Wer fuehrt seine
+     Akten, und wer kann den Auftrag uebernehmen?
+  2. Wann ist der fruehestmoegliche Termin?
+  3. Wer soll zum ersten Termin kommen? Reicht es, wenn Bernd und Anne
+     kommen, oder sollen alle dabei sein? Ist eine Teilnahme per Telefon
+     oder Video moeglich (ich wohne in Kaiserslautern)?
+  4. Welche Unterlagen soll ich vorab schicken, und wohin (E-Mail)?
+  5. Kann der Notar auch steuerliche Fragen beantworten, oder sollen wir
+     dafuer einen Steuerberater hinzuziehen?
+
+
+-------------------------------------------------------------------------------
+4. UNTERLAGEN, DIE ICH ANBIETE ZU SCHICKEN
+-------------------------------------------------------------------------------
+
+  - Testament von 2013 und Abfindungsvertrag vom 13.03.2026
+  - Schreiben des Nachlassgerichts vom 21.04.2026 (Testamentseroeffnung)
+  - Stellungnahme und Ergaenzungsentwurf von RA Binder
+    (Verfahrenspfleger)
+  - Unsere Eckpunkte fuer die neue Vereinbarung
+    (situation\eckpunkte_notar.txt)
+
+
+-------------------------------------------------------------------------------
+5. NACH DEM ANRUF
+-------------------------------------------------------------------------------
+
+  - Anne, Fabian und Jan den Termin mitteilen
+  - Bei Anne erfragen: Datum des Genehmigungsantrags und an welchem Tag
+    das Schreiben vom 21.04.2026 bei ihr angekommen ist
+  - Unterlagen an das Notariat senden
+
+
+===============================================================================
+Grundlagen: erbschaft_kontext\00, 01, 03, 09, 10, 11,
+            situation\eckpunkte_notar.txt, situation\wen_beauftragen_wir.txt,
+            situation\zeitdruck.txt
+Keine Rechtsberatung.
+===============================================================================

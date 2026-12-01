@@ -1,0 +1,202 @@
+===============================================================================
+AUSWERTUNG EINKOMMENSTEUERBESCHEIDE 1990 - 1993
+(zugewinn_berechnung\steuerbescheide\)
+Stand 22.11.2026
+===============================================================================
+
+KURZ GESAGT
+Die Bescheide bestaetigen die Aufstellungen von Klas weitgehend und
+liefern drei wichtige neue Befunde:
+
+  1. KLAS' GELDVERMOEGEN WAR 1990 - 1993 STABIL. Seine Kapitaleinnahmen
+     lagen gleichbleibend bei 17.000 - 23.500 DM im Jahr. Das stuetzt die
+     168.700 DM aus der Aufstellung (Stand 1989) auch fuer den
+     20.11.1992. Gut fuer Bernd.
+  2. HILLES MOBILES VERMOEGEN IST DURCH DIE BESCHEIDE BESTAETIGT
+     (Kapitaleinnahmen 1992: 8.095 DM, 1993: 9.928 DM - passt zu
+     ca. 155.800 DM). Fuer Bernd unguenstig, aber nicht zu bestreiten.
+  3. KLAS HATTE 1992/93 EINE BETEILIGUNG MIT HOHEN VERLUSTEN, die in
+     seiner Aufstellung NICHT steht: "Einkuenfte aus einer Grundstuecks-
+     gemeinschaft (Finanzamt Duesseldorf)", 1992 -51.747 DM, 1993
+     -66.783 DM ("Bauherren-/Erwerbergemeinschaft"). Das ist ein
+     Steuersparmodell (Immobilie), das Klas vermutlich mit Kredit
+     finanziert hat. Es gehoert zum ANFANGSVERMOEGEN 1992 - mit seinem
+     Wert MINUS der Schulden dafuer. Ergebnis offen: kann das Anfangs-
+     vermoegen erhoehen oder senken. WICHTIGSTER NEUER PRUEFPUNKT.
+
+Ausserdem: Der Postweg war 1992 vermietet und hatte nach erhoehten
+Abschreibungen nur noch einen steuerlichen Restwert von 71.058 DM. Das
+spricht eher dafuer, dass die 300.000 DM fuer den Postweg zu hoch
+angesetzt sind - gut fuer Bernd, aber in Szenario A kaum wirksam.
+
+KEINE RECHTSBERATUNG. Alle Zahlen grob.
+
+
+-------------------------------------------------------------------------------
+1. UEBERSICHT DER BESCHEIDE
+-------------------------------------------------------------------------------
+
+  Jahr | Bescheid                 | Veranlagung        | Adresse
+  -----+--------------------------+--------------------+----------------------
+  1990 | 27.01.1992, FA Gifhorn   | Klas allein        | Baerlappweg 1, Gifhorn
+  1991 | 25.01.1993, FA Gifhorn;  | Klas allein (Grund-| dito
+       | geaendert 27.10.1993     | tabelle, Haushalts-|
+       |                          | freibetrag)        |
+  1992 | 23.11.1993, FA Gifhorn   | ZUSAMMEN Klas und  | dito
+       |                          | Hille (Splitting)  |
+  1993 | 18.07.1994, FA Gifhorn;  | zusammen           | dito; 2002: Kattowitzer
+       | geaendert 15.07.2002,    |                    | Str. 5, Oldenburg
+       | FA Oldenburg             |                    |
+  -----+--------------------------+--------------------+----------------------
+  Steuernummer Gifhorn 19/024/14346; Oldenburg 64/024/17959.
+  Erstattungskonto: 113229603 bei Spk Gifhorn-Wolfsburg.
+
+
+-------------------------------------------------------------------------------
+2. KLAS - EINKUENFTE (DM)
+-------------------------------------------------------------------------------
+
+                                 |    1990 |    1991 |    1992 |    1993
+  -------------------------------+---------+---------+---------+---------
+  Bruttoarbeitslohn              | 211.467 | 217.878 | 243.844 | 183.789
+  Kapitalvermoegen - Einnahmen   |  17.417 |  17.088 |  21.777 |  23.489
+  Kapitalvermoegen - Werbungsk.  |   7.009 |   7.168 |   7.513 |   8.202
+  Vermietung: bebaute Grundst.   | -11.595 | -10.603 |  -5.805 |  -1.164
+  Vermietung: Beteiligung /      |       - |       - | -51.747 | -66.783
+  Bauherren-/Erwerbergemeinsch.  |         |         |         | (zunaechst
+                                 |         |         |         |  -98.783)
+  -------------------------------+---------+---------+---------+---------
+
+  ERLAEUTERUNGEN
+  a) KAPITALEINNAHMEN STABIL. 17.000 - 23.500 DM im Jahr bei damals
+     ueblichen 6 - 8 % Zinsen entsprechen einem Kapital von grob
+     220.000 - 330.000 DM (brutto, vor Abzug der Schulden).
+     Die WERBUNGSKOSTEN von 7.000 - 8.200 DM sind vermutlich SCHULD-
+     ZINSEN fuer kreditfinanzierte Anlagen (z. B. Busch-a-Briefe). Das
+     passt zu Klas' Status 1989: Wertpapiere und Sparbuecher brutto ca.
+     384.000 DM, Schulden 225.608 DM. Die 168.700 DM (netto) aus der
+     Aufstellung sind damit plausibel, auch fuer 1992.
+  b) VERMIETUNG "BEBAUTE GRUNDSTUECKE" -11.595 / -10.603 / -5.805 DM:
+     vermutlich das Haus Luebeck (3/8) oder Gifhorn. Verluste aus
+     Zinsen und Abschreibung. Kein eigener Posten; bestaetigt, dass Klas
+     Immobilien mit Fremdfinanzierung hielt.
+  c) NEU: BETEILIGUNG / BAUHERREN- ODER ERWERBERGEMEINSCHAFT
+     - 1992: "Die Einkuenfte aus der Grundstuecksgemeinschaft wurden gem.
+       Mitteilung des Finanzamtes Duesseldorf ... mit einem Verlust i. H. v.
+       51.747 DM beruecksichtigt" (Anlage zum Bescheid, handschriftlich).
+     - 1993: zunaechst -98.783 DM, nach Mitteilung des Beteiligungs-
+       finanzamts 2002 geaendert auf -66.783 DM ("aus Bauherren-
+       gemeinschaften/Erwerbergemeinschaften").
+     - In Klas' Aufstellung von 1991 steht dazu NICHTS. Er hat sie
+       vermutlich erst 1992 gezeichnet (hohe Anfangsverluste typisch fuer
+       das erste Jahr eines Bauherrenmodells).
+     - In den comdirect-Reports ab 2001 taucht sie nicht auf.
+
+
+-------------------------------------------------------------------------------
+3. HILLE - EINKUENFTE (DM, nur 1992/93 - zusammen veranlagt)
+-------------------------------------------------------------------------------
+
+                                         |    1992 |    1993
+  ---------------------------------------+---------+---------
+  Bruttoarbeitslohn (Lehrerin)           |  60.319 |  63.910
+  Kapitalvermoegen - Einnahmen           |   8.095 |   9.928
+  Vermietung: bebaute Grundstuecke       |  15.076 |  15.207
+  (Postweg)                              |         |
+  Geschlossener Immobilienfonds          |       - | -27.200
+  (DI Plaza, gezeichnet 06/1994)         |         | (s. u.)
+  ---------------------------------------+---------+---------
+
+  ERLAEUTERUNGEN
+  a) KAPITALEINNAHMEN 8.095 / 9.928 DM passen zu einem Depot von grob
+     130.000 - 160.000 DM. HILLES MOBILES VERMOEGEN (155.800 DM) IST DAMIT
+     BESTAETIGT.
+  b) POSTWEG (Anlage 1992, handschriftlich): "Nach Inanspruchnahme der
+     erhoehten Abschreibungen nach § 7b EStG fuer das Grundstueck Postweg
+     13, Wardenburg verbleibt ein Restwert v. 71.058 DM. Die zu
+     beruecksichtigende AfA betraegt 2,5 % des Restwertes = 1.777 DM."
+     - Der Postweg gehoerte Hille also 1992/93 und war VERMIETET
+       (Einkuenfte +15.076 / +15.207 DM). Szenario A ist damit praktisch
+       sicher.
+     - Der steuerliche Restwert (71.058 DM) ist NICHT der Verkehrswert.
+       Aber: Die Jahresnettoeinkuenfte von ca. 15.000 DM (nach AfA von
+       1.777 DM, also ca. 16.800 DM vor AfA) bei einem Wert von 300.000 DM
+       ergaeben 5,6 % Rendite - fuer ein Einfamilienhaus 1992 eher hoch.
+       Der Wert 300.000 DM ist damit nicht offensichtlich zu niedrig.
+       Eher realistisch bis leicht hoch.
+  c) "GESCHLOSSENER IMMOBILIENFONDS" 1993 bei Hille: -27.200 DM. Das ist
+     vermutlich DI Plaza (FUNDUS Fonds 28). Die Zeichnungsurkunde ist vom
+     14.06.1994; die Beitrittserklaerung und erste Zahlung lagen aber
+     offenbar schon 1993 (Verluste 1993). FUER DEN ZUGEWINN: Erwerb
+     waehrend der Ehe, keine Aenderung.
+  d) Anlage 1992: Fuer die "Einliegerwohnung" im Baerlappweg (Gifhorn)
+     wurden Mieteinnahmen fuer 11 Monate angesetzt; die Vermietungsabsicht
+     "nach Eheschliessung" wurde nicht nachgewiesen. Hinweis: Hille zog
+     1991 zu Klas; die Einliegerwohnung war wohl bis dahin vermietet.
+
+
+-------------------------------------------------------------------------------
+4. WAS DAS FUER DIE RECHNUNG BEDEUTET
+-------------------------------------------------------------------------------
+
+  KLAS' GELDVERMOEGEN 168.700 DM
+  - Durch stabile Kapitaleinnahmen 1990 - 1993 gestuetzt. Keine Anpassung
+    noetig. Der Anwalt kann die Bescheide als Stuetzbeleg verwenden.
+
+  NEU: BETEILIGUNG DUESSELDORF - BISHER NICHT BERUECKSICHTIGT
+  Fuer das Anfangsvermoegen zaehlt der Wert am 20.11.1992 MINUS der
+  Schulden dafuer. Bei Bauherren-/Erwerbermodellen der 90er Jahre:
+    - Eigenkapital wird oft zum Teil, der Rest per Kredit finanziert.
+    - Der Verkehrswert lag bei Zeichnung oft UNTER dem Kaufpreis
+      (weiche Kosten).
+    - Moegliche Folgen:
+        a) Wert > Schulden: Klas' Anfangsvermoegen steigt -> gut.
+        b) Wert < Schulden: Anfangsvermoegen sinkt (seit 2009 auch unter
+           0 moeglich, § 1374 Abs. 3 BGB) -> Forderung steigt.
+        c) Gezeichnet NACH dem 20.11.1992: kein Anfangsvermoegen; zaehlt
+           nur, wenn noch im Endvermoegen (nicht der Fall).
+    - Weitere Frage: Was wurde aus der Beteiligung? In Klas' Nachlass
+      2026 ist sie nicht. Verkauf, Ablauf? Ein Verkaufserloes floss in
+      sein spaeteres Vermoegen.
+  -> Unterlagen suchen: Zeichnungsschein, Kreditvertrag, Mitteilungen des
+     FA Duesseldorf, Verkauf. Bis dahin NICHT in die Rechnung.
+
+  HILLES ANFANGSVERMOEGEN
+  - Mobiles Vermoegen 155.800 DM: bestaetigt. Nicht bestreiten.
+  - Postweg 300.000 DM: Szenario A sicher (Hille Eigentuemerin, ver-
+    mietet). Wert plausibel; ein Gegenargument fuer einen niedrigeren
+    Wert gibt es kaum. In Szenario A wirkt der Wert ohnehin erst
+    unterhalb von grob 180.000 DM (ohne § 1380).
+  - Acker 110.000 DM: Bescheide zeigen keine separaten Pachteinnahmen bei
+    Hille (vermutlich in "bebaute Grundstuecke" nicht enthalten; Land-
+    und Forstwirtschaft nicht ausgewiesen). Offen.
+
+  SZENARIO B ENTFAELLT PRAKTISCH
+  Der Postweg gehoerte Hille 1992 und 1993 nachweislich (Bescheide).
+  Die Rechnung sollte ab jetzt nur noch Szenario A verwenden.
+
+
+-------------------------------------------------------------------------------
+5. NAECHSTE SCHRITTE
+-------------------------------------------------------------------------------
+
+  [ ] 1. BETEILIGUNG DUESSELDORF klaeren (neu, wichtig)
+         - In Klas' Ordnern suchen: Zeichnungsschein, Treuhandvertrag,
+           Kreditvertrag, jaehrliche Mitteilungen, Verkauf/Abwicklung.
+         - Name der Gesellschaft / des Objekts, Zeichnungsdatum,
+           Eigenkapital, Kredit, Wert 1992.
+         - Ggf. Steuerbescheide 1994 ff. ansehen (Fortsetzung der
+           Verluste/Gewinne, Veraeusserung).
+  [ ] 2. Bescheide als Stuetzbeleg dem Anwalt geben (Klas' Geldvermoegen,
+         Szenario A).
+  [ ] 3. Hilles Teil der Bescheide (Kapitaleinnahmen, Postweg) mit dem
+         Anwalt besprechen, bevor er weitergegeben wird.
+
+
+===============================================================================
+Grundlagen: zugewinn_berechnung\steuerbescheide\steuerbescheid_1990.pdf,
+            _1991.a.pdf, _1991.b.pdf, _1992.pdf, _1993.pdf;
+            1992_klas_vermoegen.02.pdf (Status 1989),
+            1992_hille_vermoegen.01.pdf, 19940614.Hille.DI_Plaza.pdf
+Erstellt: 22.11.2026. Keine Rechtsberatung. Alle Zahlen grob.
+===============================================================================

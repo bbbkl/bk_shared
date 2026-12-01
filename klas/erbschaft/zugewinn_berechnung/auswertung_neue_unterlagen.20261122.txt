@@ -1,0 +1,361 @@
+===============================================================================
+AUSWERTUNG DER NEUEN UNTERLAGEN IN zugewinn_berechnung
+Stand 22.11.2026
+===============================================================================
+
+KURZ GESAGT
+Die Originale der Aufstellungen von Klas liegen vor und sind gut lesbar.
+Sie bestaetigen die bisherigen Zahlen (780.000 DM + 86.400 DM fuer Klas,
+155.800 / 110.000 / 300.000 DM fuer Hille). Die Gesamtspanne bleibt bei
+ca. 225.000 bis 420.000 EUR.
+
+Aber: Die Unterlagen zeigen, WOHER die Zahlen kommen - und damit, wo sie
+angreifbar sind. Vier Befunde sind wichtig:
+
+  1. DAS HAUS GIFHORN (450.000 DM, ueber die Haelfte von Klas' Anfangs-
+     vermoegen) war nur "geschaetzt 600 TDM" mit "(?)".
+     NACHTRAG 22.11.2026: Das Haus wurde fuer 595.000 DM verkauft (in DM,
+     also vor 2002). 3/4 = 446.250 DM. Die Schaetzung ist damit praktisch
+     bestaetigt; das Risiko ist weitgehend entschaerft. Es fehlt nur noch
+     der Kaufvertrag.
+  2. HILLE WOHNTE 1992 - 1994 NOCH IN GIFHORN, BAERLAPPWEG 1, also in
+     Klas' Haus. Der Postweg war "vermietet". Das passt zu Szenario A.
+  3. DIE AUFSTELLUNGEN SIND NICHT VON HILLE UNTERSCHRIEBEN und auf
+     "Januar 1991" datiert, nicht auf den 20.11.1992. Keine Vermutung der
+     Richtigkeit nach § 1377 Abs. 1 BGB; sie sind Privaturkunden von Klas.
+  4. "HAUSANTEIL HL" 2009 IST VERMUTLICH KEIN ERBE VON GUNDULA, sondern
+     der Verkauf von Klas' eigenem 3/8-Anteil am Haus Luebeck. Der steckt
+     schon in seinem Anfangsvermoegen. Ihn zusaetzlich als Erbe
+     anzusetzen, waere eine Doppelzaehlung.
+
+KEINE RECHTSBERATUNG. Alle Zahlen grob.
+
+
+-------------------------------------------------------------------------------
+1. DIE AUFSTELLUNG VON KLAS (1992_klas_vermoegen.01 - .04.pdf, 1992.klas.xlsx)
+-------------------------------------------------------------------------------
+
+  Ueberschrift: "Anfangsvermoegen Klas Krueger im Januar 1991 vor
+  Eheschliessung mit Hille Krueger ... (Offizielle Eheschliessung
+  20.11.92 - zusammengezogen und zusammengewirtschaftet 2/91)"
+  Grundlage: Finanzstatus per 21.08.1989 nach dem Tod von Marianne
+  (17.08.1989), aufgestellt zur Erbauseinandersetzung mit Bernd und
+  Fabian (unterschrieben "16.9.89 K. Krueger").
+
+  Posten                                   |      DM | Herleitung
+  -----------------------------------------+---------+----------------------
+  Vermoegen ohne Haeuser                   | 168.700 | Status 1989:
+                                           |         | 286.700 DM gesamt
+                                           |         | (ohne Gifhorn) minus
+                                           |         | 58.000 Zugewinn
+                                           |         | Luebeck minus 60.000
+                                           |         | Erbe Bernd + Fabian
+  -----------------------------------------+---------+----------------------
+  3/8 Haus Luebeck                         | 161.300 | Gutachten 12.12.1985:
+                                           |         | 430 TDM
+  -----------------------------------------+---------+----------------------
+  3/4 Haus Gifhorn                         | 450.000 | "geschaetzt 600 TDM",
+                                           |         | Wert mit "(?)"
+  -----------------------------------------+---------+----------------------
+  Summe                                    | 780.000 |
+  -----------------------------------------+---------+----------------------
+  LV Hannoversche 570339-00                |  58.555 | "1.10.92 genau"
+  LV Hannoversche 570339-35                |   7.899 | "1.6.92 genau" (Hand-
+                                           |         | schrift evtl. 9.899)
+  LV Victoria Direktversicherung           |  22.400 | 2/3 der Beitraege
+                                           |         | 1977 - 1991, geschaetzt
+  -----------------------------------------+---------+----------------------
+  Lebensversicherungen                     |  88.854 | (Excel; im Original
+                                           |         | grob 86.400)
+  -----------------------------------------+---------+----------------------
+
+  Die Seiten 1992_klas_vermoegen.02 zeigen den Status per 21.08.1989 im
+  Einzelnen: Wertpapiere (u. a. Busch-a-Briefe), Sparbuecher, Giro,
+  Depot Marianne; minus Schulden 225.608 DM (Bausparkasse und
+  Arbeitgeber, vermutlich Finanzierung Gifhorn), Hausrat, Auto.
+
+  BEWERTUNG
+  - STARK: 3/8 Luebeck (Gutachten), Lebensversicherungen ("genau").
+  - MITTEL: 168.700 DM Geldvermoegen - es ist der Stand August 1989,
+    nicht November 1992. Dazwischen liegen drei Jahre. Wurden die
+    Schulden von 225.608 DM bis 1992 getilgt oder sind sie noch
+    abzuziehen? Ist die Bausparkassen-Schuld im Hauswert schon
+    beruecksichtigt?
+  - SCHWACH: 3/4 Gifhorn 450.000 DM - Schaetzung von Klas selbst, mit
+    Fragezeichen. NACHTRAG: Verkaufspreis 595.000 DM bestaetigt die
+    Schaetzung (3/4 = 446.250 DM). Jetzt GUT GESTUETZT.
+    3/4, weil Bernd und Fabian je 1/8 hielten (siehe Seite 3: "an dem
+    Bernd und Fabian zu je 1/8 beteiligt sind").
+  - SCHULDEN: Die 225.608 DM (1989) sind beim Geldvermoegen (168.700 DM)
+    schon abgezogen, nicht beim Haus. Tilgung bis 1992 erhoeht das
+    Anfangsvermoegen eher.
+  - DATUM: Januar 1991 statt 20.11.1992. Fuer den Zugewinn zaehlt der
+    Tag der Eheschliessung. Die Aufstellung muss auf diesen Tag
+    fortgeschrieben werden.
+  - UNTERSCHRIFT: Nur Klas (Seite 3 "K." bzw. "Kg."). Hille hat nicht
+    unterschrieben. § 1377 Abs. 1 BGB greift nicht; Beweiswert als
+    zeitnahe Privaturkunde.
+
+  WIRKUNG DES HAUSES GIFHORN (Szenario A, § 1380: 67.000, Gundula 35.500,
+  ohne latente Steuer):
+    Gifhorn 450.000 DM (wie Aufstellung)   ca. 375.000 EUR Forderung
+    Gifhorn 300.000 DM                     ca. 437.000 EUR (+62.000)
+    Gifhorn nicht belegt (0)               ca. 561.000 EUR (+186.000)
+
+
+-------------------------------------------------------------------------------
+2. DIE AUFSTELLUNG ZU HILLE (1992_hille_vermoegen.01.pdf)
+-------------------------------------------------------------------------------
+
+  Ueberschrift: "Anfangsvermoegen Hille Krueger im Januar 91 vor der
+  Eheschliessung am 20.11.92 (zusammengezogen am 1.4.91)"
+
+  Depotwert Commerzbank                          64.300 DM
+  dito Bundesschuldenverwaltung                  48.000 / 29.000 DM
+  dito Dekafonds + Dekarent                      14.500 DM
+  Mobiles Vermoegen                             155.800 DM
+
+  Immobilienbesitz (100 % allen Immobilienbesitzes im Raum Oldenburg):
+  - Haus Wardenburg, Postweg 13 (+ Grundstueck 800 m2), Einheitswert,
+    VERMIETET
+  - Landwirtschaftliche Flaechen: Hoevener Marsch (2 Teilstuecke,
+    verpachtet); Grundstueck Hengstlage 4.612 m2 (verpachtet/Gassonde);
+    Grundstueck ca. 1.600 m2 Ackerland (nicht verpachtet)
+  - mit Bleistift: Acker 110.000, Haus Postweg 300.000
+
+  BELEGE IM PDF
+  - Commerzbank Depot-Wertberechnung per 10.07.1993: 64.280 DM
+  - Bundesschuldenverwaltung Jahresauszug per 31.12.1992: 48.017 DM
+    (Schatzbriefe) und Eintragung 13.01.1993: Bundesschatzanweisung
+    10.000 DM + Schatzbriefe 18.500 DM (= ca. 29.000 DM)
+  - Deka-Depotauszug per 31.12.1993: 1.431 + 13.080 DM (= ca. 14.500)
+  - Hilles Brief vom 13.02.1993 ("seit 20.11.92 heisse ich Hille Krueger")
+  - Adresse Hille 1992 - 1994: BAERLAPPWEG 1, GIFHORN
+
+  BEWERTUNG
+  - Das mobile Vermoegen ist durch Bankbelege von 12/1992 bis 12/1993
+    gut gestuetzt - nah am Stichtag. FUER HILLES SEITE STARK. Anne
+    braucht diese Belege; sie liegen bei Bernd.
+  - Postweg und Acker: nur Bleistiftwerte, beim Postweg ausdruecklich
+    "Einheitswert" (der Einheitswert ist ein Steuerwert und meist weit
+    unter dem Verkehrswert; 300.000 DM ist also wohl Klas' Schaetzung).
+  - "Vermietet" und Hilles Wohnsitz in Gifhorn 1992 - 1994 sprechen dafuer,
+    dass Hille den Postweg am 20.11.1992 noch besass -> SZENARIO A.
+  - Hoeven ist schon 1991 da ("Hoevener Marsch, 2 Teilstuecke"). Das Erbe
+    vom Vater lag also VOR der Ehe. Es steckt im Acker (110.000 DM) und
+    erhoeht Hilles Anfangsvermoegen NICHT zusaetzlich. Punkt erledigt.
+  - Hilles Adresse in Gifhorn passt zu "zusammengezogen am 1.4.91": Sie
+    lebte ab 1991 bei Klas, der Postweg war vermietet. Ein Erloes aus dem
+    Postweg oder die Mieten koennen spaeter in ihr Vermoegen geflossen
+    sein (z. B. DI Plaza 1994, 100.000 DM).
+
+
+-------------------------------------------------------------------------------
+3. TREUHAND FABIAN (20190131.treuhand_fabi.pdf)
+-------------------------------------------------------------------------------
+
+  Klas' Notiz "Aufteilung des von Gruener-Fisher zu verwaltenden
+  Vermoegens zwischen Fabian und Klas per 20.10.2018", datiert/gezeichnet
+  31.01.2019 (Kuerzel K):
+    - Fabian hat am 27.09.2018 100.000 EUR ueberwiesen, eingezahlt ins
+      Fisher-Depot.
+    - Klas' comdirect-Depot (ca. 490.000 EUR) wurde verkauft und
+      uebertragen; nach Steuern und Gebuehren 476.524,36 EUR.
+    - Anfangswert 576.524,36 EUR: Fabian 17,35 %, Klas 82,65 %.
+    - Fabian traegt 17,35 % der Gebuehren; ihm gehoeren 17,35 % des
+      Vermoegens, "wenn er aussteigt".
+
+  BEWERTUNG
+  - Das ist die schriftliche Treuhandabrede, die bisher fehlte. Zeitnah,
+    von Klas, mit klarer Quote. STARKER BELEG.
+  - Pruefen: Entsprach die Auszahlung vom 05.09.2023 (166.111,34 EUR)
+    17,35 % des Fisher-Depotwerts 09/2023 (also Depot ca. 957.000 EUR)?
+    Dann ist sie keine Schenkung, und das Risiko von ca. +29.000 EUR
+    entfaellt. Fisher-Quartalsbericht 3/2023 ansehen.
+  - Nebenbefund: Klas' Depot war 10/2018 ca. 476.500 EUR nach Steuern.
+    Die latente Steuer im Fisher-Depot beginnt also bei Einstands-
+    werten ab 2018 - das passt zur Anfrage an Fisher.
+
+
+-------------------------------------------------------------------------------
+4. HILLES SCHENKUNGEN 2022 (20220530.hille_endvermoegen.pdf)
+-------------------------------------------------------------------------------
+
+  Klas' Aufzeichnungen:
+  - Hille verkaufte ca. 2004 ihren Acker, um "ihren Anteil an der
+    Eigentumswohnung Uferstrasse 2 zu finanzieren".
+  - Ab 2005 bekam Hille aus dem GEMEINSAMEN Konto jaehrlich den
+    Gegenwert der Ackerpacht (1.455 EUR) auf ein Sparda-Sparkonto.
+  - 10/2019: Sparda-Konto aufgeloest (10.972,54 EUR), zusammen mit
+    Zuzahlungen von Klas (5.000 + 4.300 EUR) und vom gemeinsamen Konto
+    (1.600 EUR) = 21.872,54 EUR, angelegt in Stuttgarter Aktien- und
+    Dividendenfonds in einem Zweitdepot auf Klas' Namen ("das Hille
+    gehoert"; comdirect Kundennr. 102 1282375).
+  - 30.05.2022: Schenkung von Hille an Anne und Jan, je 15.000 EUR
+    (Garantiesumme). Fondsverkauf, Rest aus dem LzO-Konto. Ausgezahlt
+    19.07.2022 (Jan) und 25.07.2022 (Anne).
+  - 04.11.2022: Aufloesung des Zweitdepots (Zeitleiste).
+
+  BEWERTUNG
+  - Schenkungen Hilles 2022: 30.000 EUR (nicht 24.000). Hinzurechnung bei
+    Hille (§ 1375 Abs. 2 BGB). Wirkt nur in Szenario B (dort ca.
+    -2.700 EUR gegenueber 24.000).
+  - Der Ackerverkauf 2004 fuer "ihren Anteil" an der Wohnung bestaetigt
+    die Deutung der comdirect-Buchungen (zugewinnausgleich_kto_
+    comdirect.txt, Abschnitt 1) und stuetzt § 1380 BGB fuer Klas' Anteil.
+  - Die Zuzahlungen von Klas 2019 (9.300 EUR) und die Pacht-Ersatz-
+    zahlungen ab 2005 aus dem gemeinsamen Konto sind weitere kleine
+    Zuwendungen an Hille. Sie flossen 2022 in die Schenkung; wirtschaft-
+    lich hat Klas also einen Teil von Hilles Schenkung finanziert.
+  - Das Zweitdepot lief auf Klas' Namen. Wurde es am 04.11.2022 aufgeloest,
+    ist es am Stichtag nicht mehr da. Gut.
+
+
+-------------------------------------------------------------------------------
+5. IMMOBILIENFONDS DI PLAZA (1994 und 2025)
+-------------------------------------------------------------------------------
+
+  - Zeichnung 14.06.1994: 100.000 DM, Kommanditbeteiligung FUNDUS Fonds 28
+    (Frankfurter Allee Plaza, Berlin), Adresse Hille noch Gifhorn.
+  - 21.02.2025: Beteiligungskapital 50.000 EUR (Nennwert), anteilige
+    Einkuenfte 2023: -149,82 EUR. Laut Anne heute nur ca. 1/3 wert.
+
+  BEWERTUNG
+  - Erwerb 1994, also WAEHREND der Ehe. Gehoert nicht zum Anfangsvermoegen.
+  - Im Endvermoegen mit dem Wert am 05.02.2026: ca. 16.700 EUR (1/3 von
+    50.000 EUR).
+  - Woher kamen die 100.000 DM 1994? Vermutlich aus Hilles mobilem
+    Vermoegen (155.800 DM) - plausibel, keine Zuwendung von Klas. Wenn
+    doch von Klas: weitere Zuwendung nach § 1380.
+  - Ob der Fonds im Verzeichnis ueber ca. 400.000 EUR steht, bleibt offen
+    (EV_HILLE_ZUSATZ im Skript). Wirkt nur in Szenario B.
+
+
+-------------------------------------------------------------------------------
+6. GUTACHTEN UFERSTRASSE (gutachten_uferstrasse.txt)
+-------------------------------------------------------------------------------
+
+  Kurzbewertung Fritz Wuebbenhorst GmbH (Cord Grasse):
+  - Penthouse, 3 Zimmer, 106 m2, Baujahr 2003, guter Zustand
+  - Seniorenresidenz, Servicepauschale; vom Gutachter als neutral
+    gewertet
+  - unvermietet, Verkehrswert 380.000 EUR (ca. 3.585 EUR/m2)
+  - Kurzform; Grundbucheintraege nicht beruecksichtigt
+  - Datum im Text nicht genannt (laut Bernd Ende 2025)
+
+  BEWERTUNG: Wie bisher. Belastbar, keine Wirkung in Szenario A.
+  Grundbuch: Steht noch Klas' Niessbrauch aus dem Testament 2013 im
+  Grundbuch? Dann waere er mit dem Tod von Klas erloschen - kein
+  Wertabzug am Stichtag.
+
+
+-------------------------------------------------------------------------------
+7. ERBSCHEIN MUTTER, STERBEURKUNDE GUNDULA, TESTAMENT
+-------------------------------------------------------------------------------
+
+  ERBSCHEIN ELSBETH KRUEGER (AG Luebeck 5 VI 1285/98, 22.12.1998)
+  - gest. 23.11.1998 in Luebeck. Erben je 1/4: Gundula Krueger (Hamburg),
+    Birgit Kolkmeyer geb. Krueger (Dorsten), Klas Krueger, Anna-Katharina
+    Delaneau geb. Krueger (Paris).
+  - Sparkasse zu Luebeck: Konto erloschen, Gesamtobligo per 30.11.1998 in
+    DM.
+  - Bestaetigt: Erbe Mutter, 1/4, in DM (ca. 15.300 EUR).
+  - Kolkmeyer und Delaneau sind SCHWESTERN von Klas, keine Nichten. Bei
+    Gundulas Tod 2009 erbten also wohl die drei Geschwister je 1/3 -
+    passt zu den drei gleichen Anteilen (je 2.810 EUR Steuereinbehalt).
+
+  STERBEURKUNDE GUNDULA (Standesamt Hamburg-Eimsbuettel, S 828/2009)
+  - Tod 10.05.2009, 14:00 Uhr. Letzter Wohnort vermutlich Hamburg
+    (Erbschein 1998: Viewenburger Weg 8, 22455 Hamburg).
+  - Nachlassgericht daher vermutlich AG HAMBURG, nicht Luebeck.
+
+  "HAUSANTEIL HL" 11/2009 - NEU EINGEORDNET
+  - Klas besass 3/8 am Haus Luebeck (Aufstellung, 161.300 DM). HL =
+    Luebeck. Gundula lebte in Hamburg.
+  - Wahrscheinlicher: Die Geschwister haben 2009 das Haus Luebeck
+    verkauft, und die 50.000 EUR waren Klas' ERLOES SEINES EIGENEN
+    ANTEILS. Der ist schon Anfangsvermoegen. Als zusaetzliches Erbe
+    angesetzt waere er doppelt gezaehlt.
+  - Moeglich auch: Gundula hatte ebenfalls einen Anteil, und ein Teil
+    der 50.000 EUR war ihr vererbter Anteil. Klaeren.
+  - Fuer die Berechnung vorsichtig: Erbe Gundula 35.500 EUR (ohne HL).
+    Bernds Ansatz 85.500 EUR nur, wenn belegt ist, dass "Hausanteil HL"
+    aus Gundulas Nachlass stammt.
+
+  TESTAMENTSEROEFFNUNG (01a_testament_eroeffnung.pdf)
+  - Eroeffnet 21.04.2026 "bis auf den eingeklammerten Teil (§§ 3 + 4 der
+    Urkunde)" - also ohne Hilles Verfuegungen. Nichts Neues fuer den
+    Zugewinn.
+
+
+-------------------------------------------------------------------------------
+8. ZEITLEISTE - WEITERE PUNKTE (zugewinn_berechnung.timeline.txt)
+-------------------------------------------------------------------------------
+
+  - 14.04.2004: Klas schenkt Bernd und Fabian je 8.601 EUR.
+  - 30.11.2009: Klas schenkt Bernd einen VW Caddy Maxi.
+    Beide mehr als 10 Jahre vor dem 05.02.2026: keine Hinzurechnung.
+  - 04.11.2022: Aufloesung Zweitdepot 128 23 75 (Hilles Fonds).
+  - Einkommensteuerbescheide 1990/1991 (Klas) und 1992/1993 (Klas und
+    Hille) liegen vor. Die Kapitalertraege 1992 zeigen beide Vermoegen
+    zum Stichtag. GUTER ZUSATZBELEG fuer Klas' Geldvermoegen 1992 und
+    fuer Hilles mobiles Vermoegen.
+  - Tippfehler: "30.09.1969" muss 30.09.1996 sein (Ausscheiden VW).
+
+
+-------------------------------------------------------------------------------
+9. WAS SICH AN DER RECHNUNG AENDERT
+-------------------------------------------------------------------------------
+
+  - Anfangsvermoegen Klas jetzt in Einzelposten (gleiche Summe,
+    Lebensversicherungen 88.854 statt 86.400 DM): ca. -1.000 EUR.
+  - Schenkungen Hilles 30.000 statt 24.000 EUR: nur Szenario B, ca.
+    -2.700 EUR.
+  - Erbe Gundula: Varianten 35.500 (ohne HL) und 85.500 EUR (mit HL);
+    planerisch eher 35.500.
+  - Hoeven-Erbe: vor der Ehe, keine Wirkung.
+
+  ERGEBNIS (Szenario A, wahrscheinlich):
+    ohne latente Steuer:   ca. 319.000 - 419.000 EUR
+    mit latenter Steuer:   ca. 232.000 - 332.000 EUR
+  Planungswert (A, § 1380: 67.000, Gundula 35.500):
+    ohne latente Steuer ca. 375.000 EUR, mit ca. 287.000 EUR
+
+
+-------------------------------------------------------------------------------
+10. NAECHSTE SCHRITTE (NEU GEORDNET)
+-------------------------------------------------------------------------------
+
+  [ ] 1. HAUS GIFHORN: VERKAUF FUER 595.000 DM BEKANNT (Nachtrag
+         22.11.2026). Noch zu beschaffen:
+         - Kaufvertrag (Datum, Verkaeufer, Anteile 3/4 Klas, je 1/8 Bernd
+           und Fabian?) - Grundakte AG Gifhorn oder eigene Unterlagen
+         - je nach Verkaufsjahr ggf. kleine Rueckrechnung auf 1992
+         - "REST HAUS" 01/2005 (40.000 EUR) passt nicht zum Verkauf in
+           DM vor 2002: Herkunft klaeren (Restzahlung? Luebeck?)
+  [ ] 2. SCHULDEN 1989 - 1992 KLAEREN
+         Bausparkasse und Arbeitgeber 225.608 DM (1989): Stand am
+         20.11.1992. Sind sie im Hauswert schon abgezogen? Sonst mindern
+         sie das Anfangsvermoegen.
+  [ ] 3. EINKOMMENSTEUERBESCHEIDE 1992/1993 auswerten (Kapitalertraege
+         als Stuetze fuer das Geldvermoegen am Stichtag).
+  [ ] 4. FISHER: Einstandskurse (Anfrage liegt vor) und Depotwert
+         09/2023 fuer die Treuhand-Pruefung.
+  [ ] 5. HAUS LUEBECK: Verkauf 2009? Wer waren die Eigentuemer, wie
+         wurde der Erloes verteilt? Klaert "Hausanteil HL".
+  [ ] 6. NACHLASS GUNDULA: Nachlassgericht vermutlich AG Hamburg.
+  [ ] 7. HILLES BELEGE 1992/93 (Commerzbank, Bundesschuldenverwaltung,
+         Deka) mit dem Anwalt besprechen, bevor sie weitergegeben
+         werden. Sie stuetzen Hilles Anfangsvermoegen.
+
+
+===============================================================================
+Grundlagen: zugewinn_berechnung\1992_klas_vermoegen.01 - .04.pdf,
+            1992.klas.xlsx, 1992_hille_vermoegen.01.pdf,
+            20190131.treuhand_fabi.pdf, 20220530.hille_endvermoegen.pdf,
+            19940614 / 20250221.Hille.DI_Plaza.pdf,
+            gutachten_uferstrasse.txt, else_krueger.erbschein.pdf,
+            gundula_sterbeurkunde.pdf, 01a_testament_eroeffnung.pdf,
+            zugewinn_berechnung.timeline.txt, berechnung_grob.py
+Erstellt: 22.11.2026. Keine Rechtsberatung. Alle Zahlen grob.
+===============================================================================
