@@ -130,6 +130,13 @@ TEIL B - FRAGEN AN DEN ANWALT (nach Gewicht)
         den 20.11.1992 fortschreiben? Schulden 1989 (225.608 DM) zum Stichtag?
         Hilles Belege 1992/93 (Commerzbank, Bundesschuld, Deka) liegen bei
         uns - wie damit umgehen?
+     0a) Einkommensteuerbescheide 1990 - 1993 liegen vor
+        (auswertung_steuerbescheide.txt). Sie zeigen eine bisher
+        unbekannte Beteiligung von Klas an einer Bauherren-/Erwerber-
+        gemeinschaft (FA Duesseldorf; Verluste 1992 -51.747 DM, 1993
+        -66.783 DM). Wie ist sie im Anfangsvermoegen anzusetzen (Wert
+        minus Schulden am 20.11.1992; § 1374 Abs. 3 BGB negatives
+        Anfangsvermoegen)? Muessen wir sie offenlegen?
      a) Wie stark ist sie als Beweis (§ 1377 BGB), je nachdem wer sie
         unterschrieben hat?
      b) Wie legen wir sie vor? Muss/sollte Hilles Teil mitvorgelegt werden?
