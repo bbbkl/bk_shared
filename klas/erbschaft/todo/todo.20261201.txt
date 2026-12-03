@@ -19,19 +19,20 @@ DIESE WOCHE
 -------------------------------------------------------------------------------
 
 [ ] 1. ANWALT BEAUFTRAGEN
-       - Terminanfrage mit Fabian abstimmen und an einen Fachanwalt fuer
-         Erbrecht schicken (zugewinn_berechnung\info_anfragen\
-         anwalt_terminanfrage.txt).
+       - 2 - 3 Kanzleien heraussuchen (DAV-Anwaltauskunft, Arbeits-
+         gemeinschaft Erbrecht, DVEV; bevorzugt Oldenburg/Region) und
+         die Terminanfrage gleichzeitig an alle schicken
+         (zugewinn_berechnung\info_anfragen\anwalt_terminanfrage.txt -
+         jetzt mit Kollisionspruefung und Abrechnungsmodell).
+       - Auswahl nach Antwortzeit, Fachkunde, Kostenangebot
+         (zugewinn_berechnung\25_anforderungen_anwalt.txt).
        - Ziel: Termin vor dem 13.12.
-       - Sachverhaltsuebersicht und Fragenliste mitschicken
-         (zugewinn_berechnung\25_anwalt_sachverhalt_fragen.txt).
+       - Sachverhaltsuebersicht und Fragenliste erst nach Zusage
+         schicken (zugewinn_berechnung\25_anwalt_sachverhalt_fragen.txt).
 
-[ ] 2. ANFRAGE AN FISHER ABSCHICKEN
-       (zugewinn_berechnung\info_anfragen\fischer_steuer_anfrage.txt)
-       - Einstandskurse fuer die latente Steuer (ca. -88.000 EUR)
-       - Depotwert 09/2023 fuer die Pruefung der Treuhand mit Fabian
-       - Vorher die Hinweise unter dem Text loeschen und den Satz zur
-         Kirchensteuer pruefen.
+[x] 2. ANFRAGE AN FISHER ABGESCHICKT (01.12.2026)
+       Von Herrn Hoffmann an comdirect weitergereicht, dauert. Punkt 5
+       (Depotwert 09/2023) weggelassen.
 
 [ ] 3. RUHEN DES VERFAHRENS MIT ANNE KLAEREN
        Der Ruhensantrag laeuft nur bis nach dem 13.12. Endet er ohne
@@ -44,6 +45,14 @@ DIESE WOCHE
 -------------------------------------------------------------------------------
 PARALLEL: KLAS' ORDNER DURCHSEHEN (nach Wirkung)
 -------------------------------------------------------------------------------
+
+[~] 4a. ORDNER-ANFRAGE AN FABIAN GESCHICKT (01.12.2026)
+        Erste Antwort: Haus Luebeck 10/2009 fuer 320.000 EUR verkauft.
+
+[ ] 4b. HAUS LUEBECK (NEU, HOCH)
+        Kaufvertrag 10/2009 (Verkaeufer und Anteile) und Grundbuch.
+        Wem gehoerten die uebrigen 5/8? Hat Klas Anteile von der Mutter
+        (1998) oder Gundula (2009) geerbt? Das senkt die Forderung.
 
 [ ] 4. BETEILIGUNG BAUHERREN-/ERWERBERGEMEINSCHAFT (FA DUESSELDORF)
        Neuer offener Punkt (auswertung_steuerbescheide.txt).
@@ -59,9 +68,7 @@ PARALLEL: KLAS' ORDNER DURCHSEHEN (nach Wirkung)
        - Police der Victoria (22.400 DM nur geschaetzt)
        - Hannoversche -35: 7.899 oder 9.899 DM?
 
-[ ] 7. HAUS LUEBECK
-       Gutachten 12.12.1985 und Verkauf 2009 - klaert, was "Hausanteil HL"
-       war (eigener Anteil oder Erbe Gundula).
+[ ] 7. HAUS LUEBECK - siehe 4b.
 
 [ ] 8. SCHULDENSTAND AM 20.11.1992
        Bausparkasse und Arbeitgeber (1989: 225.608 DM).

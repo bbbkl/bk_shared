@@ -1,6 +1,6 @@
 ===============================================================================
 OFFENE INFORMATIONEN FUER DIE ZUGEWINNBERECHNUNG
-Stand 22.11.2026
+Stand 01.12.2026 (zuerst 22.11.2026)
 ===============================================================================
 
 KURZ GESAGT
@@ -19,12 +19,24 @@ KEINE RECHTSBERATUNG. Alle Wirkungen grob.
   ---+----------------------------+-------------------------+-----------+--------
   1  | Einstandskurse je Position | latente Steuer          | ca.       | Fisher
      | zum 05.02.2026             |                         | -88.000   | (fischer_
-     | [ ] (Entwurf fertig)       |                         |           | steuer_
-     |                            |                         |           | anfrage)
+     | [~] ANGEFRAGT 01.12.2026,  |                         |           | steuer_
+     |     von Fisher an comdirect|                         |           | anfrage)
+     |     weitergereicht         |                         |           |
   ---+----------------------------+-------------------------+-----------+--------
-  2  | Depotwert Fisher 09/2023   | Treuhand Fabian: ent-   | sonst ca. | Fisher
-     | [ ] (in Fisher-Anfrage     | sprachen 166.111 EUR    | +29.000   | (Punkt 5)
-     |     Punkt 5)               | seinen 17,35 %?         |           |
+  2  | Depotwert Fisher 09/2023   | Treuhand Fabian: ent-   | sonst ca. | Fabian
+     | [ ] NICHT mit angefragt;   | sprachen 166.111 EUR    | +29.000   | oder
+     |     Fabians Unterlagen     | seinen 17,35 %?         |           | spaeter
+     |     oder spaeter ueber den |                         |           | Anwalt
+     |     Anwalt                 |                         |           |
+  ---+----------------------------+-------------------------+-----------+--------
+  2a | HAUS LUEBECK (NEU, HOCH)   | Wem gehoerten die       | Erbanteile| Fabian,
+     | Verkauf 10/2009 fuer       | uebrigen 5/8? Erbte     | am Haus   | Klas'
+     | 320.000 EUR (Fabian)       | Klas Anteile von der    | senken die| Ordner,
+     | [ ] Kaufvertrag 2009 mit   | Mutter (1998) oder      | Forderung | Grund-
+     |     Verkaeufern/Anteilen   | Gundula (2009)?         | (einige   | buch
+     | [ ] Grundbuchauszug        | Bei comdirect nur       | 10.000)   | Luebeck
+     |     Luebeck                | 50.000 von 120.000 EUR  |           |
+     |                            | (3/8) angekommen        |           |
   ---+----------------------------+-------------------------+-----------+--------
   3  | LzO-Auszuege 2003 - 03/2005| Herkunft "Kaufpreis"    | 67.000 vs.| LzO
      | [ ] (Entwurf fertig)       | 02/2003, Sparraten,     | 103.000   | (lzo_

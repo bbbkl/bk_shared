@@ -45,8 +45,21 @@ Ausschlagung haben, sollte eine kurzfristige Erreichbarkeit auch im
 Dezember und Januar moeglich sein.
 
 Wir stellen uns eine Beratung im Hintergrund vor; nach aussen wuerden
-wir zunaechst selbst auftreten. Wir bitten um einen Hinweis zu Ihren
-Konditionen (Erstberatung, Stundensatz).
+wir zunaechst selbst auftreten. Einen Prozess streben wir nicht an.
+
+Zur Abrechnung: Fuer den Einstieg denken wir an eine Erstberatung. Fuer
+die weitere Beratung bevorzugen wir eine Verguetungsvereinbarung auf
+Stundenbasis mit einer Obergrenze fuer die erste Phase oder Pauschalen
+fuer klar umrissene Arbeitspakete (z. B. Strategiegespraech, Pruefung
+der Berechnung des Notariats). Bitte teilen Sie uns Ihre Konditionen mit
+(Kosten der Erstberatung und ob sie angerechnet wird, Stundensatz,
+Abrechnungstakt).
+
+Fuer Ihre Kollisionspruefung: Gegenseite sind Frau Hille Krueger
+(vertreten durch ihre Betreuerin Frau Dr. Anne Weniger, Wardenburg) und
+Herr Jan Trueper (Berlin). Beteiligt sind ausserdem das Notariat
+Schwackenberg (Kreft, Wehage, Schwackenberg & Freericks, Oldenburg) und
+Herr RA Jonas Binder als Verfahrenspfleger.
 
 Eine Sachverhaltsuebersicht, Fragenliste und die wichtigsten Unterlagen
 koennen wir vorab per E-Mail schicken. Ein Termin vor Ort in Oldenburg
@@ -57,7 +70,7 @@ Mit freundlichen Gruessen
 Bernd Krueger
 Auf der Vogelweide 8, 67663 Kaiserslautern
 E-Mail: bbbk@gmx.de
-Telefon: [bitte ergaenzen]
+Telefon: 06374 800243 tagsüber Büro
 
 Fabian Krueger
 Sandfurter Weg 26 B, 26133 Oldenburg
@@ -74,12 +87,23 @@ HINWEISE (NICHT MITSENDEN)
     (Notariat rechnet), nicht RA Binder, nicht Notarin Lockmann.
     Oldenburg ist praktisch (Fabian vor Ort, Gerichte, Notariat); per
     Video geht auch eine Kanzlei andernorts.
-  - Vor dem Senden pruefen, ob die Kanzlei Anne, Jan oder Hille vertritt
-    oder vertreten hat (Interessenkonflikt). Den Namen "Weniger" bzw.
-    "Trueper" erst im Gespraech nennen.
+  - KORREKTUR 01.12.2026: Die Namen der Gegenseite gehoeren in die erste
+    Mail (Kollisionspruefung). Die Schweigepflicht gilt schon fuer die
+    Anfrage. Steht jetzt im Text.
+  - Anfrage an 2 - 3 Kanzleien gleichzeitig, Auswahl nach Antwortzeit,
+    Fachkunde und Kostenangebot (25_anforderungen_anwalt.txt).
+  - Suche: DAV-Anwaltauskunft (Fachanwalt Erbrecht / Familienrecht,
+    Ort Oldenburg), Arbeitsgemeinschaft Erbrecht im DAV, DVEV;
+    Fachanwaltstitel pruefen im Bundesweiten Amtlichen Anwalts-
+    verzeichnis (BRAK).
+  - Verguetungsvereinbarung pruefen: Stundensatz, Takt 6 oder 15 Minuten,
+    Obergrenze erste Phase (z. B. 3.000 - 5.000 EUR) mit Vorwarnung,
+    Taetigkeitsnachweis, Auslagen, Bernd und Fabian je zur Haelfte,
+    Regelung fuer Auftreten nach aussen bzw. Prozess.
   - Keine Zahlen ueber die Grobrechnung, keine unguenstigen Details in
     der ersten Mail. Die kommen ins Gespraech
-    (25_anwalt_sachverhalt_fragen.txt).
+    (25_anwalt_sachverhalt_fragen.txt). Unterlagen erst nach Kollisions-
+    pruefung und Zusage.
   - Nach Zusage mitschicken:
       25_anwalt_sachverhalt_fragen.txt, berechnung_grob.txt,
       auswertung_neue_unterlagen.20261122.txt, Testament,
@@ -89,3 +113,57 @@ HINWEISE (NICHT MITSENDEN)
   - Rechtsschutzversicherung: deckt das voraussichtlich nicht
     (Erbfall vor Vertragsbeginn 17.10.2026). Ggf. Fabians Versicherung
     pruefen.
+
+Nadine Brumund // erbrecht, familienrecht + -> kontaktiert 03.12.
+RECHTSANWÄLTIN, NOTARIN
++49 (441) 205 53 50
+brumund@feldhus-brumund.de
+Donnerschweer Str. 205, 26123 Oldenburg
+
+Karin Schulze // erbrecht, familienrecht + -> kontaktiert 03.12.
+RECHTSANWÄLTIN
++49 (4407) 922 15 5
+karin.schulze@ra-wardenburg.de info@ra-wardenburg.de
+Oldenburger Str. 250, 26203 Wardenburg
+
+Leonard Krippner // erbrecht, familienrecht + niete (Vaterschaftsurlaub)
+RECHTSANWALT, NOTAR
++49 (4401) 938 10
+l.krippner@dasrechtsanwaltsbuero.de
+Sielstr. 6, 26919 Brake
+
+Saliha Dilek Peter  // erbrecht, familienrecht + -> kontaktiert 03.12. Möglicher Termin: Do. 10.12. 11 Uhr.
+RECHTSANWÄLTIN, NOTARIN
++49 (4221) 800 97 0
+post@anwaeltehaus-delmenhorst.de
+Yorckstr. 5, 27755 Delmenhorst
+
+Dr. Daniel Knok // erbrecht, familienrecht ++ -> kontaktiert 03.12.
+RECHTSANWALT 
++49 (421) 330 03 945 
+dr.knok@heberling-kollegen.de
+Obernstr. 38-42, 28195 Bremen
+
+Torsten Bruns // erbrecht, familienrecht +
+RECHTSANWALT
++49 (421) 841 33 70
+info@familienrecht-bremen.eu
+Parkallee 5, 28209 Bremen
+
+Patricia Nußmann // erbrecht, familienrecht -
+RECHTSANWÄLTIN, NOTARIN
++49 (421) 348 57 11
+info@nussmann-recht.de
+Parkallee 28, 28209 Bremen
+
+Dr. jur. Jobst-Christian Kasten, LL.M.EUR.  // erbrecht, familienrecht +
+RECHTSANWALT
++49 (421) 2580 46 90
+jckasten@gmx.de
+Humboldtstr. 11-13, 28203 Bremen
+
+Claudia Wiediger
+RECHTSANWÄLTIN  // erbrecht, familienrecht ?
++49 (4441) 926 20
+c.wiediger@lenze-frerker.de
+Burgstr. 8, 49377 Vechta
