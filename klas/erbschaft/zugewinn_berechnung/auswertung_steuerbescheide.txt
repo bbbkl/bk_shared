@@ -18,11 +18,16 @@ liefern drei wichtige neue Befunde:
   3. KLAS HATTE 1992/93 EINE BETEILIGUNG MIT HOHEN VERLUSTEN, die in
      seiner Aufstellung NICHT steht: "Einkuenfte aus einer Grundstuecks-
      gemeinschaft (Finanzamt Duesseldorf)", 1992 -51.747 DM, 1993
-     -66.783 DM ("Bauherren-/Erwerbergemeinschaft"). Das ist ein
-     Steuersparmodell (Immobilie), das Klas vermutlich mit Kredit
-     finanziert hat. Es gehoert zum ANFANGSVERMOEGEN 1992 - mit seinem
-     Wert MINUS der Schulden dafuer. Ergebnis offen: kann das Anfangs-
-     vermoegen erhoehen oder senken. WICHTIGSTER NEUER PRUEFPUNKT.
+     -66.783 DM ("Bauherren-/Erwerbergemeinschaft"). Vermutlich ein
+     Steuersparmodell (Immobilie).
+     BELEGT ist nur: Beteiligung und Verluste 1992/93; 1990/91 gab es
+     sie noch nicht.
+     NICHT BELEGT (nur vermutet): Finanzierung per Kredit, Hoehe von
+     Eigenkapital, Schulden und Wert.
+     ENTSCHEIDEND ZUERST: das DATUM DER ZEICHNUNG. Nach dem 20.11.1992
+     gezeichnet -> kein Anfangsvermoegen, Schulden egal. Davor -> Wert
+     minus etwaige Schulden am 20.11.1992; Ergebnis offen.
+     WICHTIGSTER NEUER PRUEFPUNKT.
 
 Ausserdem: Der Postweg war 1992 vermietet und hatte nach erhoehten
 Abschreibungen nur noch einen steuerlichen Restwert von 71.058 DM. Das
@@ -144,22 +149,33 @@ KEINE RECHTSBERATUNG. Alle Zahlen grob.
     noetig. Der Anwalt kann die Bescheide als Stuetzbeleg verwenden.
 
   NEU: BETEILIGUNG DUESSELDORF - BISHER NICHT BERUECKSICHTIGT
-  Fuer das Anfangsvermoegen zaehlt der Wert am 20.11.1992 MINUS der
-  Schulden dafuer. Bei Bauherren-/Erwerbermodellen der 90er Jahre:
-    - Eigenkapital wird oft zum Teil, der Rest per Kredit finanziert.
-    - Der Verkehrswert lag bei Zeichnung oft UNTER dem Kaufpreis
-      (weiche Kosten).
-    - Moegliche Folgen:
-        a) Wert > Schulden: Klas' Anfangsvermoegen steigt -> gut.
+  ZUERST DAS DATUM DER ZEICHNUNG:
+    - NACH dem 20.11.1992 gezeichnet: kein Anfangsvermoegen; zaehlt nur,
+      wenn noch im Endvermoegen (nicht der Fall). Dann ohne Wirkung.
+    - VOR dem 20.11.1992 gezeichnet: Fuer das Anfangsvermoegen zaehlt der
+      Wert am 20.11.1992 minus etwaiger Schulden dafuer.
+  OB ES SCHULDEN GAB, IST NICHT BELEGT. Hinweise:
+    - FUER einen Kredit: Verluste dieser Hoehe zwei Jahre in Folge sind
+      typisch fuer fremdfinanzierte Bauherrenmodelle (Zinsen erzeugen den
+      Verlust). Klas' Kapitaleinnahmen stiegen 1992/93 weiter - er hat
+      also wohl kein eigenes Kapital abgezogen.
+    - DAGEGEN: Hohe Anfangsverluste entstehen auch ohne Kredit
+      (Gebuehren, Disagio, Abschreibung). Klas verdiente 1992 ca.
+      244.000 DM brutto und konnte auch aus dem Einkommen zahlen.
+    - Die Schulden von 225.608 DM im Status 1989 (Bausparkasse,
+      Arbeitgeber) sind aelter und haben damit NICHTS zu tun.
+    - In den comdirect-Reports ab 2001 keine Spur (auch keine Zinsen);
+      ein Kredit bei Spk Gifhorn oder LzO waere dort nicht sichtbar.
+  Moegliche Folgen bei Zeichnung vor dem 20.11.1992:
+        a) Wert > Schulden (oder keine Schulden): Klas' Anfangsvermoegen
+           steigt -> gut.
         b) Wert < Schulden: Anfangsvermoegen sinkt (seit 2009 auch unter
            0 moeglich, § 1374 Abs. 3 BGB) -> Forderung steigt.
-        c) Gezeichnet NACH dem 20.11.1992: kein Anfangsvermoegen; zaehlt
-           nur, wenn noch im Endvermoegen (nicht der Fall).
     - Weitere Frage: Was wurde aus der Beteiligung? In Klas' Nachlass
       2026 ist sie nicht. Verkauf, Ablauf? Ein Verkaufserloes floss in
       sein spaeteres Vermoegen.
-  -> Unterlagen suchen: Zeichnungsschein, Kreditvertrag, Mitteilungen des
-     FA Duesseldorf, Verkauf. Bis dahin NICHT in die Rechnung.
+  -> Unterlagen suchen (siehe Abschnitt 5). Bis dahin NICHT in die
+     Rechnung.
 
   HILLES ANFANGSVERMOEGEN
   - Mobiles Vermoegen 155.800 DM: bestaetigt. Nicht bestreiten.
@@ -181,12 +197,17 @@ KEINE RECHTSBERATUNG. Alle Zahlen grob.
 -------------------------------------------------------------------------------
 
   [ ] 1. BETEILIGUNG DUESSELDORF klaeren (neu, wichtig)
-         - In Klas' Ordnern suchen: Zeichnungsschein, Treuhandvertrag,
-           Kreditvertrag, jaehrliche Mitteilungen, Verkauf/Abwicklung.
-         - Name der Gesellschaft / des Objekts, Zeichnungsdatum,
-           Eigenkapital, Kredit, Wert 1992.
-         - Ggf. Steuerbescheide 1994 ff. ansehen (Fortsetzung der
-           Verluste/Gewinne, Veraeusserung).
+         - ZUERST: Datum der Zeichnung (Zeichnungsschein, Beitritts-
+           erklaerung, Treuhandvertrag).
+         - Name der Gesellschaft / des Objekts, Kaufpreis, Eigenkapital.
+         - Jaehrliche Abrechnungen des Treuhaenders; Feststellungs-
+           bescheide des FA Duesseldorf (oft bei den ESt-Bescheiden
+           abgeheftet).
+         - Nur falls vorhanden: Finanzierungsvertrag (ein Kredit ist
+           NICHT belegt, nur vermutet).
+         - ESt-Bescheide ab 1994: Laufzeit, Ende, Veraeusserung.
+         - Beim Finanzamt vermutlich nicht mehr zu bekommen (Akten
+           vernichtet).
   [ ] 2. Bescheide als Stuetzbeleg dem Anwalt geben (Klas' Geldvermoegen,
          Szenario A).
   [ ] 3. Hilles Teil der Bescheide (Kapitaleinnahmen, Postweg) mit dem

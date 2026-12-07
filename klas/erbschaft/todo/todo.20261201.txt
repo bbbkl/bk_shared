@@ -50,32 +50,114 @@ PARALLEL: KLAS' ORDNER DURCHSEHEN (nach Wirkung)
         Erste Antwort: Haus Luebeck 10/2009 fuer 320.000 EUR verkauft.
 
 [ ] 4b. HAUS LUEBECK (NEU, HOCH)
-        Kaufvertrag 10/2009 (Verkaeufer und Anteile) und Grundbuch.
         Wem gehoerten die uebrigen 5/8? Hat Klas Anteile von der Mutter
         (1998) oder Gundula (2009) geerbt? Das senkt die Forderung.
+        Vermutung (nicht belegt): Else 1/4, Gundula 1/4 -> Klas erbte
+        1/16 (1998) und 1/12 (2009), zusammen grob -25.000 bis -30.000 EUR.
+        Reihenfolge:
+        1. Fabian nach Anschrift des Hauses und Kaufvertrag 2009 fragen.
+        2. Grundbuchamt Luebeck anrufen und anfragen (ergiebigste Quelle)
+           -> info_anfragen\grundbuchamt_luebeck_anfrage.txt
+        3. Nachlassgericht Luebeck, Akte Else (Az. 5 VI 1285/98)
+           -> info_anfragen\nachlassgericht_luebeck_anfrage.txt
+        4. Nachlassgericht Hamburg, Akte Gundula (siehe Punkt 9)
 
 [ ] 4. BETEILIGUNG BAUHERREN-/ERWERBERGEMEINSCHAFT (FA DUESSELDORF)
        Neuer offener Punkt (auswertung_steuerbescheide.txt).
-       - Zeichnungsschein mit Datum
-       - Kreditvertrag mit Schuldenstand 1992
-       - jaehrliche Mitteilungen
-       - Unterlagen zu Verkauf oder Abwicklung
+       Belegt sind nur die Verluste 1992/93. Ein Kredit ist NICHT belegt,
+       nur vermutet.
+       - ZUERST: Datum der Zeichnung (Zeichnungsschein, Beitritts-
+         erklaerung, Treuhandvertrag). Nach dem 20.11.1992 -> ohne
+         Wirkung.
+       - Name des Objekts, Kaufpreis, Eigenkapital
+       - jaehrliche Abrechnungen, Feststellungsbescheide FA Duesseldorf
+       - nur falls vorhanden: Finanzierungsvertrag
+       - Unterlagen zu Verkauf oder Abwicklung; ESt-Bescheide ab 1994
 
-[ ] 5. KAUFVERTRAG HAUS GIFHORN
-       Datum, Verkaeufer, Anteile (3/4 Klas, je 1/8 Bernd und Fabian).
+[ ] 4c. VERMOEGENSTEUER 1993 (WICHTIGSTER MOEGLICHER FUND)
+        Ein Vermoegensteuerbescheid oder eine -erklaerung auf den
+        01.01.1993 zeigt Klas' Geldvermoegen und Schulden sechs Wochen
+        nach der Hochzeit. Zuerst in den eigenen Ordnern und bei Fabian
+        suchen (oft bei den ESt-Bescheiden abgeheftet).
+        Falls nicht vorhanden: Finanzamt Oldenburg anrufen
+        -> info_anfragen\finanzamt_oldenburg_anfrage.txt
+        (Chance gering; Steuergeheimnis gegenueber Nacherben moeglich.)
+
+[ ] 5. KAUFVERTRAG HAUS GIFHORN UND GRUNDSCHULDEN 1992
+       Datum, Verkaeufer, Anteile (3/4 Klas, je 1/8 Bernd und Fabian),
+       Belastungen am 20.11.1992.
+       Falls nicht in den Ordnern: Grundbuchamt Gifhorn (Bernd war selbst
+       Miteigentuemer, Legitimation einfach)
+       -> info_anfragen\grundbuchamt_gifhorn_anfrage.txt
+
+[ ] 5a. NACHLASSAKTE MARIANNE (GEST. 17.08.1989)
+        Gerichtliche Bestaetigung von Klas' Finanzstatus 1989 (Basis der
+        168.700 DM). Bernd ist selbst Erbe, Legitimation einfach.
+        -> info_anfragen\nachlassgericht_gifhorn_anfrage.txt
 
 [ ] 6. LEBENSVERSICHERUNGEN 1992
        - Police der Victoria (22.400 DM nur geschaetzt)
        - Hannoversche -35: 7.899 oder 9.899 DM?
+       - Nur falls nicht in den Ordnern: bei den Versicherern anfragen
+         (Hannoversche heute VHV-Gruppe, Victoria heute ERGO).
 
 [ ] 7. HAUS LUEBECK - siehe 4b.
 
 [ ] 8. SCHULDENSTAND AM 20.11.1992
-       Bausparkasse und Arbeitgeber (1989: 225.608 DM).
+       Bausparkasse und Arbeitgeber (1989: 225.608 DM). Teilweise ueber
+       Grundbuch Gifhorn (Punkt 5) und Vermoegensteuer 1993 (Punkt 4c)
+       zu klaeren.
 
 [ ] 9. NACHLASSAKTE GUNDULA
-       Kann schon jetzt beim AG Hamburg angefordert werden. Betrifft nur
-       Klas' Seite.
+       ZIEL: Belegen, was Klas 2009 von Gundula geerbt hat (Erbquote,
+       Nachlasswerte, insbesondere ein Anteil am Haus Luebeck). Das ist
+       privilegierter Erwerb (§ 1374 Abs. 2 BGB) und senkt die Forderung.
+
+       AN WEN
+       Amtsgericht Hamburg, Nachlassgericht (Abteilung fuer Nachlass-
+       sachen). Zustaendig ist das Gericht am letzten Wohnsitz: Gundula
+       wohnte in Hamburg (1998: Viewenburger Weg 8, 22455 Hamburg;
+       Sterbeurkunde Standesamt Hamburg-Eimsbuettel). Fuer 22455 vermutlich
+       das AG Hamburg selbst (nicht Altona, Barmbek usw.) - beim Anruf
+       bestaetigen lassen.
+
+       VORHER ANRUFEN - JA
+       - Klaeren: Ist das AG Hamburg zustaendig? Unter welchem Akten-
+         zeichen liegt die Akte? Gibt es sie noch (Testamente und Erb-
+         scheinsakten werden sehr lange aufbewahrt)?
+       - Fragen, ob die Anfrage per Post, E-Mail oder Fax geht und welche
+         Nachweise verlangt werden.
+       - Mit Aktenzeichen geht der schriftliche Antrag deutlich schneller.
+
+       WAS ANFORDERN (Akteneinsicht nach § 13 FamFG, praktisch als
+       Kopien)
+       - Erbschein (Erben und Quoten)
+       - Testament oder Eroeffnungsprotokoll, falls vorhanden
+       - Nachlassverzeichnis bzw. Wertangaben im Erbscheinsantrag
+       - Unterlagen zum Grundbesitz (Haus Luebeck), falls in der Akte
+
+       WAS ALS LEGITIMATION MITSCHICKEN
+       Bernd ist Erbe des Erben (Klas war Miterbe nach Gundula). Das
+       berechtigte Interesse liegt in der Regelung seines Nachlasses.
+       - Sterbeurkunde Klas Krueger
+       - Eroeffnungsprotokoll AG Oldenburg 21.04.2026 mit Testament
+         (01a_testament_eroeffnung.pdf) - zeigt, dass Bernd Nacherbe ist
+       - Erbschein der Mutter (else_krueger.erbschein.pdf) - zeigt, dass
+         Klas und Gundula Geschwister waren
+       - Sterbeurkunde Gundula (gundula_sterbeurkunde.pdf)
+       - Kopie Personalausweis Bernd
+       Hinweis: Bernd ist formal Nacherbe; Vorerbin ist Hille. Falls das
+       Gericht einen Erbschein verlangt oder die Nacherbenstellung nicht
+       reicht, auf das berechtigte Interesse (§ 13 Abs. 2 FamFG) abstellen:
+       Pruefung des Nachlasses von Klas und Bewertung seines Vermoegens.
+
+       KOSTEN
+       Fuer Kopien aus der Akte fallen geringe Auslagen an (Dokumenten-
+       pauschale ca. 0,50 EUR je Seite fuer die ersten 50 Seiten).
+
+       SCHREIBEN
+       Entwurf: zugewinn_berechnung\info_anfragen\
+       nachlassgericht_hamburg_anfrage.txt
 
 
 -------------------------------------------------------------------------------

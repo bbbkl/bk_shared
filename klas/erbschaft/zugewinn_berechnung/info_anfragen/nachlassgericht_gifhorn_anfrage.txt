@@ -1,0 +1,92 @@
+An:      Amtsgericht Gifhorn
+         - Nachlassgericht -
+         [Anschrift vor dem Senden pruefen]
+Betreff: Nachlass Marianne Krueger, [geb. ...], verst. 17.08.1989,
+         zuletzt wohnhaft Baerlappweg 1, Gifhorn
+         [Aktenzeichen: ...] - Antrag auf Akteneinsicht / Kopien
+
+
+Sehr geehrte Damen und Herren,
+
+meine Mutter, Frau Marianne Krueger, [geb. am ...], zuletzt wohnhaft
+Baerlappweg 1, Gifhorn, ist am 17.08.1989 verstorben. Erben waren nach
+meiner Kenntnis mein Vater Klas Krueger, mein Bruder Fabian Krueger und
+ich.
+
+Mein Vater ist am 05.02.2026 verstorben. Fuer die Regelung seines
+Nachlasses muessen wir sein Vermoegen in den Jahren 1989 bis 1992
+feststellen. Ich beantrage daher gemaess § 13 FamFG Einsicht in die
+Nachlassakte meiner Mutter und bitte um Uebersendung von Kopien
+folgender Unterlagen:
+
+  1. Erbschein bzw. Angaben zu Erben und Erbquoten
+  2. Testament und Eroeffnungsprotokoll, falls vorhanden
+  3. Nachlassverzeichnis bzw. Wertangaben im Erbscheinsantrag
+  4. Unterlagen zur Erbauseinandersetzung, soweit in der Akte enthalten
+
+Ich bin selbst Erbe meiner Mutter und damit Beteiligter dieser
+Nachlasssache.
+
+Als Nachweise lege ich bei:
+  - Kopie meines Personalausweises
+  - [Geburtsurkunde, falls verlangt]
+  - Sterbeurkunde meines Vaters Klas Krueger
+
+Die Kosten fuer die Kopien uebernehme ich. Falls die Akte nicht mehr
+vorhanden ist, bitte ich um eine kurze Mitteilung.
+
+Mit freundlichen Gruessen
+
+Bernd Krueger
+Auf der Vogelweide 8
+67663 Kaiserslautern
+E-Mail: bbbk@gmx.de
+Telefon: [bitte ergaenzen]
+
+
+-------------------------------------------------------------------------------
+HINWEISE (NICHT MITSENDEN)
+-------------------------------------------------------------------------------
+
+  - VORHER ANRUFEN: Zustaendigkeit (letzter Wohnsitz Gifhorn -> AG
+    Gifhorn), Aktenzeichen, ob die Akte von 1989 noch existiert, Nachweise.
+  - Geburtsdatum von Marianne eintragen (eigene Unterlagen).
+  - LEGITIMATION EINFACH: Bernd ist selbst Erbe von Marianne.
+  - ZWECK: Gerichtliche Bestaetigung von Klas' Finanzstatus per
+    21.08.1989 (1992_klas_vermoegen.02.pdf: 286.676 DM Gesamtvermoegen
+    ausser Gifhorn, Schulden 225.608 DM). Basis fuer die 168.700 DM.
+  - Es kann sein, dass es keinen Erbschein gab (bei Grundbesitz aber
+    wahrscheinlich, fuer die Umschreibung von Gifhorn).
+  - Ergebnis an den Anwalt.
+  
+  
+=======================================================================================
+
+
+1. grundbuchamt_gifhorn_anfrage.txt: an das AG Gifhorn, Grundbuchamt, zum Haus Bärlappweg 1.
+- Gefragt wird nach den Eigentümern, den Grundschulden zum Stand November 1992, der Eintragung nach Mariannes Tod und dem Kaufvertrag über den Verkauf.
+- Die Legitimation ist einfach, weil du selbst zu 1/8 Miteigentümer warst.
+
+2. nachlassgericht_gifhorn_anfrage.txt: an das AG Gifhorn, Nachlassgericht, zur Akte von Marianne (gest. 17.08.1989).
+- Gefragt wird nach Erbschein, Testament, Nachlassverzeichnis und Erbauseinandersetzung.
+- Die Legitimation ist einfach, weil du selbst ihr Erbe bist.
+- Mariannes Geburtsdatum fehlt noch.
+
+3. finanzamt_oldenburg_anfrage.txt: an das Finanzamt Oldenburg, Steuernummer 64/024/17959 (früher Gifhorn).
+- Gefragt wird nach Vermögensteuerbescheiden und -erklärungen von 1989 bis 1996 und nach Mitteilungen zur Beteiligung beim Finanzamt Düsseldorf.
+- Die Legitimation ist hier schwieriger. Das Steuergeheimnis gilt auch gegenüber Erben, und du bist nur Nacherbe. Das Finanzamt kann einen Erbschein oder Hilles Zustimmung verlangen. Dann solltest du das mit dem Anwalt besprechen.
+- Die Unterlagen von 1993 enthalten auch Hilles Vermögen.
+
+Ergänzt:
+- todo\todo.20261201.txt:
+- Neuer Punkt 4c: die Vermögensteuer 1993, der wichtigste Fund, den es noch geben kann. Zuerst suchst du in deinen und Fabians Ordnern, sonst fragst du beim Finanzamt an.
+- Punkt 5 erweitert um die Grundschulden 1992 und das Grundbuchamt Gifhorn.
+- Neuer Punkt 5a: die Nachlassakte Marianne.
+- Punkt 6 ergänzt um die Versicherer.
+- Punkt 8: verweist jetzt auf die Punkte 4c und 5.
+- info_anfragen\offene_informationen.txt: neuer Punkt 5a mit den drei Quellen.
+
+Vor dem Absenden:
+- Bei allen drei Stellen vorher anrufen. Kläre, wer zuständig ist, ob die alten Akten noch vorhanden sind und welche Nachweise verlangt werden.
+- Die Anschriften prüfen. Im Entwurf sind sie nur Platzhalter.
+- Die Hinweise unter den Texten löschen.

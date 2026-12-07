@@ -1,0 +1,111 @@
+An:      Amtsgericht Luebeck
+         - Nachlassgericht -
+         Am Burgfeld 7, 23568 Luebeck
+         [Anschrift vor dem Senden pruefen]
+Betreff: Nachlass Friederike Margarethe Elsbeth Krueger geb. Ewald,
+         geb. 28.03.1900, verst. 23.11.1998 in Luebeck
+         Az. 5 VI 1285/98 - Antrag auf Akteneinsicht / Kopien
+
+
+Sehr geehrte Damen und Herren,
+
+in der oben genannten Nachlasssache wurde am 22.12.1998 ein gemein-
+schaftlicher Erbschein erteilt. Erben zu je 1/4 waren die Kinder der
+Erblasserin, darunter mein Vater Klas Krueger, geb. am 22.04.1938.
+
+Mein Vater ist am 05.02.2026 verstorben. Mein Bruder Fabian Krueger und
+ich sind nach dem notariellen Testament vom 20.11.2013 seine (Nach-)Erben.
+
+Fuer die Regelung des Nachlasses meines Vaters muessen wir feststellen,
+was er 1998 von seiner Mutter geerbt hat. Ich beantrage daher gemaess
+§ 13 FamFG Einsicht in die Nachlassakte und bitte um Uebersendung von
+Kopien folgender Unterlagen:
+
+  1. Erbscheinsantrag mit den Angaben zum Nachlass bzw. Nachlass-
+     verzeichnis
+  2. Testament und Eroeffnungsprotokoll, falls vorhanden
+  3. Angaben zu Grundbesitz der Erblasserin, insbesondere zu einem
+     Anteil an einem Haus in Luebeck
+
+Mein berechtigtes Interesse ergibt sich daraus, dass mein Vater Miterbe
+war und wir als seine Erben seinen Nachlass einschliesslich der von ihm
+geerbten Vermoegenswerte feststellen und bewerten muessen.
+
+Als Nachweise lege ich bei:
+  - Ausfertigung bzw. Kopie des gemeinschaftlichen Erbscheins vom
+    22.12.1998 (Az. 5 VI 1285/98)
+  - Sterbeurkunde meines Vaters Klas Krueger
+  - Protokoll des Amtsgerichts Oldenburg ueber die Eroeffnung seines
+    Testaments vom 21.04.2026 (Az. 307 IV 1353/13) mit dem Testament
+    vom 20.11.2013
+  - Kopie meines Personalausweises
+
+Die Kosten fuer die Kopien uebernehme ich. Falls die Akte nicht mehr
+vorhanden ist, bitte ich um eine kurze Mitteilung.
+
+Mit freundlichen Gruessen
+
+Bernd Krueger
+Auf der Vogelweide 8
+67663 Kaiserslautern
+E-Mail: bbbk@gmx.de
+Telefon: [bitte ergaenzen]
+
+
+-------------------------------------------------------------------------------
+HINWEISE (NICHT MITSENDEN)
+-------------------------------------------------------------------------------
+
+  - VORHER ANRUFEN: Gibt es die Akte von 1998 noch? Versandweg?
+    Verlangte Nachweise? Anschrift des AG Luebeck pruefen (oben nur
+    vermutet).
+  - Das Aktenzeichen ist bekannt (else_krueger.erbschein.pdf), das macht
+    die Anfrage einfach. Klas steht selbst im Erbschein.
+  - ZWECK: Pruefen, ob Else einen Anteil am Haus Luebeck hatte. Vermutung
+    (NICHT belegt): Else 1/4, Klas erbte davon 1/16 - Wirkung ca.
+    -11.000 bis -13.000 EUR Forderung.
+  - Sterbeurkunde Klas aus dem Nachlassordner bzw. Standesamt Oldenburg.
+  - Ergebnis an den Anwalt.
+
+===============================================================================
+
+Neu: info_anfragen\nachlassgericht_luebeck_anfrage.txt
+- An: AG Lübeck, Nachlassgericht, Aktenzeichen 5 VI 1285/98.
+
+- Was du anforderst:
+- den Erbscheinsantrag mit den Angaben zum Nachlass
+- ein Testament, falls es eines gab
+- Angaben zum Grundbesitz, vor allem zum Anteil am Haus Lübeck
+
+- Anlagen:
+- der Erbschein von 1998, in dem Klas selbst steht
+- die Sterbeurkunde von Klas
+- das Eröffnungsprotokoll mit dem Testament von 2013
+- eine Kopie deines Personalausweises
+
+Neu: info_anfragen\grundbuchamt_luebeck_anfrage.txt
+- An: AG Lübeck, Grundbuchamt.
+
+- Was du anforderst: einen Grundbuchauszug mit allen früheren Eigentümern und Kopien aus der Grundakte, nämlich:
+- den Kaufvertrag von 1985
+- die Eintragungen der Erbfolgen nach Else (1998) und Gundula (2009)
+- den Kaufvertrag über den Verkauf 2009
+
+- Begründung: § 12 GBO. Klas war als Miteigentümer eingetragen, du bist sein Erbe.
+
+- Vorher nötig: die Adresse des Hauses oder die Grundbuchstelle. Beides ist im Entwurf noch als Platzhalter markiert.
+
+Ergänzt:
+- todo\todo.20261201.txt, Punkt 4b: die Vermutung zu den Anteilen und die Reihenfolge:
+1. Fabian nach der Adresse fragen
+2. Grundbuchamt
+3. Nachlassgericht Lübeck
+4. Nachlassgericht Hamburg
+
+- info_anfragen\offene_informationen.txt, Punkt 2a: beide Anfragen, mit dem Hinweis, dass die Vermutung zu den Anteilen nicht belegt ist.
+
+Vor dem Absenden:
+- Die Anschrift des AG Lübeck prüfen. Die Adresse im Entwurf beim Nachlassgericht ist nur vermutet.
+- Vorher bei beiden Stellen anrufen. Kläre, ob die alten Akten noch vorhanden sind.
+- Die Hinweise unter dem Text löschen.
+Die Rechnung passe ich erst an, wenn die Anteile belegt sind.

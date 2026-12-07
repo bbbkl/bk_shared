@@ -37,6 +37,12 @@ KEINE RECHTSBERATUNG. Alle Wirkungen grob.
      | [ ] Grundbuchauszug        | Bei comdirect nur       | 10.000)   | Luebeck
      |     Luebeck                | 50.000 von 120.000 EUR  |           |
      |                            | (3/8) angekommen        |           |
+     | [ ] Grundbuchamt Luebeck   | Vermutung: Else 1/4,    | grob      | grund-
+     |     (Entwurf fertig)       | Gundula 1/4 -> Klas     | -25.000   | buchamt_
+     | [ ] Nachlassgericht Luebeck| erbte 1/16 (1998) und   | bis       | luebeck,
+     |     Akte Else 5 VI 1285/98 | 1/12 (2009)             | -30.000   | nachlass-
+     |     (Entwurf fertig)       | (NICHT belegt)          |           | gericht_
+     |                            |                         |           | luebeck
   ---+----------------------------+-------------------------+-----------+--------
   3  | LzO-Auszuege 2003 - 03/2005| Herkunft "Kaufpreis"    | 67.000 vs.| LzO
      | [ ] (Entwurf fertig)       | 02/2003, Sparraten,     | 103.000   | (lzo_
@@ -54,14 +60,25 @@ KEINE RECHTSBERATUNG. Alle Wirkungen grob.
   5  | ESt-Bescheide 1992/93      | Geldvermoegen 168.700 DM| je 10.000 | eigene
      | [x] AUSGEWERTET (auswer-   | gestuetzt; Szenario A   | DM ca.    | Ordner
      |     tung_steuerbescheide)  | sicher                  | +-4.100   |
-     | [ ] NEU: Beteiligung Bau-  | Wert minus Schulden am  | offen,    | Klas'
-     |     herren-/Erwerberge-    | 20.11.1992 gehoert ins  | beide     | Ordner,
-     |     meinschaft (FA Duessel-| Anfangsvermoegen        | Richtun-  | ESt-Be-
-     |     dorf), Verluste 1992   |                         | gen       | scheide
-     |     -51.747, 1993 -66.783  |                         |           | 1994 ff.
-     | [ ] Schuldenstand 1992     |                         |           |
-     |     (Bausparkasse, Arbeit- |                         |           |
-     |     geber)                 |                         |           |
+     | [ ] NEU: Beteiligung Bau-  | ZUERST Datum der Zeich- | offen,    | Klas'
+     |     herren-/Erwerberge-    | nung: nach 20.11.1992 ->| beide     | Ordner,
+     |     meinschaft (FA Duessel-| ohne Wirkung; davor ->  | Richtun-  | ESt-Be-
+     |     dorf), Verluste 1992   | Wert minus etwaige      | gen       | scheide
+     |     -51.747, 1993 -66.783  | Schulden (Kredit NICHT  |           | 1994 ff.
+     |                            | belegt, nur vermutet)   |           |
+     | [ ] Schuldenstand 1992     | (betrifft die 225.608 DM|           |
+     |     (Bausparkasse, Arbeit- | von 1989, NICHT die     |           |
+     |     geber)                 | Beteiligung)            |           |
+  ---+----------------------------+-------------------------+-----------+--------
+  5a | VERMOEGEN KLAS 1989 - 1993 | Belege fuer Anfangs-    | stuetzt   | Ordner;
+     | AUS AMTLICHEN QUELLEN      | vermoegen               | ca.       | sonst:
+     | [ ] Vermoegensteuer 1993   | Geldvermoegen + Schulden| 350.000   | FA Olden-
+     |     (Ordner, sonst FA OL)  | zum 01.01.1993          | (Aufstel- | burg,
+     | [ ] Grundbuch Gifhorn      | Grundschulden 1992,     | lung ins- | Grund-
+     |     (Bernd Miteigentuemer) | Eigentum, Verkauf       | gesamt)   | buchamt
+     | [ ] Nachlassakte Marianne  | Status 1989 gerichtlich |           | und Nach-
+     |     (AG Gifhorn)           | bestaetigt              |           | lassger.
+     |     Entwuerfe fertig       |                         |           | Gifhorn
   ---+----------------------------+-------------------------+-----------+--------
   6  | Lebensversicherungen 1992: | Klas' Anfangsvermoegen  | je 10.000 | Ordner
      | Victoria-Police (22.400 DM | (88.854 DM)             | DM ca.    | "Rente

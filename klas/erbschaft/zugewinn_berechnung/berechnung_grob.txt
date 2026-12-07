@@ -24,8 +24,10 @@ UPDATE 22.11.2026 - STEUERBESCHEIDE 1990 - 1993
   - NEU UND OFFEN: Klas hatte 1992/93 eine Beteiligung an einer
     Bauherren-/Erwerbergemeinschaft (FA Duesseldorf) mit Verlusten von
     51.747 DM (1992) und 66.783 DM (1993). Nicht in seiner Aufstellung.
-    Wert und Schulden am 20.11.1992 unbekannt - kann das Anfangsvermoegen
-    in beide Richtungen veraendern. Unterlagen suchen. Noch nicht in der
+    ZUERST zaehlt das Datum der Zeichnung: nach dem 20.11.1992 -> ohne
+    Wirkung. Davor -> Wert minus etwaige Schulden am 20.11.1992. Ein
+    Kredit ist NICHT belegt, nur vermutet. Kann das Anfangsvermoegen in
+    beide Richtungen veraendern. Unterlagen suchen. Noch nicht in der
     Rechnung.
 
 UPDATE 22.11.2026 - NEUE UNTERLAGEN
