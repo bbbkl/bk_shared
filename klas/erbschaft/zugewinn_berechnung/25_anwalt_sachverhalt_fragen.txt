@@ -216,7 +216,20 @@ TEIL B - FRAGEN AN DEN ANWALT (nach Gewicht)
      b) Wie verlangen wir Belege von Hilles Seite (§ 1379 BGB)?
 
   10. NOTARIN LOCKMANN (nachrangig)
-     Haftung fuer die fehlende Abgeltungsklausel denkbar?
+     a) Haftung fuer die fehlende Abgeltungsklausel denkbar?
+     b) Rolle vor der Beurkundung: Anne gibt an (09.12.2026), Frau
+        Lockmann sei nur als Notarin taetig gewesen, sie habe sie vorher
+        nicht gekannt. Das Schreiben vom 13.02.2026 (erbschaft_kontext\
+        02_info_lockmann_vor_abfindungsvertrag.txt) traegt aber den
+        Briefkopf "Rechtsanwaelte & Notarin", das Kanzlei-Aktenzeichen
+        021/26-Lo-B, beantwortet Annes persoenliche Fragen und ist als
+        "Rechtsanwaeltin" unterschrieben.
+        - War das anwaltliche Beratung oder notarielle Vorbereitung?
+        - Falls anwaltlich: Folgen fuer die Beurkundung vom 13.03.2026
+          (Mitwirkungsverbot § 3 Abs. 1 Nr. 7 BeurkG) und fuer eine
+          Haftung? Hat das fuer uns ueberhaupt praktische Bedeutung?
+        - Sollten wir den Punkt gegenueber Anne oder dem Notariat
+          ansprechen, oder besser ruhen lassen?
 
   11. AUFTRAG UND KOSTEN
      a) Beratung im Hintergrund mit Stundensatz und Obergrenze?
