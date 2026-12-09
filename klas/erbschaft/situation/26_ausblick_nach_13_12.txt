@@ -29,6 +29,13 @@ KEINE RECHTSBERATUNG. Alle Zahlen und Zeitraeume sind grobe Schaetzungen.
     (zugewinn_berechnung\info_anfragen\offene_informationen.txt,
     Abschnitt 2). Nach Moeglichkeit erst, wenn der Anwalt die Liste
     gesehen hat.
+  - ERSTBERATUNG BEI RAin KARIN SCHULZE (Wardenburg, beauftragt
+    09.12.2026) per Teams-Videoanruf: Mo. 14.12., 16:15 Uhr mit Fabian.
+    Ersatztermin Di. 15.12., 12:30 Uhr ohne Fabian; wird abgesagt,
+    sobald Montag stattgefunden hat. Einladungen fuer beide verschickt.
+    Der Termin liegt erst nach Annes Rueckkehr. Bis dahin Anne nur
+    unverbindlich antworten; das Ruhen trotzdem freundlich ansprechen,
+    das ist unabhaengig vom Anwalt im Interesse beider Seiten.
   - Ein Termin mit der Notarin kommt vor Weihnachten kaum noch zustande.
 
 
@@ -118,7 +125,9 @@ KEINE RECHTSBERATUNG. Alle Zahlen und Zeitraeume sind grobe Schaetzungen.
 7. WAS SCHON JETZT VORBEREITET WERDEN KANN
 -------------------------------------------------------------------------------
 
-  [ ] 1. Die Erstberatung mit dem Anwalt vor dem 13.12. fuehren.
+  [~] 1. Erstberatung mit RAin Schulze per Teams: Mo. 14.12. 16:15 Uhr
+         mit Fabian (Ersatz Di. 15.12. 12:30 Uhr ohne Fabian, wird nach
+         Montag abgesagt; Einladungen raus).
   [ ] 2. Mit dem Anwalt einen Entwurf fuer den Vergleich in Fall 3
          vorbereiten lassen: Erledigungsklausel, Zahlung gegen
          Ausschlagung, Aufhebung von Vertrag 03, Konto nur fuer Hilles

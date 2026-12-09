@@ -18,17 +18,31 @@ KEINE RECHTSBERATUNG.
 DIESE WOCHE
 -------------------------------------------------------------------------------
 
-[ ] 1. ANWALT BEAUFTRAGEN
-       - 2 - 3 Kanzleien heraussuchen (DAV-Anwaltauskunft, Arbeits-
-         gemeinschaft Erbrecht, DVEV; bevorzugt Oldenburg/Region) und
-         die Terminanfrage gleichzeitig an alle schicken
-         (zugewinn_berechnung\info_anfragen\anwalt_terminanfrage.txt -
-         jetzt mit Kollisionspruefung und Abrechnungsmodell).
-       - Auswahl nach Antwortzeit, Fachkunde, Kostenangebot
-         (zugewinn_berechnung\25_anforderungen_anwalt.txt).
-       - Ziel: Termin vor dem 13.12.
-       - Sachverhaltsuebersicht und Fragenliste erst nach Zusage
-         schicken (zugewinn_berechnung\25_anwalt_sachverhalt_fragen.txt).
+[~] 1. ANWALT BEAUFTRAGEN - ERLEDIGT 09.12.2026
+       RAin Karin Schulze (Erbrecht und Familienrecht)
+       Oldenburger Str. 250, 26203 Wardenburg
+       Tel. +49 (4407) 922 15 5, karin.schulze@ra-wardenburg.de
+       Absagen: Brumund, Peter, Dr. Knok; Krippner nicht erreichbar.
+       (zugewinn_berechnung\info_anfragen\anwalt_terminanfrage.txt)
+
+       OFFEN:
+       [x] Teams-Einladungen fuer beide Termine verschickt (09.12.):
+             Mo. 14.12.2026, 16:15 Uhr  HAUPTTERMIN (Fabian dabei)
+             Di. 15.12.2026, 12:30 Uhr  Ersatz (ohne Fabian)
+           Ziel "vor dem 13.12." nicht erreichbar. Folge: Anne ist
+           beim Termin schon zurueck -> bis dahin nichts zusagen
+           (siehe Punkt 3 und "Bis dahin nicht tun").
+       [ ] Nach dem Montagstermin: Dienstagstermin absagen.
+           Faellt Montag aus: Dienstag findet statt (ohne Fabian).
+       [x] Form: Videoanruf per Microsoft Teams, Fabian zugeschaltet.
+       [ ] Pruefen, dass Fabian die Einladung fuer Montag hat; Technik
+           vorher testen.
+       [-] Kosten: vorerst zweitrangig, ggf. im Termin ansprechen.
+       [ ] Nach Terminzusage Unterlagen schicken
+           (zugewinn_berechnung\25_anwalt_sachverhalt_fragen.txt und
+           Liste "Nach Zusage mitschicken" in anwalt_terminanfrage.txt).
+       [ ] Im Termin zuerst: Ruhen des Verfahrens (Punkt 3), Vergleich
+           fuer Fall 3, Offenlegungsstrategie, latente Steuer.
 
 [x] 2. ANFRAGE AN FISHER ABGESCHICKT (01.12.2026)
        Von Herrn Hoffmann an comdirect weitergereicht, dauert. Punkt 5
@@ -161,7 +175,7 @@ PARALLEL: KLAS' ORDNER DURCHSEHEN (nach Wirkung)
 
 
 -------------------------------------------------------------------------------
-ERST NACH DEM GESPRAECH MIT DEM ANWALT
+ERST NACH DEM GESPRAECH MIT DEM ANWALT (RAin Schulze, 14. oder 15.12.)
 -------------------------------------------------------------------------------
 
 [ ] 10. ANFRAGE AN DIE LZO
