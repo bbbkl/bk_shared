@@ -1,0 +1,27 @@
+Stand 11.12.2026
+
+Grundlage für berechnete Höhe Rente
+Entgeldpunkte laut Renteninformation	50,6543
+Jahresbrutto                         79352
+zuätzliche Entgeldpunkte pro Jahr        1,53
+Rentenwert                              45,52
+weitere Rentenbeiträge bis zum jeweiligen Rentenbeginn
+
+Alter	Rentenbeginn	Abschlag	Betrag
+63		01.09.2031		14,4		2159
+63,5	01.03.2032		12,6
+64		01.09.2032		10,8		2307
+64,5	01.03.2033		9
+65		01.09.2033		7,2			2461
+65,5	01.03.2034		5,4
+66		01.09.2034		3,6			2619
+66,5	01.03.2035		1,8
+67		01.09.2035		0			2782
+
+
+
+Eigene Vorsorge
+DBV-Winterthur 01.01.2034 Einmalzahlung 9715
+Cosmos Direkt Rentenversicherung ab 01.01.2033 460 Euro pro Monat
+Riester Bernd ab 1.9.20233 458 Euro pro Monat
+Riester Andrea ab 1.10.2034 100 Euro pro Monat
