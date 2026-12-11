@@ -23,5 +23,5 @@ Alter	Rentenbeginn	Abschlag	Betrag
 Eigene Vorsorge
 DBV-Winterthur 01.01.2034 Einmalzahlung 9715
 Cosmos Direkt Rentenversicherung ab 01.01.2033 460 Euro pro Monat
-Riester Bernd ab 1.9.20233 458 Euro pro Monat
+Riester Bernd ab 1.9.2023 458 Euro pro Monat
 Riester Andrea ab 1.10.2034 100 Euro pro Monat
