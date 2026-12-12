@@ -18,7 +18,7 @@ Alter	Rentenbeginn	Abschlag	Betrag
 66,5	01.03.2035		1,8
 67		01.09.2035		0			2782
 
-
+Gehalt 12 * 6104 Euro + 1 * 6104 Treueprämie.
 
 Eigene Vorsorge
 DBV-Winterthur 01.01.2034 Einmalzahlung 9715
