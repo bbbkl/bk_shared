@@ -1,494 +1,205 @@
 ===============================================================================
 GROBE BERECHNUNG ZUGEWINNAUSGLEICH + KLEINER PFLICHTTEIL
-Stand 22.11.2026 (inkl. Originale der Aufstellungen 1991/92 und neue
-Unterlagen, siehe auswertung_neue_unterlagen.20261122.txt)
+Stand 13.12.2026 (inkl. der neuen Unterlagen vom 13.12.2026)
 ===============================================================================
 
-UPDATE 01.12.2026 - HAUS LUEBECK
-  - Laut Fabian 10/2009 fuer 320.000 EUR verkauft. Klas' 3/8 = 120.000
-    EUR; bei comdirect kamen nur 50.000 EUR ("Hausanteil HL") an.
-  - Offen: Wem gehoerten die uebrigen 5/8? Gehoerte ein Teil der Mutter
-    oder Gundula, hat Klas davon 1998 bzw. 2009 geerbt. Das waere
-    zusaetzliches Anfangsvermoegen und SENKT die Forderung (je 10.000 EUR
-    indexiert ca. -4.400 EUR). Noch nicht eingerechnet.
-  - Kaufvertrag 2009 und Grundbuch Luebeck beschaffen (Prioritaet hoch).
-
-UPDATE 22.11.2026 - STEUERBESCHEIDE 1990 - 1993
-(auswertung_steuerbescheide.txt)
-  - SZENARIO B ENTFAELLT PRAKTISCH: Hille war 1992/93 Eigentuemerin des
-    Postwegs (vermietet, Einkuenfte ca. 15.000 DM/Jahr). Nur noch mit
-    Szenario A rechnen.
-  - Klas' Geldvermoegen (168.700 DM) durch stabile Kapitaleinnahmen
-    1990 - 1993 gestuetzt. Hilles mobiles Vermoegen (155.800 DM) ebenfalls
-    bestaetigt.
-  - NEU UND OFFEN: Klas hatte 1992/93 eine Beteiligung an einer
-    Bauherren-/Erwerbergemeinschaft (FA Duesseldorf) mit Verlusten von
-    51.747 DM (1992) und 66.783 DM (1993). Nicht in seiner Aufstellung.
-    ZUERST zaehlt das Datum der Zeichnung: nach dem 20.11.1992 -> ohne
-    Wirkung. Davor -> Wert minus etwaige Schulden am 20.11.1992. Ein
-    Kredit ist NICHT belegt, nur vermutet. Kann das Anfangsvermoegen in
-    beide Richtungen veraendern. Unterlagen suchen. Noch nicht in der
-    Rechnung.
-
-UPDATE 22.11.2026 - NEUE UNTERLAGEN
-  - Spanne praktisch unveraendert. Planungswert Szenario A (§ 1380:
-    67.000, Gundula 35.500): ca. 376.000 EUR ohne, ca. 289.000 EUR mit
-    latenter Steuer.
-  - HAUS GIFHORN BELEGT: Verkauft fuer 595.000 DM (in DM, also vor 2002).
-    3/4 = 446.250 DM - Klas' Schaetzung 450.000 DM ist bestaetigt
-    (Wirkung ca. +1.600 EUR). Das bisher groesste Risiko (bis ca.
-    +186.000 EUR) ist damit weitgehend entschaerft. Noch noetig: der
-    Kaufvertrag (Datum, Verkaeufer, Anteile).
-  - Die Aufstellungen sind NICHT von Hille unterschrieben und auf Januar
-    1991 datiert: § 1377 Abs. 1 BGB greift nicht.
-  - "Hausanteil HL" ist vermutlich Klas' eigener Anteil am Haus Luebeck,
-    kein Erbe von Gundula -> vorsichtig mit 35.500 EUR rechnen.
-  - Hoeven-Erbe lag VOR der Ehe (in Hilles Aufstellung 1991 enthalten):
-    keine Wirkung. Schenkungen Hilles 2022: 30.000 statt 24.000 EUR.
-  - Treuhand Fabian: schriftliche Notiz von Klas vom 31.01.2019 liegt vor.
-  - Die Tabellen unten sind mit dem aktualisierten Skript nur um wenige
-    tausend Euro verschoben; massgeblich ist die Ausgabe von
-    berechnung_grob.py.
-
-  (Bisheriger Stand 21.11.2026:)
-
 KURZ GESAGT
-Die Forderung (Zugewinnausgleich + kleiner Pflichtteil) liegt nach
-heutigem Stand grob ZWISCHEN 225.000 UND 420.000 EUR.
+  Planungswert: ca. 299.000 EUR
+      Zugewinnausgleich   ca. 136.700 EUR
+      kleiner Pflichtteil ca. 162.700 EUR
+  Spanne: ca. 180.000 bis 395.000 EUR.
 
-  Postweg-Szenario                     | ohne latente  | mit latenter
-                                       | Steuer        | Steuer (200.000)
-  -------------------------------------+---------------+------------------
-  A: Postweg nach 20.11.1992           | 318.000 -     | 231.000 -
-     ueberschrieben (zaehlt bei Hille) | 420.000       | 333.000
-  B: Postweg vor der Hochzeit          | 312.000 -     | 224.000 -
-     ueberschrieben (zaehlt nicht)     | 345.000       | 257.000
-  -------------------------------------+---------------+------------------
+  Vergleich: Abfindung aus Vertrag 03 = 190.000 EUR.
 
-  EHER SZENARIO A ANNEHMEN (ergaenzt 22.11.2026)
-  Klas' eigene Aufstellung VOR der Eheschliessung fuehrt "Haus Postweg
-  300.000 DM" als Hilles Vermoegen auf. Das spricht dafuer, dass Hille das
-  Haus am 20.11.1992 noch gehoerte. Szenario B ist nur moeglich, wenn die
-  Aufstellung frueher 1992 entstand und das Haus noch vor der Hochzeit
-  uebertragen wurde. Fuer die Planung: ca. 230.000 BIS 420.000 EUR.
+  Der Planungswert geht davon aus, dass Klas 2013 seine Haelfte der
+  Uferstrasse (ca. 165.000 EUR) an Hille uebertragen hat (§ 1380 BGB).
+  Eine latente Steuer ist darin NICHT abgezogen.
 
-  Annes Auszahlung an Jan legt den Wert NICHT fest (spaeterer Stichtag,
-  Familienpreis). Der Wert des Postwegs ist ohnehin kaum ein Hebel: In A
-  ist Hilles Zugewinn 0, ein niedrigerer Wert hilft erst unter grob
-  180.000 DM (ohne § 1380) bzw. 75.000 DM (mit § 1380). In B zaehlt das
-  Haus gar nicht.
-
-NEU GEGENUEBER DEM LETZTEN STAND
-  - Der Kauf der Uferstrasse 2004 mit Klas' Geld (§ 1380 BGB) ist jetzt
-    eingerechnet. Er senkt die Forderung in Szenario A um ca. 45.000 bis
-    69.000 EUR. Damit verliert das Datum der Postweg-Ueberschreibung viel
-    von seiner Bedeutung: A und B liegen nur noch ca. 6.000 bis 75.000 EUR
-    auseinander, je nachdem, wie viel § 1380 anerkannt wird.
-  - Das "Ackerglueck" 2014 aendert an der Rechnung nichts (mehr als 10
-    Jahre vor dem 05.02.2026).
-  - Annes Mails vom 25.01.2026 (Immobilienfonds SD Plaza, Grundstueck
-    Hoeven) aendern die Spanne kaum, werfen aber eine wichtige Frage
-    auf: Hille hat waehrend der Ehe vom Vater GEERBT (Abschnitt 1a).
-  - Uferstrasse: Gutachten Ende 2025 mit 380.000 EUR (unvermietet,
-    renoviert). Renovierung ca. 15.000 EUR vom gemeinsamen Konto.
-    Kleine Wirkung; wichtiger ist Klas' Haelfte am gemeinsamen Konto
-    (Abschnitt 1b).
-
-Vergleich: Abfindung aus Vertrag 03: 190.000 EUR.
-
-KEINE RECHTSBERATUNG. Alle Zahlen grob. Kaufkraftfaktoren pruefen.
-Rechenskript: berechnung_grob.py (Werte dort anpassen und neu rechnen).
+KEINE RECHTSBERATUNG. Kaufkraftfaktoren grob, nach VPI genau pruefen.
+Rechenskript: berechnung_grob.py. Ausfuehrliche Herleitung mit Belegen:
+25_anwaeltin_berechnung_posten.txt.
 
 
 -------------------------------------------------------------------------------
-1. EINGANGSWERTE
+UPDATE 13.12.2026 - NEUE UNTERLAGEN
 -------------------------------------------------------------------------------
 
-  Punkt                        | Wert                  | Quelle
-  -----------------------------+-----------------------+------------------------
-  Anfangsvermoegen Klas 1992   | 780.000 DM + 86.400 DM| vermoegensuebersicht_
-                               | Lebensversicherungen  | klas.txt
-  -----------------------------+-----------------------+------------------------
-  Erbe Mutter 1998             | 1/4 von 119.859 DM    | dito
-                               | = ca. 15.300 EUR      |
-  -----------------------------+-----------------------+------------------------
-  Erbe Gundula 2009            | ca. 35.500 bis        | erbschaft_klas_von_
-                               | 89.000 EUR            | gundula.txt
-  -----------------------------+-----------------------+------------------------
-  Anfangsvermoegen Hille 1992  | 155.800 DM mobil,     | vermoegensuebersicht_
-                               | 110.000 DM Acker,     | hille.txt
-                               | 300.000 DM Postweg    |
-  -----------------------------+-----------------------+------------------------
-  Endvermoegen Klas            | 1.444.968 EUR         | Nachlassverzeichnis
-  Endvermoegen Hille           | ca. 400.000 EUR inkl. | Bernd, 21.11.2026
-                               | Uferstrasse           |
-  -----------------------------+-----------------------+------------------------
-  Schenkungen Hilles (10 J.)   | 30.000 EUR (05/2022,  | 20220530.hille_
-                               | ausgezahlt 07/2022)   | endvermoegen.pdf
-  Schenkungen Klas (10 J.)     | nicht angesetzt       | dito (Merle, Huettner:
-                               |                       | Anstand/sittl. Pflicht)
-  -----------------------------+-----------------------+------------------------
-  Zuwendung Klas -> Hille      | 67.000 oder 103.000   | dito, Abschnitt 1
-  Uferstrasse 12/2004          | EUR (Varianten)       |
-  (§ 1380 BGB)                 |                       |
-  -----------------------------+-----------------------+------------------------
-  Latente Steuer               | 0 oder 200.000 EUR    | dito, Abschnitt 4;
-                               | (fast nur Fisher)     | 24_latente_steuer_
-                               |                       | aktien.txt
-  -----------------------------+-----------------------+------------------------
-  Renten                       | zaehlen nicht         | § 2 Abs. 4 VersAusglG
-  "Ackerglueck" 03/2014        | zaehlt nicht          | > 10 Jahre
-  -----------------------------+-----------------------+------------------------
+  1. UFERSTRASSE: 2003 ZU JE 1/2 GEKAUFT, KLAS' HAELFTE 2013 AN HILLE
+     (2013_testament_entwurf.pdf)
+     - Kaufurkunde 31.10.2003 (Notar Wehage): 325.000 EUR + 12.760 +
+       12.240 = ca. 350.000 EUR. Laut Klas "je zur Haelfte Hille und Klas".
+     - Klas 09/10 2013: "dass ich meine Haelfte an der Wohnung sofort
+       meiner Frau Hille schenke"; Uebersicht "nach Uebertragung":
+       Klas Immobilien 0, Hille 330.300 EUR.
+     - Testament 20.11.2013 setzt Hilles Alleineigentum voraus.
+     - FOLGE: Zuwendung ca. 165.000 EUR (2013) nach § 1380 BGB.
+       Senkt die Forderung um ca. 96.000 EUR. GROESSTER NEUER HEBEL.
+     - Noch noetig: Grundbuch Oldenburg A 417 (Datum der Uebertragung).
+     - KORREKTUR: Bisher hiess es, die Wohnung sei aus Hilles Acker und
+       Klas' Geld (222.500 EUR) bezahlt und gehoere Hille allein. Die
+       222.500 EUR waren nur ein Teil des Kaufpreises (350.000 EUR).
 
-  Kaufkraftfaktoren bis 02/2026 (grob): 1992: 1,85 - 1998: 1,62 -
-  2004: 1,53 - 2009: 1,42.
+  2. POSTWEG: 1998 VON HILLE AN ANNE UND JAN VERSCHENKT
+     (2013_testament_entwurf.pdf)
+     - "Hille hat bereits 1998 ihr Wohnhaus im Wert von 250.000 DM und
+       150.000 DM in bar an ihre Kinder verschenkt."
+     - Szenario A ist damit endgueltig: Der Postweg gehoerte Hille am
+       20.11.1992 und zaehlt zu ihrem Anfangsvermoegen. SZENARIO B ENTFAELLT.
+     - Die Schenkung 1998 liegt > 10 Jahre zurueck: keine Hinzurechnung.
 
-  Zuwendung § 1380, zwei Varianten:
-    67.000 EUR  = nur Klas' Wertpapierverkauf vom 17.12.2004 (sicher
-                  Klas' Geld)
-    103.000 EUR = Kaufpreisanteil ohne Ackererloes (222.500 - 119.500);
-                  setzt voraus, dass auch die Sparraten 2003/2004 von Klas
-                  stammten
+  3. HAUS GIFHORN: KAUFVERTRAG LIEGT VOR (19981119_klas_verkauf_gf.pdf)
+     - UR 271/98 Notar Dr. Reinecke, 19.11.1998, 595.000 DM.
+     - Eigentum Klas 1/2 + 1/2 Erbengemeinschaft Klas/Bernd/Fabian
+       -> Klas 3/4 = 446.250 DM. Bestaetigt. Punkt erledigt.
+     - "REST HAUS" 01/2005 hat damit nichts mit Gifhorn zu tun.
 
+  4. HAUS LUEBECK (WEBERKOPPEL): KLAS HAT AUCH HAUSANTEILE GEERBT
+     (1985_klas_aufteilung_haus_luebeck.pdf, hausverkauf_luebeck.pdf)
+     - 1985 hatten die vier Kinder je 3/16; Klas und Gundula kauften
+       Birgit und Kathrin aus -> Klas 3/8, Gundula 3/8, Mutter Else 1/4.
+     - Erbe Mutter 1998: zusaetzlich 1/16 des Hauses (ca. 16.800 EUR).
+     - Verkauf 2009: 320.000 EUR (Haus 310.000, Inventar 10.000).
 
--------------------------------------------------------------------------------
-1a. NEU: ANNES MAILS VOM 25.01.2026 (vermoegensuebersicht_hille.txt)
--------------------------------------------------------------------------------
+  5. ERBE GUNDULA: ERBSCHAFTSTEUERBESCHEID (20090930_klas_erbe_gundula.pdf)
+     - Anteil 1/3, Erbschaftsteuer 14.640 EUR.
+     - Wert ca. 72.200 EUR brutto, ca. 57.600 EUR nach Steuer
+       (bisher geschaetzt 35.500 bis 89.000 EUR).
 
-  IMMOBILIENFONDS SD PLAZA
-  - "waren mal 50.000", heute nur noch ca. ein Drittel wert.
-  - Waehrung offen: 50.000 DM -> heute ca. 8.500 EUR,
-                    50.000 EUR -> heute ca. 16.700 EUR.
-  - Das ist vermutlich die "Immobilienbeteiligung ca. 25.000 EUR" aus
-    anne_will_pflichtteil_zugewinn_berechnet.txt (Abschnitt 3 A.2a).
-  - Zaehlt mit dem Wert am 05.02.2026 zu Hilles Endvermoegen.
-  - Wann gezeichnet? War er 1992 schon da, steckt er vermutlich in
-    "mobiles Vermoegen 155.800 DM" - dann hat er an Wert verloren, was
-    Hilles Zugewinn senkt (leicht unguenstig fuer Bernd).
+  6. WEITERE SCHENKUNG HILLES 02/2019 (201902_hille_schenkung.pdf)
+     - je 10.000 EUR an Anne und Jan (ihr Anteil am Fuehrerscheinkonto).
+     - Mit 07/2022 zusammen 50.000 EUR. Wirkt nicht, weil Hilles Zugewinn
+       ohnehin 0 ist.
 
-  GRUNDSTUECK HOEVEN
-  - Gehoert noch Hille. "Vom Vater geerbt."
-  - Reine Agrarflaeche, nicht bebaubar, wenig Wert. Grundsteuer ca. 30 EUR
-    im Jahr. Pflege nur muendlich durch Nachbarn Pollmann, kein
-    Pachtvertrag. Beide Nachbarn haben Kaufinteresse.
-  - Zaehlt mit dem Wert am 05.02.2026 zu Hilles Endvermoegen
-    (Groessenordnung vermutlich wenige tausend EUR; Flaeche und
-    Bodenrichtwert klaeren).
-  - Ist Hoeven der "Rest-Acker" mit der Ackerpacht bis 2020? Dann passt
-    das Bild: Die Pacht endete, als das Sparda-Konto erlosch, und seitdem
-    gibt es nur die muendliche Absprache.
-
-  DIE WICHTIGE FRAGE: WANN HAT HILLE VOM VATER GEERBT?
-  - VOR dem 20.11.1992: Das Grundstueck ist Teil ihres Anfangsvermoegens
-    (vermutlich in "Acker 110.000 DM" enthalten). Keine Aenderung.
-  - NACH dem 20.11.1992: Das Erbe vom Vater kommt zu Hilles Anfangs-
-    vermoegen hinzu (§ 1374 Abs. 2 BGB) - und zwar das GESAMTE Erbe, nicht
-    nur Hoeven. Das senkt ihren Zugewinn und ERHOEHT die Forderung.
-    In Szenario A ohne Wirkung (Hilles Zugewinn ist dort ohnehin 0), in
-    Szenario B je 10.000 EUR indexiertes Erbe ca. +4.400 EUR.
-  - Diese Information kommt von Hilles Seite. Anne wird sie vortragen,
-    wenn sie Hilles Anfangsvermoegen belegt.
-
-  WIRKUNG AUF DIE RECHNUNG (sofern Fonds und Hoeven im Verzeichnis
-  ueber ca. 400.000 EUR FEHLEN)
-  - Szenario A: keine (Hilles Zugewinn bleibt 0).
-  - Szenario B: Fonds + Hoeven zusammen ca. 10.000 bis 22.000 EUR
-    -> Forderung ca. -4.000 bis -10.000 EUR.
-  - Im Skript: EV_HILLE_ZUSATZ (bisher 0).
+  7. OHNE WIRKUNG
+     - 201902_klas_haus_luebeck.pdf: 68.000 EUR = Aufloesung von Klas'
+       Praemiensparkonto auf sein comdirect-Konto (Umbuchung).
+     - 201503_klas_schenkungen.pdf: Schenkungen an Bernd/Fabian 2014/2015
+       liegen vor dem 05.02.2016.
+     - 1989_klas_erbe_marianne*.pdf: vor der Ehe, im Status 1989 enthalten.
+     - 2025_renovierung_uferstrasse.txt: 8.554 EUR + Makler 3.134 EUR,
+       klein (ca. -2.000 bis -5.000 EUR), nicht eingerechnet.
 
 
 -------------------------------------------------------------------------------
-1b. NEU: UFERSTRASSE - GUTACHTEN, RENOVIERUNG, GEMEINSAMES KONTO
+1. ANFANGSVERMOEGEN (indexiert auf 02/2026, EUR)
 -------------------------------------------------------------------------------
 
-  GUTACHTEN
-  - Ende 2025, 380.000 EUR, Zustand unvermietet und renoviert.
-  - Vermietet erst ab 02/2026 (1.100 EUR kalt). Am Stichtag 05.02.2026
-    also unvermietet: genau der begutachtete Zustand, KEIN Abschlag fuer
-    Vermietung. Mietprobe: 28,8-fache Jahresmiete, plausibel.
-  - Das Gutachten kommt von Hilles Seite. Ein Streit ueber den Wert ist
-    unwahrscheinlich, ein Gegengutachten lohnt nicht.
-  - KORREKTUR: In frueheren Dateien (anne_will_pflichtteil_zugewinn_
-    berechnet.txt, 3 A.1) hiess die Uferstrasse "der groesste Hebel". Das
-    galt, solange Hilles Anfangsvermoegen unbekannt war. In Szenario A
-    (Hilles Zugewinn 0) ist der Wert praktisch ohne Wirkung; erst ueber
-    ca. 535.000 EUR Endvermoegen Hilles (mit § 1380 ca. 640.000 EUR)
-    wuerde ein hoeherer Wert helfen. Nur in Szenario B zaehlt er voll
-    (je 100.000 EUR ca. -44.000 EUR).
-  - Zu klaeren: Kopie des Gutachtens (Stichtag, Gutachter, Zweck) und ob
-    die Wohnung im Verzeichnis 30.09.2025 mit 380.000 EUR oder z. B. mit
-    dem Kaufpreis 2004 (ca. 222.500 EUR) steht.
+  KLAS                                        |  nominal | Index | indexiert
+  --------------------------------------------+----------+-------+----------
+  Geldvermoegen netto 168.700 DM              |   86.255 |  1,85 |  159.572
+  3/8 Haus Luebeck 161.300 DM                 |   82.471 |  1,85 |  152.572
+  3/4 Haus Gifhorn 446.250 DM                 |  228.164 |  1,85 |  422.103
+  Lebensversicherungen 88.854 DM              |   45.430 |  1,85 |   84.046
+  Erbe Mutter 1998 (Geld + 1/16 Haus HL)      |   32.114 |  1,62 |   52.024
+  Erbe Gundula 2009 (nach ErbSt)              |   57.578 |  1,42 |   81.761
+  --------------------------------------------+----------+-------+----------
+  SUMME                                       |          |       |  952.078
 
-  RENOVIERUNG (ca. 15.000 EUR, Bernd 22.11.2026)
-  - Bezahlt vom GEMEINSAMEN Konto Hille/Klas. Vermutung: je zur Haelfte
-    (§ 430 BGB). Also ca. 7.500 EUR Hilles eigenes Geld, ca. 7.500 EUR
-    Klas' Anteil = moegliche Zuwendung nach § 1380 BGB.
-  - Mehr als die Haelfte nur, wenn belegt ist, dass Klas das Konto
-    ueberwiegend befuellt hat (z. B. 19.01.2026: 4.000 EUR "Konto-
-    auffuellung von Comdirect").
-  - Gegenargument: Hat Klas bis zuletzt dort gewohnt, kann die
-    Renovierung Familienunterhalt sein (keine anrechenbare Zuwendung).
-  - Wirkung (nur Szenario A, Kosten von 2025 kaum indexiert):
-      Haelfte 7.500 EUR       -> ca. -3.300 EUR
-      voll 15.000 EUR         -> ca. -6.600 EUR
-      Familienunterhalt       -> 0
-    KORREKTUR einer Chat-Aussage: Nicht 6.500 - 7.500 EUR je 10.000 EUR,
-    sondern ca. 4.400 EUR je 10.000 EUR.
-  - Zusaetzlich: 15.01.2026 -3.134,46 EUR von Klas' EIGENEM comdirect-
-    Konto an Meyerdierks ("Rechnung 202610006"). Gehoert sie zur
-    Renovierung oder einer Sonderumlage, ist sie voll eine Zuwendung von
-    Klas: ca. -1.400 EUR.
-  - KLEINER POSTEN. Vom Anwalt mitnehmen lassen, nicht von sich aus
-    verfolgen. Nicht im Skript.
-
-  WICHTIGER: GEMEINSAMES KONTO AM STICHTAG - GEKLAERT 22.11.2026
-  - Saldenbestaetigung LzO (30.09.2026, nachlass\saldenbestaetigung\
-    lzo_saldenbestaetigung.pdf): DE08 2805 0100 0011 1360 90, Inhaber
-    KLAS UND HILLE KRUEGER, Sichteinlage, Saldo 05.02.2026 6.577,54 EUR.
-  - Klas' Haelfte 3.288,77 EUR steht BEREITS im Nachlassverzeichnis
-    ("50% LZO Konto"). Nichts nachzutragen; keine weitere Wirkung.
-  - Die Konten ...4587150725 ("Hauszinsen") und ...4587351323
-    ("Enkelfuehrerscheine") erhielten von 08/2010 bis 02/2019 Dauer-
-    auftraege. Ab 03/2019 lief beides als "Fortsetzung ... weiter" bzw.
-    "nachf." ueber Klas' comdirect-Tagesgeld. Die beiden LzO-Konten wurden
-    also vermutlich Anfang 2019 aufgeloest. Bei der LzO bestaetigen
-    lassen (lzo_anfrage.txt).
-  - FOLGE FUER VERTRAG 03 / VERGLEICH: Das dort genannte Zahlungskonto
-    ...1136090 ist ein GEMEINSCHAFTSKONTO, nicht Hilles Einzelkonto.
-    Eine Abfindung darauf faellt wirtschaftlich zur Haelfte an Klas'
-    Erben. Im Vergleich ein Konto nur von Hille bzw. ihren Erben angeben.
-  (Alter Text, ueberholt:)
-  - Gilt die Haelfte-Vermutung, gehoert die HAELFTE DES GUTHABENS am
-    05.02.2026 zu Klas' Nachlass und Endvermoegen, die andere Haelfte zu
-    Hille.
-  - Welches Konto? In den comdirect-Reports: LzO ...1136090 (in Vertrag
-    03 als "Kontoinhaber: Hille Krueger") und ...4587351323 ("Hille u.
-    Klas Krueger").
-  - EHER UNGUENSTIG: Klas' Haelfte erhoeht seinen Zugewinn und den
-    Nachlass (je 10.000 EUR Haelfte ca. +5.600 EUR Forderung). Trotzdem
-    in eine vollstaendige Rechnung; ein unvollstaendiges Nachlass-
-    verzeichnis waere ein Angriffspunkt, und Anne kennt das Konto.
-  - Passt zur comdirect-Linie: Wer dort keine Haelfte fuer Hille gelten
-    laesst, muss hier die Haelfte fuer Klas hinnehmen.
-  - Zu klaeren: Kontostand am 05.02.2026 (LzO-Auszuege, als Erbe
-    anfordern); steht Klas' Haelfte im Nachlassverzeichnis; steht das
-    Konto in Hilles ca. 400.000 EUR voll oder zur Haelfte?
+  HILLE                                       |  nominal | Index | indexiert
+  --------------------------------------------+----------+-------+----------
+  Mobiles Vermoegen 155.800 DM                |   79.659 |  1,85 |  147.370
+  Acker 110.000 DM                            |   56.242 |  1,85 |  104.048
+  Haus Postweg 300.000 DM                     |  153.388 |  1,85 |  283.768
+  --------------------------------------------+----------+-------+----------
+  SUMME                                       |          |       |  535.185
 
 
 -------------------------------------------------------------------------------
-2. ANFANGSVERMOEGEN (indexiert, EUR)
+2. ENDVERMOEGEN 05.02.2026 (EUR)
 -------------------------------------------------------------------------------
 
-  KLAS                                   | nominal  | indexiert
-  ---------------------------------------+----------+------------
-  Vermoegen 1992 (780.000 DM)            |  398.808 |   737.795
-  Lebensversicherungen (86.400 DM)       |   44.176 |    81.725
-  Erbe Mutter 1998                       |   15.321 |    24.820
-  Erbe Gundula 2009 (niedrig / hoch)     |   35.500 |    50.410
-                                         |   89.000 |   126.380
-  ---------------------------------------+----------+------------
-  Summe (Gundula niedrig / hoch)         |          | ca. 894.700
-                                         |          | ca. 970.700
+  Klas:  1.444.968 (Aktivnachlass); Pflichtteilsbasis 1.438.042
+  Hille:   400.000 (inkl. Uferstrasse 380.000) + DI Plaza ca. 16.700
+           + Schenkungen 50.000 (02/2019, 07/2022) = 466.700
 
-  HILLE                                  | nominal  | indexiert
-  ---------------------------------------+----------+------------
-  Mobiles Vermoegen (155.800 DM)         |   79.659 |   147.369
-  Acker (110.000 DM)                     |   56.242 |   104.048
-  Haus Postweg (300.000 DM)              |  153.388 |   283.767
-  ---------------------------------------+----------+------------
-  Summe mit Postweg                      |          | ca. 535.200
-  Summe ohne Postweg                     |          | ca. 251.400
+  -> Hilles Zugewinn = 0 (466.700 < 535.185). Bleibt 0 auch, wenn der
+     Postweg nur mit 250.000 DM angesetzt wird.
 
 
 -------------------------------------------------------------------------------
 3. ERGEBNIS (gerundet, EUR)
 -------------------------------------------------------------------------------
 
-  SZENARIO A: Postweg zaehlt bei Hille (nach 20.11.1992 ueberschrieben)
+  Formeln (Hilles Zugewinn = 0):
+    ZG Klas = EV Klas - latente Steuer + Zuwendung(idx) - AV Klas
+    ZGA     = ZG Klas / 2 - Zuwendung(idx)
+    PT      = (1.438.042 - ZGA) / 8
 
-  Erbe     | latente | ohne § 1380 | § 1380: 67.000 | § 1380: 103.000
-  Gundula  | Steuer  |             |                |
-  ---------+---------+-------------+----------------+-----------------
-  niedrig  | 0       |    420.500  |       375.600  |        351.500
-  niedrig  | 200.000 |    333.000  |       288.100  |        264.000
-  hoch     | 0       |    387.200  |       342.300  |        318.300
-  hoch     | 200.000 |    299.700  |       254.800  |        230.800
-  ---------+---------+-------------+----------------+-----------------
+  Anrechnung § 1380         | lat.   | ZG Klas |     ZGA | PT 1/8 |  SUMME
+  --------------------------+--------+---------+---------+--------+--------
+  keine                     |      0 | 492.900 | 246.400 |149.000 | 395.400
+  keine                     | 200 T  | 292.900 | 146.400 |161.500 | 307.900
+  2004: 67.078 (Wertpap.)   |      0 | 595.500 | 195.100 |155.400 | 350.500
+  2004: 67.078 (Wertpap.)   | 200 T  | 395.500 |  95.100 |167.900 | 263.000
+  2013: 165.000 (Haelfte    |      0 | 712.300 | 136.700 |162.700 | 299.400 <-
+        Uferstrasse)        | 200 T  | 512.300 |  36.700 |175.200 | 211.900
+  2004: 55.500 + 2013:      |      0 | 797.300 |  94.300 |168.000 | 262.200
+        165.000             | 200 T  | 597.300 |       0 |179.800 | 179.800
+  --------------------------+--------+---------+---------+--------+--------
+  <- Planungswert. ErbSt Gundula nicht abgezogen: jeweils ca. -9.100 EUR.
 
-  SZENARIO B: Postweg zaehlt nicht (vor der Hochzeit ueberschrieben)
-  (§ 1380 hier rechnerisch neutral, siehe Abschnitt 4 c)
-
-  Erbe     | latente | Zugewinn  | Zugewinn  |     ZGA | PT 1/8 |  SUMME
-  Gundula  | Steuer  | Klas      | Hille     |         |        |
-  ---------+---------+-----------+-----------+---------+--------+--------
-  niedrig  | 0       |   550.200 |   172.600 | 188.800 |156.200 |345.000
-  niedrig  | 200.000 |   350.200 |   172.600 |  88.800 |168.700 |257.500
-  hoch     | 0       |   474.200 |   172.600 | 150.800 |160.900 |311.700
-  hoch     | 200.000 |   274.200 |   172.600 |  50.800 |173.400 |224.200
-  ---------+---------+-----------+-----------+---------+--------+--------
+  "2004: 55.500" = Hilles Kaufpreishaelfte 175.000 minus ihr Ackererloes
+  119.500 EUR; nur, falls belegt ist, dass Klas den Rest bezahlt hat.
+  Die Varianten "2004: 67.078" und "2004: 55.500" schliessen sich aus.
 
 
 -------------------------------------------------------------------------------
 4. WAS DIE TABELLE ZEIGT
 -------------------------------------------------------------------------------
 
-  a) DIE AUFSTELLUNG VON 1992 IST DER GROESSTE EINZELPOSTEN
-     Ohne belegtes Anfangsvermoegen (§ 1377 Abs. 3 BGB: dann 0) laege die
-     Forderung bei ca. 700.000 bis 780.000 EUR. Die Aufstellung senkt sie
-     also um ca. 350.000 EUR. Ihre Beweiskraft ist deshalb der wichtigste
-     Punkt ueberhaupt.
-
-  b) IN SZENARIO A IST HILLES ZUGEWINN 0
-     Ihr Anfangsvermoegen (indexiert ca. 535.000 EUR) liegt ueber ihrem
-     Endvermoegen (424.000 EUR). Dann gilt:
-     - Hilles Schenkungen 2022 (24.000 EUR) wirken nicht.
-     - Weitere Schenkungen Hilles wirken erst ueber ca. 111.000 EUR.
-     - § 1380 wirkt dagegen voll: Die Zuwendung fuer die Uferstrasse wird
-       auf die Forderung angerechnet.
-
-  c) IN SZENARIO B IST HILLES ZUGEWINN POSITIV
-     § 1380 ist dort rechnerisch neutral (Zuwendung erhoeht Klas' und senkt
-     Hilles Zugewinn, wird dann abgezogen). Dafuer wirken Hilles
-     Schenkungen: je 10.000 EUR ca. -4.400 EUR.
-
-  d) WAS KLAS' ZUGEWINN SENKT, WIRKT IMMER
-     Erbschaften, latente Steuer: je 10.000 EUR ca. -4.400 EUR.
-
-  e) DER PFLICHTTEIL STEIGT, WENN DER ZUGEWINNAUSGLEICH SINKT
-     Jeder Euro weniger Zugewinnausgleich bringt nur ca. 0,875 EUR weniger
-     Gesamtforderung.
-
-  f) UNTER 190.000 EUR KOMMT DIE FORDERUNG IN KEINEM FALL
-     Der kleine Pflichtteil allein betraegt 145.000 bis 173.000 EUR.
+  a) Hilles Zugewinn ist 0. Ihre Schenkungen, DI Plaza, Hoeven und der
+     genaue Wert der Uferstrasse wirken deshalb nicht.
+  b) Alles, was Klas' Zugewinn senkt (Erbschaften, latente Steuer), wirkt
+     mit ca. 0,44 EUR je indexiertem Euro.
+  c) Anrechenbare Zuwendungen an Hille (§ 1380) wirken mit ca. 0,44 EUR je
+     indexiertem Euro (ZGA -0,50, PT +0,0625).
+  d) Unter den kleinen Pflichtteil allein (ca. 180.000 EUR) kommt die
+     Forderung nicht.
 
 
 -------------------------------------------------------------------------------
-5. WAS FUER BERND AM WICHTIGSTEN ZU KLAEREN IST
+5. RANGFOLGE DER OFFENEN PUNKTE
 -------------------------------------------------------------------------------
 
-  Rang | Punkt                        | Wirkung (grob)      | Was zu tun ist
-  -----+------------------------------+---------------------+-------------------
-   1   | BEWEISKRAFT DER AUFSTELLUNG  | ca. 350.000 EUR     | ERLEDIGT: Original
-       | VON 1992 - HAUS GIFHORN      | insgesamt; Gifhorn  | liegt vor (Jan.
-       | WEITGEHEND BELEGT            | jetzt durch         | 1991, nur Klas).
-       | (Verkauf 595.000 DM)         | Verkaufspreis       | Gifhorn: Verkauf
-       |                              | gestuetzt           | 595.000 DM.
-       |                              |                     | Noch: Kaufvertrag;
-       |                              |                     | Geldvermoegen 1989
-       |                              |                     | auf 1992 fort-
-       |                              |                     | schreiben (ESt-
-       |                              |                     | Bescheide 1992/93)
-  -----+------------------------------+---------------------+-------------------
-   2   | LATENTE STEUER (FISHER)      | ca. -88.000 EUR     | Einstandskurse je
-       |                              | bei 200.000 EUR     | Position zum
-       |                              | Steuer              | 05.02.2026 bei
-       |                              |                     | Fisher anfordern;
-       |                              |                     | Anwalt: Abzug
-       |                              |                     | durchsetzen
-  -----+------------------------------+---------------------+-------------------
-   3   | KAUF UFERSTRASSE 2004        | in A: ca. -45.000   | Kaufvertrag
-       | (§ 1380 BGB)                 | bis -69.000 EUR     | (Preis, Datum,
-       |                              |                     | Eigentuemerin);
-       |                              |                     | Herkunft der
-       |                              |                     | Sparraten 2003/04
-       |                              |                     | und des Ueber-
-       |                              |                     | trags "Kaufpreis"
-       |                              |                     | 02/2003 (LzO)
-  -----+------------------------------+---------------------+-------------------
-   4   | DATUM UEBERSCHREIBUNG        | ca. -6.000 bis      | Anne: Ueber-
-       | POSTWEG                      | -75.000 EUR         | lassungsvertrag
-       | (B eher unwahrscheinlich,    | (je nach § 1380)    | an Anne und Jan;
-       | siehe "Eher Szenario A")     |                     | Grundakte AG
-       |                              |                     | Oldenburg; Datum
-       |                              |                     | der Aufstellung
-  -----+------------------------------+---------------------+-------------------
-   5   | ERBE GUNDULA BELEGEN         | ca. -22.000 EUR     | Nachlassakte
-       | ("Hausanteil HL" vermutlich  | (85.500 statt       | vermutlich AG
-       | Klas' eigener Luebeck-Anteil)| 35.500), nur wenn   | HAMBURG; Grundbuch
-       |                              | HL wirklich Erbe    | Luebeck; LzO-
-       |                              |                     | Auszuege 2009/10
-  -----+------------------------------+---------------------+-------------------
-   6   | LEBENSVERSICHERUNGEN 1992    | je 10.000 DM        | Policen; Rueck-
-       |                              | weniger: ca.        | kaufswert 1992
-       |                              | +4.100 EUR          | beim Versicherer
-  -----+------------------------------+---------------------+-------------------
-   7   | TREUHAND FABIAN              | faellt sie weg:     | Fabian; Fisher-
-       |                              | ca. +29.000 EUR     | Depotwerte 09/2018
-       |                              |                     | und 09/2023
-  -----+------------------------------+---------------------+-------------------
-   8   | HILLES SCHENKUNGEN, SPARDA   | nur in B, oder in A | Anne: Sparda 2020,
-       |                              | ueber ca. 111.000   | Schenkungen seit
-       |                              |                     | 02/2016
-  -----+------------------------------+---------------------+-------------------
-   9   | ERBSCHAFTEN HILLES IN DER    | erhoehen ihr AV,    | Anne: Wann starb
-       | EHE - NEU: ERBE VOM VATER    | Forderung steigt    | Hilles Vater, was
-       | (Grundstueck Hoeven)         | (nur in B: je       | hat sie insgesamt
-       |                              | 10.000 indexiert    | geerbt?
-       |                              | ca. +4.400)         |
-  -----+------------------------------+---------------------+-------------------
-  10   | IMMOBILIENFONDS SD PLAZA,    | nur in B, gering:   | Anne: im Verzeich-
-       | GRUNDSTUECK HOEVEN im        | ca. -4.000 bis      | nis 30.09.2025
-       | Endvermoegen?                | -10.000, falls sie  | enthalten? Wert am
-       |                              | im Verzeichnis      | 05.02.2026, DM
-       |                              | fehlen              | oder EUR, Datum der
-       |                              |                     | Zeichnung; Hoeven:
-       |                              |                     | Flaeche, Boden-
-       |                              |                     | richtwert
-  -----+------------------------------+---------------------+-------------------
-  11   | GENAUE KAUFKRAFTFAKTOREN     | einige tausend EUR  | Notarin (VPI)
-  -----+------------------------------+---------------------+-------------------
-  12   | GEMEINSAMES LZO-KONTO AM     | ERLEDIGT: Saldo     | Saldenbestaetigung
-       | STICHTAG                     | 6.577,54 EUR, Klas' | liegt vor. Offen:
-       |                              | Haelfte 3.288,77    | Aufloesung der
-       |                              | steht im Nachlass-  | Konten ...7150725
-       |                              | verzeichnis         | und ...7351323
-       |                              |                     | (vermutl. 2019)
-  -----+------------------------------+---------------------+-------------------
-  13   | RENOVIERUNG UFERSTRASSE      | ca. -1.400 bis      | Anne: Rechnungen,
-       | (§ 1380), Meyerdierks        | -8.000 (nur A)      | Konto; Meyerdierks
-       | 15.01.2026                   |                     | Rechnung 202610006
-  -----+------------------------------+---------------------+-------------------
+  Rang | Punkt                              | Wirkung        | Beschaffen
+  -----+------------------------------------+----------------+----------------
+   1   | Uebertragung Haelfte Uferstr. 2013 | ca. 96.000     | Grundbuch OL
+       |                                    |                | A 417, Notar-
+       |                                    |                | urkunde 2013
+   2   | Latente Steuer Fisher              | ca. 88.000     | Einstandskurse
+       |                                    | (bei 200 T)    | Fisher
+   3   | Wer zahlte Hilles Haelfte 2003/04  | bis ca. 37.000 | Kaufvertrag
+       |                                    |                | Wehage, LzO
+       |                                    |                | 2003-2005
+   4   | Beteiligung FA Duesseldorf 1992/93 | offen, beide   | Zeichnungs-
+       |                                    | Richtungen     | schein, Kredit
+   5   | Hauswert Luebeck 1998, Anteile     | wenige Tsd.    | Grundbuch HL
+   6   | Rueckkaufswerte LV 1992            | wenige Tsd.    | Versicherer
+   7   | Genaue VPI-Faktoren                | einige Tsd.    | Destatis
+   8   | Renovierung 2025 / Makler 2026     | -2 bis -5 Tsd. | Kontoauszuege
+  -----+------------------------------------+----------------+----------------
 
-  EMPFEHLUNG FUER DIE REIHENFOLGE
-  - SOFORT: Punkt 1 (Original der Aufstellung) und Punkt 2 (Fisher).
-    Beide liegen in Bernds Hand und haben die groesste Wirkung.
-  - PARALLEL: Punkt 3, 5 und 12 ueber die LzO-Auszuege 2003 - 2010 und
-    zum 05.02.2026 - eine Anfrage bei der LzO deckt alle ab.
-  - BEI ANNE ANFRAGEN (nach ihrer Rueckkehr am 13.12.): Punkt 4, 8, 9, 10,
-    13, der Kaufvertrag Uferstrasse und eine Kopie des Gutachtens.
+  ERLEDIGT: Haus Gifhorn (Kaufvertrag), Erbe Gundula (Bescheid), Postweg-
+  Szenario (A), Hoeven (vor der Ehe), gemeinsames LzO-Konto (Haelfte im
+  Nachlassverzeichnis), Treuhand Fabian (Notiz 2019).
 
 
 -------------------------------------------------------------------------------
 6. HINWEISE
 -------------------------------------------------------------------------------
 
-  - Die Aufstellung von 1992 ist fuer Bernd teils unguenstig (Hilles
-    mobiles Vermoegen 155.800 DM). Trotzdem vollstaendig vorlegen
-    (§ 1379 BGB; sonst Anfechtung nach § 123 BGB).
-  - Annes 1:1-Vorschlag fuer Postweg und Gifhorn NICHT annehmen: Fuer den
-    Postweg gibt es einen Wert (300.000 DM), Gifhorn steckt in Klas'
-    780.000 DM. Zaehlt der Postweg ohnehin bei Hille (Szenario A), wuerde
-    1:1 vor allem Gifhorn aus Klas' Anfangsvermoegen nehmen (grob
-    +50.000 bis +125.000 EUR Forderung).
-  - Das Grundstueck Hoeven gehoert noch Hille. Ein Verkauf an die
-    Nachbarn vor ihrem Tod aendert am Zugewinn nichts (Stichtag ist der
-    05.02.2026). Es faellt spaeter in ihren Nachlass, also an Anne und Jan.
-  - § 1380 BGB setzt voraus, dass die Zuwendung auf den Zugewinnausgleich
-    angerechnet werden soll. Bei groesseren Zuwendungen wird das vermutet
-    (§ 1380 Abs. 1 Satz 2 BGB). Ein Ehegattenkauf einer gemeinsam
-    bewohnten Wohnung ist typischerweise so ein Fall. Anwaltlich pruefen.
-  - Die Berechnung macht am Ende die Notarin. Diese Tabelle dient nur
-    dazu, die eigenen Hebel zu kennen und die Berechnung der Notarin
-    pruefen zu koennen.
-  - Keine eigenen Zahlen an Anne oder das Notariat geben, bevor die Belege
-    vorliegen und ein Anwalt gerechnet hat.
+  - Die Aufstellung von 1991/92 ist auch fuer Hille guenstig (mobiles
+    Vermoegen 155.800 DM). Trotzdem vollstaendig vorlegen (§ 1379 BGB).
+  - Die 2013-Unterlagen sind fuer Bernd guenstig (Zuwendung), belegen
+    aber auch, dass der Postweg bei Hille zaehlt. Beides gehoert zusammen.
+  - Die Berechnung macht am Ende die Notarin. Diese Tabelle dient dazu,
+    ihre Rechnung pruefen zu koennen.
+  - Keine eigenen Zahlen an Anne oder das Notariat geben, bevor die
+    Anwaeltin gerechnet hat.
 
 
 ===============================================================================
-Grundlagen: zugewinn_berechnung\vermoegensuebersicht_klas.txt,
-            vermoegensuebersicht_hille.txt, erbschaft_klas_von_gundula.txt,
-            zugewinnausgleich_kto_comdirect.txt, berechnung_grob.py
-            erbschaft_kontext\19, 24a
-            situation\24_latente_steuer_aktien.txt
-Erstellt: 21.11.2026. Keine Rechtsberatung. Alle Zahlen grob.
+Grundlagen: berechnung_grob.py, berechnung.20261213.txt,
+            25_anwaeltin_berechnung_posten.txt, zugewinn_berechnung\*.pdf
+Erstellt: 21.11.2026, aktualisiert 13.12.2026. Keine Rechtsberatung.
 ===============================================================================

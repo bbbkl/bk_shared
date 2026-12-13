@@ -1,0 +1,443 @@
+===============================================================================
+ERBFALL KLAS KRUEGER - BERECHNUNG ZUGEWINNAUSGLEICH UND KLEINER PFLICHTTEIL
+Herleitung der Posten mit Belegen - fuer die Anwaeltin
+Stand 13.12.2026 - VERTRAULICH
+===============================================================================
+
+Mandanten: Bernd Krueger und Fabian Krueger (Soehne und Nacherben von Klas)
+
+Zweck dieser Datei: Jeder Posten der Berechnung ist mit Wert, Herleitung,
+Beleg (Dateiname im Ordner zugewinn_berechnung\, soweit nicht anders
+angegeben) und Einschaetzung der Beweislage aufgefuehrt. Die Rechnung ist
+eine Laienrechnung der Mandanten; um Pruefung wird gebeten. Rechtsfragen
+sind in Abschnitt 9 gesammelt.
+
+Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
+
+
+-------------------------------------------------------------------------------
+0. ERGEBNIS VORAB
+-------------------------------------------------------------------------------
+
+  Planungswert (Anrechnung der 2013 uebertragenen Wohnungshaelfte,
+  ohne latente Steuer):
+
+      Zugewinnausgleich            136.720
+      kleiner Pflichtteil (1/8)    162.665
+      --------------------------------------
+      Gesamtforderung Hilles       299.385
+
+  Spanne je nach den offenen Punkten: ca. 180.000 bis 395.000
+  (Abschnitt 7). Zum Vergleich: Abfindung Vertrag 03 = 190.000.
+
+
+-------------------------------------------------------------------------------
+1. SACHVERHALT IN KUERZE
+-------------------------------------------------------------------------------
+
+  - Klas Krueger, geb. 22.04.1938, gest. 05.02.2026.
+  - Ehe mit Hille Krueger geb. Rosskamp (geb. 20.08.1937) seit 20.11.1992
+    (Standesamt Wardenburg), Zugewinngemeinschaft, kein Ehevertrag.
+    Beleg: misc\HeiratsurkundeHilleKLas.pdf
+  - Gemeinschaftliches Testament 20.11.2013 (UR 61/2013, Notar
+    Schwackenberg): Hille nicht befreite Vorerbin, Nacherben Bernd und
+    Fabian. Kein Pflichtteilsverzicht.
+  - Hille (vertreten durch Betreuerin Anne Weniger) schlaegt aus bzw. -
+    nach Hilles Tod - schlagen Anne und Jan nach § 1952 BGB aus.
+  - Dann: § 1371 Abs. 3 BGB -> Zugewinnausgleich nach §§ 1373 ff. BGB
+    plus kleiner Pflichtteil.
+
+
+-------------------------------------------------------------------------------
+2. RECHENWEG
+-------------------------------------------------------------------------------
+
+  Stichtage:   Anfangsvermoegen 20.11.1992 (§ 1374 Abs. 1)
+               Endvermoegen     05.02.2026 (§ 1375, Beendigung durch Tod)
+
+  Indexierung: Anfangsvermoegen und privilegierte Erwerbe werden mit dem
+               Verbraucherpreisindex auf 02/2026 hochgerechnet
+               (Faktor = VPI 02/2026 / VPI Erwerbszeitpunkt).
+               Verwendete GROBE Faktoren:
+                 11/1992  1,85
+                 11/1998  1,62
+                 12/2004  1,53
+                 2009     1,42
+                 2013     1,33
+               -> Bitte mit Destatis-VPI genau bestimmen.
+
+  Formeln:
+    Zugewinn Klas  = EV Klas + Hinzurechnungen + Zuwendung(idx) - AV Klas
+    Zugewinn Hille = EV Hille + Hinzurechnungen - Zuwendung(idx) - AV Hille
+                     (mindestens 0)
+    ZGA            = (Zugewinn Klas - Zugewinn Hille) / 2 - Zuwendung(idx)
+                     (§ 1380 Abs. 1 und 2 BGB)
+    Pflichtteil    = (Nachlass - ZGA) / 8
+                     (Erbteil Ehegatte neben Abkoemmlingen 1/4, § 1931
+                     Abs. 1; davon die Haelfte, § 2303; ZGA als Nachlass-
+                     verbindlichkeit vorweg abgezogen)
+
+
+-------------------------------------------------------------------------------
+3. ANFANGSVERMOEGEN KLAS
+-------------------------------------------------------------------------------
+
+  Nr | Posten                       |  Wert DM |  nominal | Idx | indexiert
+  ---+------------------------------+----------+----------+-----+----------
+  K1 | Geldvermoegen netto          |  168.700 |   86.255 |1,85 |  159.572
+  K2 | 3/8 Haus Luebeck, Weberkoppel|  161.300 |   82.471 |1,85 |  152.572
+  K3 | 3/4 Haus Gifhorn, Baerlappweg|  446.250 |  228.164 |1,85 |  422.103
+  K4 | Lebensversicherungen         |   88.854 |   45.430 |1,85 |   84.046
+  ---+------------------------------+----------+----------+-----+----------
+     | Summe 20.11.1992             |  865.104 |  442.320 |     |  818.293
+  K5 | Erbe Mutter Else 1998        |          |   32.114 |1,62 |   52.024
+  K6 | Erbe Schwester Gundula 2009  |          |   57.578 |1,42 |   81.761
+  ---+------------------------------+----------+----------+-----+----------
+     | ANFANGSVERMOEGEN KLAS        |          |          |     |  952.078
+
+  GRUNDLAGE K1 - K4: Aufstellung von Klas "Anfangsvermoegen Klas Krueger
+  im Januar 1991 vor Eheschliessung mit Hille Krueger ... (Offizielle
+  Eheschliessung 20.11.92 - zusammengezogen und zusammengewirtschaftet
+  2/91)". Belege: 1992_klas_vermoegen.01 - .04.pdf, 1992.klas.xlsx.
+  Nur von Klas unterschrieben, nicht von Hille -> keine Vermutung nach
+  § 1377 Abs. 1 BGB, aber zeitnahe Privaturkunde.
+
+  K1 GELDVERMOEGEN 168.700 DM
+    Herleitung: Finanzstatus per 21.08.1989 (nach dem Tod der ersten
+    Ehefrau Marianne, 17.08.1989, aufgestellt fuer die Erbauseinander-
+    setzung mit Bernd und Fabian, gez. 16.09.1989): 286.700 DM ohne
+    Gifhorn, minus 58.000 DM "Zugewinn Luebeck", minus 60.000 DM Erbe
+    Bernd und Fabian. Schulden 225.608 DM (Bausparkasse, Arbeitgeber)
+    sind bereits abgezogen.
+    Belege: 1992_klas_vermoegen.02.pdf (Status 1989),
+            1989_klas_erbe_marianne.pdf, 1989_klas_erbe_marianne_2.pdf
+            (Nachlassfragebogen Marianne).
+    Stuetze 1992: ESt-Bescheide 1990 - 1993 (steuerbescheide\): Kapital-
+    einnahmen Klas 17.417 / 17.088 / 21.777 / 23.489 DM, stabil.
+    Auswertung: auswertung_steuerbescheide.txt.
+    Schwaeche: Stand 1989, nicht 20.11.1992.
+
+  K2 3/8 HAUS LUEBECK, WEBERKOPPEL - 161.300 DM
+    Herleitung: 3/8 von 430.000 DM (Gutachten 12.12.1985 laut Aufstellung).
+    Eigentum 3/8: Brief Klas vom 30.11.1985 (1985_klas_aufteilung_haus_
+    luebeck.pdf): Die vier Kinder von Else Krueger hielten je 3/16; Klas
+    und Gundula kaufen Birgit und Kathrin (Anna-Katharina) je 3/16 ab.
+    Danach Klas 3/8, Gundula 3/8, Mutter Else 1/4.
+    Offen: Grundbuch Luebeck (Bestaetigung der Anteile 1992).
+
+  K3 3/4 HAUS GIFHORN, BAERLAPPWEG - 446.250 DM
+    Herleitung: 3/4 des Kaufpreises 595.000 DM.
+    Beleg: 19981119_klas_verkauf_gf.pdf - Kaufvertrag UR 271/98, Notar
+    Dr. Reinecke, Gifhorn, 19.11.1998. Eigentuemer: Klas zu 1/2 und
+    Erbengemeinschaft Klas/Bernd/Fabian (nach Marianne) zu 1/2. Klas'
+    Anteil daher 1/2 + 1/2 x 1/2 = 3/4 (Bernd und Fabian je 1/8).
+    Belastung Abt. III: Grundschuld BHW 349.800 DM (Nominal, zur Loeschung
+    bewilligt). Die Darlehen sind im Status 1989 beim Geldvermoegen (K1)
+    abgezogen - Doppelabzug vermeiden; Valuta 1992 unbekannt.
+    Schwaeche: Verkauf 6 Jahre nach dem Stichtag. Klas' eigene Schaetzung
+    1991: 600 TDM x 3/4 = 450.000 DM - stimmt mit dem Verkauf ueberein.
+
+  K4 LEBENSVERSICHERUNGEN 88.854 DM
+    LV Hannoversche 570339-00: 58.555 DM ("1.10.92 genau")
+    LV Hannoversche 570339-35:  7.899 DM ("1.6.92 genau"; evtl. 9.899)
+    LV Victoria (Direktvers.): 22.400 DM (geschaetzt: 2/3 der Beitraege
+                                          1977 - 1991)
+    Beleg: 1992_klas_vermoegen.01.pdf, 1992.klas.xlsx.
+    Frage: Rueckkaufswert statt Guthaben? Victoria nur geschaetzt.
+
+  K5 ERBE MUTTER ELSE KRUEGER (gest. 23.11.1998) - privilegiert § 1374 II
+    Erbschein AG Luebeck 5 VI 1285/98 vom 22.12.1998, 4 Kinder je 1/4
+    (else_krueger.erbschein.pdf).
+      a) 1/4 von 70.272 DM (Sparkasse) + 49.587 DM (Rentensaldo)
+         = 29.965 DM                                         =  15.321
+      b) 1/4 von Elses 1/4 am Haus Luebeck = 1/16 des Hauses  =  16.793
+         Hauswert 1998 interpoliert zwischen 1985 (430.000 DM =
+         219.856 EUR) und 2009 (310.000 EUR): 268.684 EUR.
+                                                             ---------
+                                                                 32.114
+    Hinweis: b) ist neu (Brief 1985 zeigt Elses 1/4). Der Wert 1998 ist
+    nur interpoliert; ein Wertgutachten oder der Erbschaftsteuerwert 1998
+    waere besser.
+    Offen: Grundbuch Luebeck (Elses Anteil 1998).
+
+  K6 ERBE SCHWESTER GUNDULA KRUEGER (gest. 10.05.2009) - privilegiert
+    Beleg: 20090930_klas_erbe_gundula.pdf - Erbschaftsteuerbescheid FA fuer
+    Verkehrsteuern und Grundbesitz Hamburg vom 30.09.2009, StNr.
+    20/323/93430. Klas' Anteil 1/3 (Erben: Klas, Birgit Kolkmeyer,
+    Anna-Katharina Delaneau). Sterbeurkunde: gundula_sterbeurkunde.pdf.
+
+      Besitzposten, Anteil 1/3 (Steuerwerte)                  76.006,67
+      - Grundvermoegen Steuerwert (132.500 / 3)              -44.166,67
+      + Grundvermoegen Verkehrswert:
+        Gundulas 3/8 + 1/16 (Erbe Else) = 7/16 Haus Luebeck;
+        7/16 x 310.000 (Kaufpreis Haus 2009) / 3             +45.208,33
+      - Schulden, Bestattung, Grab, Nachlassregelung (1/3)    -4.830,00
+                                                             ----------
+      Erbe brutto                                             72.218,33
+      - Erbschaftsteuer Klas (lt. Bescheid)                  -14.640,00
+                                                             ----------
+      Erbe netto                                              57.578,33
+
+    Verkaufspreis Haus: hausverkauf_luebeck.pdf (Kaufvertrag, § 3:
+    320.000 EUR, davon 310.000 Haus und Grundstueck, 10.000 Inventar;
+    Rest 300.000 faellig 01.10.2009 auf LzO 11 13 60 90).
+    Kontobewegungen dazu: erbschaft_klas_von_gundula.txt.
+    Fragen: Ist die ErbSt abzuziehen (Abschnitt 9)? Ist der Inventaranteil
+    (10.000) in den Besitzposten "Hausrat" enthalten?
+
+
+-------------------------------------------------------------------------------
+4. ANFANGSVERMOEGEN HILLE
+-------------------------------------------------------------------------------
+
+  Nr | Posten                       |  Wert DM |  nominal | Idx | indexiert
+  ---+------------------------------+----------+----------+-----+----------
+  H1 | Mobiles Vermoegen            |  155.800 |   79.659 |1,85 |  147.370
+  H2 | Landwirtschaftliche Flaechen |  110.000 |   56.242 |1,85 |  104.048
+  H3 | Haus Wardenburg, Postweg 13  |  300.000 |  153.388 |1,85 |  283.768
+  ---+------------------------------+----------+----------+-----+----------
+     | ANFANGSVERMOEGEN HILLE       |  565.800 |  289.289 |     |  535.185
+
+  Beleg: 1992_hille_vermoegen.01.pdf - Aufstellung von Klas
+  "Anfangsvermoegen Hille Krueger im Januar 91 vor der Eheschliessung am
+  20.11.92 (zusammengezogen am 1.4.91)". Nicht von Hille unterschrieben.
+
+  H1 Depot Commerzbank 64.300 + Bundesschuldenverwaltung 48.000 / 29.000
+     + Deka 14.500 DM. Bankbelege 12/1992 - 12/1993 im selben PDF.
+     Stuetze: Kapitaleinnahmen Hille 1992: 8.095 DM, 1993: 9.928 DM
+     (steuerbescheid_1992/1993.pdf). Gut belegt.
+  H2 Hoevener Marsch (2 Teilstuecke), Hengstlage 4.612 m2, ca. 1.600 m2
+     Ackerland. Wert nur mit Bleistift. Hoeven 1991 schon vorhanden ->
+     Erbe vom Vater vor der Ehe, kein privilegierter Erwerb.
+  H3 Wert nur mit Bleistift ("Einheitswert"). Eigentum Hilles am Stichtag
+     belegt durch:
+     - ESt 1992/93: Vermietungseinkuenfte Postweg ca. 15.000 DM/Jahr,
+       steuerlicher Restwert 71.058 DM.
+     - Klas 2013 (2013_testament_entwurf.pdf): "Hille hat bereits 1998 ihr
+       Wohnhaus im Wert von 250.000 DM und 150.000 DM in bar an ihre
+       Kinder verschenkt."
+     Wert 250.000 statt 300.000 DM wuerde Hilles AV auf ca. 488.000
+     senken - ohne Wirkung, ihr Zugewinn bleibt 0.
+
+  Privilegierte Erwerbe Hilles waehrend der Ehe: keine bekannt.
+
+
+-------------------------------------------------------------------------------
+5. ENDVERMOEGEN UND HINZURECHNUNGEN (05.02.2026)
+-------------------------------------------------------------------------------
+
+  KLAS
+    Aktivnachlass lt. Nachlassverzeichnis                  1.444.967,56
+      (Fisher-Depot, comdirect, 1/2 LzO-Gemeinschaftskonto 3.288,77)
+      Belege: nachlass\nachlassverzeichnis.unteschrieben.pdf,
+              nachlass\saldenbestaetigung\
+    Beerdigungskosten                                         -6.925,15
+    Nachlass (Pflichtteilsbasis)                           1.438.042,41
+    Fuer den Zugewinn wird der Aktivnachlass angesetzt (Beerdigungskosten
+    sind keine Verbindlichkeit am Stichtag).
+
+    Latente Ertragsteuer: Planungswert 0; Variante 200.000 (fast nur
+    Fisher; Einstandskurse angefordert). comdirect-Depot: Kursgewinn nur
+    2.269 EUR (20260202.01.pdf).
+
+    Hinzurechnung § 1375 Abs. 2 (ab 05.02.2016): 0
+      - 08.10.2020: 3.000 an Merle Weniger (Hochzeit) -> Anstand
+      - 2016: ca. 2.000 an Rosemarie Huettner -> sittliche Pflicht
+      - 12.10.2020 / 16.06.2021: Darlehen 60.000 an Jan, zurueckgezahlt
+      - 05.09.2023: 166.111,34 an Fabian = Rueckzahlung Treuhand
+        (Einzahlung 100.000 am 27.09.2018; Notiz Klas 31.01.2019: Fabian
+        17,35 %). Belege: treuhand_fabi.20190131.pdf,
+        treuhand_fabi.rueckzahlung.20231003.09.pdf
+      - Schenkungen an Bernd und Fabian 03/2014 und 03-04/2015 liegen vor
+        dem 05.02.2016 (201503_klas_schenkungen.pdf).
+
+  HILLE
+    Vermoegen lt. Angaben Annes inkl. Wohnung Uferstrasse 2   400.000
+      Wohnung: Kurzgutachten Wuebbenhorst Ende 2025, unvermietet,
+      380.000 (gutachten_uferstrasse.txt)
+    Immobilienfonds DI Plaza (FUNDUS 28), Nennwert 50.000,
+      ca. 1/3 (20250221.Hille.DI_Plaza.pdf) - falls nicht enthalten 16.700
+    Grundstueck Hoeven: geringer Wert, nicht angesetzt             0
+    Hinzurechnung § 1375 Abs. 2:
+      04./06.02.2019 je 10.000 an Anne und Jan
+        (201902_hille_schenkung.pdf)                            20.000
+      19./25.07.2022 je 15.000 an Anne und Jan
+        (202207_hille_schenkung_anne_jan.pdf,
+         20220530.hille_endvermoegen.pdf)                       30.000
+                                                              --------
+    Summe                                                      466.700
+
+    Hinweis: Das Vermoegensverzeichnis Hilles liegt uns nicht im Detail
+    vor. Ohne Wirkung, solange Hilles Endvermoegen unter ca. 535.000
+    (bzw. unter ca. 755.000 mit Zuwendung 2013) bleibt.
+
+
+-------------------------------------------------------------------------------
+6. ZUWENDUNGEN KLAS AN HILLE (§ 1380 BGB)
+-------------------------------------------------------------------------------
+
+  Z1 HAELFTE WOHNUNG UFERSTRASSE 2 (2013) - 165.000 nominal
+     Belege: 2013_testament_entwurf.pdf (Entwuerfe Klas 17.09.2013 und
+     02.10.2013, gez. Hille und Klas):
+       - Kauf lt. Urkunde 31.10.2003 (Notar Wehage) 325.000 + Sonder-
+         leistungen 12.760 + Einbauten 12.240 = ca. 350.000.
+       - "Verkaufswert von 330.000, der leider je zur Haelfte Hille und
+         Klas gehoert".
+       - "kann ich mir vorstellen, dass ich meine Haelfte an der Wohnung
+         sofort meiner Frau Hille schenke".
+       - Uebersicht "Vermoegen nach Uebertragung d. ET-Wohnung":
+         Klas Immobilien 0, Hille 330.300.
+     Testament 20.11.2013 § 4 Nr. 1 a: Hille vermacht Klas den Niess-
+     brauch "an dem Wohnungseigentum ... Grundbuch von Oldenburg A 417"
+     -> setzt Hilles Alleineigentum voraus.
+     Wert: 165.000 (Klas' Schaetzung 2013). Index 1,33 -> 219.450.
+     OFFEN: Grundbuchauszug / Ueberlassungsurkunde 2013 (Datum, Wert,
+     Anrechnungsbestimmung).
+
+  Z2 KAUFPREIS 2003/04 (Alternative bzw. Ergaenzung)
+     Ueber Klas' comdirect-Konto flossen 222.500 an das LzO-Konto (12/2004),
+     darunter 67.078 aus Klas' Wertpapierverkauf 17.12.2004 und 119.500
+     "Acker" (Hilles Erloes). Beleg: zugewinnausgleich_kto_comdirect.txt,
+     Abschnitt 1 (comdirect_konto\finanzreports_all\2003 - 2005).
+     Haben Hille und Klas je 1/2 erworben, ist nur der Teil von Hilles
+     Haelfte (175.000), den Klas bezahlt hat, eine Zuwendung:
+       175.000 - 119.500 (Acker) = 55.500 (nur wenn der Rest von Klas kam).
+     OFFEN: Kaufvertrag Wehage 31.10.2003, LzO-Auszuege 2003 - 2005.
+
+  Z3 KLEINE POSTEN (nicht eingerechnet)
+     Renovierung 2025 (8.554, 2025_renovierung_uferstrasse.txt), Makler
+     15.01.2026 (3.134,46 von Klas' Konto), Zuzahlungen Klas zu Hilles
+     Fonds 2019 (9.300).
+
+
+-------------------------------------------------------------------------------
+7. BERECHNUNG
+-------------------------------------------------------------------------------
+
+  HAUPTVARIANTE (Zuwendung Z1, ohne latente Steuer)
+
+    EV Klas                                              1.444.968
+    + Zuwendung Z1 indexiert (165.000 x 1,33)              219.450
+    - AV Klas                                             -952.078
+                                                         ---------
+    Zugewinn Klas                                          712.340
+
+    EV Hille + Hinzurechnungen                             466.700
+    - Zuwendung Z1 indexiert                              -219.450
+    - AV Hille                                            -535.185
+                                                         ---------
+    Zugewinn Hille                                    0 (negativ)
+
+    Ausgleich rechnerisch 712.340 / 2                      356.170
+    - Anrechnung Zuwendung (§ 1380 Abs. 1)                -219.450
+                                                         ---------
+    ZUGEWINNAUSGLEICH                                      136.720
+
+    Nachlass 1.438.042 - ZGA 136.720 = 1.301.322; davon 1/8
+    KLEINER PFLICHTTEIL                                    162.665
+
+    GESAMT                                                 299.385
+
+  VARIANTEN (gerundet)
+
+  Anrechnung § 1380         | lat.   | ZG Klas |     ZGA | PT 1/8 |  SUMME
+  --------------------------+--------+---------+---------+--------+--------
+  keine                     |      0 | 492.900 | 246.400 |149.000 | 395.400
+  keine                     | 200 T  | 292.900 | 146.400 |161.500 | 307.900
+  2004: 67.078 (Wertpap.)   |      0 | 595.500 | 195.100 |155.400 | 350.500
+  2004: 67.078 (Wertpap.)   | 200 T  | 395.500 |  95.100 |167.900 | 263.000
+  Z1 2013: 165.000          |      0 | 712.300 | 136.700 |162.700 | 299.400
+  Z1 2013: 165.000          | 200 T  | 512.300 |  36.700 |175.200 | 211.900
+  Z1 + Z2 (55.500)          |      0 | 797.300 |  94.300 |168.000 | 262.200
+  Z1 + Z2 (55.500)          | 200 T  | 597.300 |       0 |179.800 | 179.800
+  --------------------------+--------+---------+---------+--------+--------
+  ErbSt Gundula nicht abgezogen (K6 brutto): jeweils ca. -9.100.
+
+  EMPFINDLICHKEIT (Hilles Zugewinn = 0)
+    je 10.000 indexiert mehr AV Klas oder latente Steuer:   ca. -4.375
+    je 10.000 indexiert anrechenbare Zuwendung:             ca. -4.375
+    Werte Hilles (EV, AV, Schenkungen):                     ohne Wirkung
+
+
+-------------------------------------------------------------------------------
+8. NICHT BERUECKSICHTIGT / OFFEN
+-------------------------------------------------------------------------------
+
+  a) Beteiligung an einer Bauherren-/Erwerbergemeinschaft (Mitteilung FA
+     Duesseldorf): Verluste Klas 1992 -51.747 DM, 1993 -66.783 DM
+     (steuerbescheid_1992/1993.pdf; 1994 pruefen). Nicht in der Aufstellung
+     1991. Zeichnungsdatum, Wert und Schulden am 20.11.1992 unbekannt.
+     Kann das AV in beide Richtungen aendern.
+  b) Schulden 1989 (225.608 DM) bis 1992 getilgt? (in K1 abgezogen)
+  c) Hauswert Luebeck 1998 nur interpoliert (K5 b).
+  d) Rueckkaufswerte der Lebensversicherungen 1992 (K4).
+  e) Hilles Vermoegensverzeichnis im Einzelnen; DI Plaza, Hoeven.
+  f) Genaue VPI-Faktoren.
+
+
+-------------------------------------------------------------------------------
+9. FRAGEN AN DIE ANWAELTIN ZUR BERECHNUNG
+-------------------------------------------------------------------------------
+
+  1. § 1380 BGB - Uferstrasse
+     a) Genuegen die Entwuerfe 2013 und das Testament als Beleg fuer die
+        Uebertragung, oder ist der Grundbuchauszug zwingend?
+     b) Wert der Zuwendung: Klas' Schaetzung 165.000 oder Verkehrswert
+        2013? Indexierung ab dem Zeitpunkt der Zuwendung richtig?
+     c) Gilt die Anrechnungsvermutung (§ 1380 Abs. 1 Satz 2) bei einem
+        Wert dieser Groesse? Spricht die Absicht "erbschaftsteuerfrei an
+        Anne" dagegen?
+     d) Wirkt die Anrechnung voll, obwohl Hilles Zugewinn 0 ist (so
+        gerechnet)?
+     e) Ist Z2 (Kauf 2003/04) zusaetzlich anrechenbar?
+  2. Privilegierter Erwerb
+     a) Erbe Gundula: Abzug der Erbschaftsteuer (14.640) vom Erwerb?
+     b) Bewertung des Hausanteils mit dem Kaufpreis 2009 statt Steuerwert?
+     c) Erbe Mutter: Hausanteil 1/16 mit interpoliertem Wert vertretbar?
+  3. Anfangsvermoegen
+     a) Beweiswert der Aufstellung "Januar 1991" fuer den 20.11.1992;
+        Fortschreibung auf den Stichtag?
+     b) Haus Gifhorn: Verkaufspreis 1998 als Wert 1992 ausreichend?
+     c) Bauherrenmodell Duesseldorf: Behandlung und Offenlegung?
+  4. Latente Steuer: Abzug beim Zugewinn (BGH XII ZR 40/09) und beim
+     Pflichtteil?
+  5. Pflichtteil: Basis 1.438.042 (nach Beerdigungskosten) abzueglich ZGA
+     richtig? Pflichtteilsergaenzung (§ 2325) ausgeschlossen, da keine
+     Schenkungen nach dem 05.02.2016 (Treuhand Fabian, Merle)?
+  6. Schenkungen Hilles 2019/2022: Hinzurechnung bei Hille unstreitig,
+     obwohl ueber Klas' Konto bzw. das Gemeinschaftskonto bezahlt?
+
+
+-------------------------------------------------------------------------------
+10. BELEGVERZEICHNIS (Ordner zugewinn_berechnung\, wenn nicht anders)
+-------------------------------------------------------------------------------
+
+  Posten | Datei
+  -------+---------------------------------------------------------------
+  K1-K4  | 1992_klas_vermoegen.01.pdf - .04.pdf, 1992.klas.xlsx
+  K1     | 1989_klas_erbe_marianne.pdf, 1989_klas_erbe_marianne_2.pdf,
+         | steuerbescheide\steuerbescheid_1989 - 1994.pdf
+  K2, K5 | 1985_klas_aufteilung_haus_luebeck.pdf
+  K3     | 19981119_klas_verkauf_gf.pdf
+  K5     | else_krueger.erbschein.pdf
+  K6     | 20090930_klas_erbe_gundula.pdf, gundula_sterbeurkunde.pdf,
+         | hausverkauf_luebeck.pdf, erbschaft_klas_von_gundula.txt
+  H1-H3  | 1992_hille_vermoegen.01.pdf, steuerbescheid_1992/1993.pdf
+  H3, Z1 | 2013_testament_entwurf.pdf
+  Z1     | notar\01_Testament_UR61-2013_Notar_Schwackenberg.pdf
+  Z2     | zugewinnausgleich_kto_comdirect.txt,
+         | ..\comdirect_konto\finanzreports_all\2003* - 2005*.pdf
+  EV K   | ..\nachlass\nachlassverzeichnis.unteschrieben.pdf,
+         | ..\nachlass\saldenbestaetigung\*.pdf
+  EV H   | gutachten_uferstrasse.txt, 19940614.Hille.DI_Plaza.pdf,
+         | 20250221.Hille.DI_Plaza.pdf, vermoegensuebersicht_hille.txt
+  Schenk.| 201902_hille_schenkung.pdf, 202207_hille_schenkung_anne_jan.pdf,
+         | 20220530.hille_endvermoegen.pdf, 201503_klas_schenkungen.pdf,
+         | treuhand_fabi.20190131.pdf,
+         | treuhand_fabi.rueckzahlung.20231003.09.pdf
+  Rechnung| berechnung_grob.py (alle Werte im Abschnitt EINGABEN)
+
+===============================================================================
+Erstellt 13.12.2026 von den Mandanten. Laienrechnung, keine Rechts-
+beratung. Um Pruefung und Korrektur wird gebeten.
+===============================================================================
