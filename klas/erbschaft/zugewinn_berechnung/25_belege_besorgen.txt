@@ -1,0 +1,106 @@
+===============================================================================
+WELCHE UNTERLAGEN FUER DIE ZUGEWINNBERECHNUNG NOCH ZU BESORGEN SIND
+Stand 14.12.2026
+===============================================================================
+
+KURZ GESAGT
+  Drei Unterlagen sind wirklich wichtig: der Grundbuchauszug Uferstrasse,
+  die Einstandskurse von Fisher und der Kaufvertrag Uferstrasse von 2003.
+  Die uebrigen aendern die Forderung nur um wenige tausend Euro oder werden
+  durch die neuen Unterlagen vom 13.12.2026 nicht mehr gebraucht.
+
+  Ausfuehrliche Liste mit Status: info_anfragen\offene_informationen.txt
+  Berechnung: berechnung_grob.txt, 25_anwaeltin_berechnung_posten.txt
+
+KEINE RECHTSBERATUNG. Wirkungen grob (auf die Forderung Hilles).
+
+
+-------------------------------------------------------------------------------
+1. WICHTIG (GROSSE WIRKUNG)
+-------------------------------------------------------------------------------
+
+  1. GRUNDBUCHAUSZUG UFERSTRASSE 2 (Oldenburg A 417) UND
+     UEBERTRAGUNGSURKUNDE VON 2013
+     - Damit ist belegt, dass Klas seine Wohnungshaelfte an Hille
+       uebertragen hat, und wann.
+     - Daran haengen rund 96.000 EUR. Ohne Beleg steigt die Forderung von
+       ca. 299.000 auf bis zu 395.000 EUR.
+     - Die Urkunde duerfte zeitnah zum Testament vom 20.11.2013 entstanden
+       sein, vermutlich beim Notar Schwackenberg. Dort direkt nachfragen.
+     - Den Grundbuchauszug koennen Bernd und Fabian als Erben von Klas
+       beim Grundbuchamt Oldenburg beantragen.
+
+  2. EINSTANDSKURSE DES FISHER-DEPOTS ZUM 05.02.2026
+     - Daraus ergibt sich die latente Steuer. Bei 200.000 EUR Steuer sinkt
+       die Forderung um ca. 88.000 EUR.
+     - Ist bereits angefragt (01.12.2026) und sollte nachgefasst werden
+       (info_anfragen\fischer_steuer_anfrage.txt).
+
+  3. KAUFVERTRAG UFERSTRASSE VOM 31.10.2003 (Notar Wehage) UND
+     LZO-AUSZUEGE 2003 - 2005
+     - Damit laesst sich klaeren, ob Klas auch einen Teil von Hilles
+       Kaufpreishaelfte bezahlt hat.
+     - Das waeren bis zu ca. 37.000 EUR weniger.
+     - Entwurf fuer die LzO: info_anfragen\lzo_anfrage.txt
+
+
+-------------------------------------------------------------------------------
+2. MITTEL
+-------------------------------------------------------------------------------
+
+  4. UNTERLAGEN ZUM BAUHERRENMODELL DUESSELDORF (1992/93)
+     - Zeichnungsschein mit Datum und Angaben zu einem Kredit.
+     - Die Wirkung ist offen und kann in beide Richtungen gehen.
+     - Klas' Ordner, Fabian (info_anfragen\fabian_ordner_nachtrag.txt).
+
+  5. GRUNDBUCH LUEBECK, WEBERKOPPEL, UND DER VOLLSTAENDIGE KAUFVERTRAG
+     VON 2009
+     - Sie bestaetigen, dass der Mutter 1/4 und Gundula 3/8 gehoerten.
+     - Vom Kaufvertrag liegt bisher nur Seite 4 vor.
+     - Entwurf: info_anfragen\grundbuchamt_luebeck_anfrage.txt
+
+  6. NACHLASSAKTE DER MUTTER (AG Luebeck, 5 VI 1285/98)
+     - Sie liefert den Wert des Hausanteils 1998, der bisher nur geschaetzt
+       ist.
+     - Entwurf: info_anfragen\nachlassgericht_luebeck_anfrage.txt
+
+  7. LEBENSVERSICHERUNGEN
+     - Police der Victoria (22.400 DM nur geschaetzt) und die
+       Rueckkaufswerte von 1992 (Hannoversche -00 und -35; bei -35 ist
+       unklar, ob 7.899 oder 9.899 DM).
+
+  8. SCHULDENSTAND 1992
+     - BHW-Bausparvertrag und Arbeitgeberdarlehen (1989: 225.608 DM).
+
+  9. VERBRAUCHERPREISINDEX VON DESTATIS
+     - Fuer genaue Kaufkraftfaktoren (11/1992, 11/1998, 12/2004, 2009,
+       2013, 02/2026); die Werte koennen selbst abgerufen werden.
+
+
+-------------------------------------------------------------------------------
+3. VON ANNE (WENIG WIRKUNG, WEIL HILLE KEINEN ZUGEWINN HAT)
+-------------------------------------------------------------------------------
+
+  - Eine Aufstellung von Hilles Vermoegen zum 05.02.2026.
+  - Weitere Schenkungen Hilles seit dem 05.02.2016 (bekannt: 02/2019
+    20.000 EUR, 07/2022 30.000 EUR).
+
+
+-------------------------------------------------------------------------------
+4. NICHT MEHR NOETIG ODER ZURUECKSTELLEN
+-------------------------------------------------------------------------------
+
+  - Die Anfrage an das Grundbuchamt Gifhorn muss nicht mehr raus, der
+    Kaufvertrag liegt vor (UR 271/98, 19.11.1998).
+  - Die Anfrage an das Nachlassgericht Hamburg zu Gundula kann
+    zurueckgestellt werden, der Erbschaftsteuerbescheid vom 30.09.2009
+    reicht vorerst.
+  - Ebenso die Nachlassakte Marianne beim AG Gifhorn; sie wuerde nur noch
+    den Stand von 1989 stuetzen.
+  - Die Postweg-Unterlagen von Anne werden nicht mehr gebraucht (Schenkung
+    1998 durch Klas' Notizen von 2013 belegt).
+
+
+===============================================================================
+Erstellt: 14.12.2026. Keine Rechtsberatung.
+===============================================================================

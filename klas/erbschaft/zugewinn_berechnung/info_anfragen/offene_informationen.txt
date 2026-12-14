@@ -1,166 +1,132 @@
 ===============================================================================
 OFFENE INFORMATIONEN FUER DIE ZUGEWINNBERECHNUNG
-Stand 01.12.2026 (zuerst 22.11.2026)
+Stand 14.12.2026 (zuerst 22.11.2026; nach Auswertung der Unterlagen vom
+13.12.2026, siehe berechnung_grob.txt / 25_anwaeltin_berechnung_posten.txt)
 ===============================================================================
 
 KURZ GESAGT
-Drei Anfragen decken das meiste ab: FISHER, LZO und die EIGENEN ORDNER.
-Die Fragen an Anne kommen nach ihrer Rueckkehr am 13.12.2026.
-Status: [ ] offen  [~] angefragt  [x] erledigt
+  Wichtigster neuer Punkt: Beleg fuer die Uebertragung von Klas' Haelfte
+  der Uferstrasse an Hille (2013). Danach Fisher (latente Steuer) und der
+  Kaufvertrag Uferstrasse 2003. Mehrere fruehere Anfragen sind durch die
+  neuen Unterlagen erledigt oder unwichtig geworden.
+  Status: [ ] offen  [~] angefragt  [x] erledigt
 
-KEINE RECHTSBERATUNG. Alle Wirkungen grob.
-
-
--------------------------------------------------------------------------------
-1. SOFORT - IN BERNDS HAND, GROESSTE WIRKUNG
--------------------------------------------------------------------------------
-
-  #  | Was                        | Wofuer                  | Wirkung   | Quelle
-  ---+----------------------------+-------------------------+-----------+--------
-  1  | Einstandskurse je Position | latente Steuer          | ca.       | Fisher
-     | zum 05.02.2026             |                         | -88.000   | (fischer_
-     | [~] ANGEFRAGT 01.12.2026,  |                         |           | steuer_
-     |     von Fisher an comdirect|                         |           | anfrage)
-     |     weitergereicht         |                         |           |
-  ---+----------------------------+-------------------------+-----------+--------
-  2  | Depotwert Fisher 09/2023   | Treuhand Fabian: ent-   | sonst ca. | Fabian
-     | [ ] NICHT mit angefragt;   | sprachen 166.111 EUR    | +29.000   | oder
-     |     Fabians Unterlagen     | seinen 17,35 %?         |           | spaeter
-     |     oder spaeter ueber den |                         |           | Anwalt
-     |     Anwalt                 |                         |           |
-  ---+----------------------------+-------------------------+-----------+--------
-  2a | HAUS LUEBECK (NEU, HOCH)   | Wem gehoerten die       | Erbanteile| Fabian,
-     | Verkauf 10/2009 fuer       | uebrigen 5/8? Erbte     | am Haus   | Klas'
-     | 320.000 EUR (Fabian)       | Klas Anteile von der    | senken die| Ordner,
-     | [ ] Kaufvertrag 2009 mit   | Mutter (1998) oder      | Forderung | Grund-
-     |     Verkaeufern/Anteilen   | Gundula (2009)?         | (einige   | buch
-     | [ ] Grundbuchauszug        | Bei comdirect nur       | 10.000)   | Luebeck
-     |     Luebeck                | 50.000 von 120.000 EUR  |           |
-     |                            | (3/8) angekommen        |           |
-     | [ ] Grundbuchamt Luebeck   | Vermutung: Else 1/4,    | grob      | grund-
-     |     (Entwurf fertig)       | Gundula 1/4 -> Klas     | -25.000   | buchamt_
-     | [ ] Nachlassgericht Luebeck| erbte 1/16 (1998) und   | bis       | luebeck,
-     |     Akte Else 5 VI 1285/98 | 1/12 (2009)             | -30.000   | nachlass-
-     |     (Entwurf fertig)       | (NICHT belegt)          |           | gericht_
-     |                            |                         |           | luebeck
-  ---+----------------------------+-------------------------+-----------+--------
-  3  | LzO-Auszuege 2003 - 03/2005| Herkunft "Kaufpreis"    | 67.000 vs.| LzO
-     | [ ] (Entwurf fertig)       | 02/2003, Sparraten,     | 103.000   | (lzo_
-     |                            | Ackererloes; "Rest      | anrechen- | anfrage)
-     |                            | Haus" 01/2005; § 1380   | bar: ca.  |
-     |                            |                         | 24.000    |
-  ---+----------------------------+-------------------------+-----------+--------
-  4  | LzO: SALDO 05.02.2026      | Saldo 6.577,54 EUR,     | keine     | LzO
-     | [x] ERLEDIGT (Bestaetigung | Klas' Haelfte im        | weitere   | (lzo_
-     |     30.09.2026)            | Nachlassverzeichnis.    | Wirkung   | anfrage,
-     | [ ] noch offen: Aufloesung | Auszuege 2025 fuer      |           | Punkt 1
-     |     ...7150725/...7351323; | Renovierung             |           | und 3c)
-     |     Auszuege 2025          |                         |           |
-  ---+----------------------------+-------------------------+-----------+--------
-  5  | ESt-Bescheide 1992/93      | Geldvermoegen 168.700 DM| je 10.000 | eigene
-     | [x] AUSGEWERTET (auswer-   | gestuetzt; Szenario A   | DM ca.    | Ordner
-     |     tung_steuerbescheide)  | sicher                  | +-4.100   |
-     | [ ] NEU: Beteiligung Bau-  | ZUERST Datum der Zeich- | offen,    | Klas'
-     |     herren-/Erwerberge-    | nung: nach 20.11.1992 ->| beide     | Ordner,
-     |     meinschaft (FA Duessel-| ohne Wirkung; davor ->  | Richtun-  | ESt-Be-
-     |     dorf), Verluste 1992   | Wert minus etwaige      | gen       | scheide
-     |     -51.747, 1993 -66.783  | Schulden (Kredit NICHT  |           | 1994 ff.
-     |                            | belegt, nur vermutet)   |           |
-     | [ ] Schuldenstand 1992     | (betrifft die 225.608 DM|           |
-     |     (Bausparkasse, Arbeit- | von 1989, NICHT die     |           |
-     |     geber)                 | Beteiligung)            |           |
-  ---+----------------------------+-------------------------+-----------+--------
-  5a | VERMOEGEN KLAS 1989 - 1993 | Belege fuer Anfangs-    | stuetzt   | Ordner;
-     | AUS AMTLICHEN QUELLEN      | vermoegen               | ca.       | sonst:
-     | [ ] Vermoegensteuer 1993   | Geldvermoegen + Schulden| 350.000   | FA Olden-
-     |     (Ordner, sonst FA OL)  | zum 01.01.1993          | (Aufstel- | burg,
-     | [ ] Grundbuch Gifhorn      | Grundschulden 1992,     | lung ins- | Grund-
-     |     (Bernd Miteigentuemer) | Eigentum, Verkauf       | gesamt)   | buchamt
-     | [ ] Nachlassakte Marianne  | Status 1989 gerichtlich |           | und Nach-
-     |     (AG Gifhorn)           | bestaetigt              |           | lassger.
-     |     Entwuerfe fertig       |                         |           | Gifhorn
-  ---+----------------------------+-------------------------+-----------+--------
-  6  | Lebensversicherungen 1992: | Klas' Anfangsvermoegen  | je 10.000 | Ordner
-     | Victoria-Police (22.400 DM | (88.854 DM)             | DM ca.    | "Rente
-     | nur geschaetzt), Hannover- |                         | +-4.100   | Klas",
-     | sche -35: 7.899 oder 9.899?|                         |           | Versi-
-     | [ ]                        |                         |           | cherer
-  ---+----------------------------+-------------------------+-----------+--------
-  7  | Kaufvertrag Haus Gifhorn   | Beleg 446.250 DM        | sichert   | eigene
-     | (Datum, Verkaeufer,        | (Verkauf 595.000 DM)    | ca.       | Ordner,
-     | Anteile 3/4 Klas, je 1/8   |                         | 186.000   | Grund-
-     | Bernd und Fabian)          |                         |           | akte AG
-     | [ ]                        |                         |           | Gifhorn
-  ---+----------------------------+-------------------------+-----------+--------
-  8  | Haus Luebeck: Gutachten    | Beleg 3/8 (161.300 DM); | ca.       | eigene
-     | 12.12.1985; Verkauf 2009   | "Hausanteil HL" eigener | -22.000,  | Ordner,
-     | (Eigentuemer, Preis,       | Anteil oder Erbe        | falls doch| Grund-
-     | Verteilung)                | Gundula?                | Erbe      | buch
-     | [ ]                        |                         |           | Luebeck
-  ---+----------------------------+-------------------------+-----------+--------
-  9  | Nachlassakte Gundula       | Erbe Gundula belegen    | sichert   | AG
-     | (Erbschein, Erbquote,      | (35.500 EUR)            | ca.       | Hamburg
-     | Nachlassverzeichnis)       |                         | 15.000    | (vermut-
-     | [ ]                        |                         |           | lich)
-  ---+----------------------------+-------------------------+-----------+--------
+KEINE RECHTSBERATUNG. Wirkungen grob (Forderung Hilles).
 
 
 -------------------------------------------------------------------------------
-2. VON ANNE - NACH IHRER RUECKKEHR AM 13.12.2026
+1. PRIORITAET HOCH
 -------------------------------------------------------------------------------
 
-  [ ] Aufstellung Hilles Vermoegen zum 05.02.2026, jeder Posten einzeln
-      mit Wert: Uferstrasse, Konten (gemeinsame Konten ganz oder zur
-      Haelfte?), DI Plaza, Hoeven - alternativ Verzeichnis 30.09.2025
-  [ ] Kaufvertrag Uferstrasse 2004 (Preis, Datum, Eigentuemerin)
-  [ ] Kopie Gutachten Uferstrasse (Datum, Zweck)
-  [ ] Renovierung: Rechnungen, Zeitpunkt, Konto; Meyerdierks-Rechnung
-      202610006 (3.134,46 EUR, 15.01.2026)
-  [ ] Mietvertrag Uferstrasse (Unterschrift, Mietbeginn)
-  [ ] Postweg: Ueberlassungsvertrag (Datum, Gegenleistung), Grundbuch,
-      Auszahlung an Jan - weniger dringend (Szenario A wahrscheinlich)
-  [ ] Weitere Schenkungen Hilles seit 05.02.2016 (ausser 30.000 EUR 2022)
-  [ ] Erbschaften Hilles waehrend der Ehe (Erbe vom Vater lag davor)
-
-
--------------------------------------------------------------------------------
-3. VON DER NOTARIN
--------------------------------------------------------------------------------
-
-  [ ] Kaufkraftfaktoren (VPI) fuer 11/1992, 11/1998, 12/2004, 05/2009
-  [ ] Kosten fuer Stellungnahme 17.11., Termin 19.11. und Berechnung
-
-
--------------------------------------------------------------------------------
-4. ERLEDIGT
--------------------------------------------------------------------------------
-
-  [x] Original Aufstellung 1991/92 (Klas und Hille)
-  [x] Wert Haus Gifhorn (Verkauf 595.000 DM)
-  [x] Treuhand-Notiz Fabian (31.01.2019)
-  [x] Gutachten Uferstrasse (380.000 EUR)
-  [x] Erbschein Mutter (1/4, DM)
-  [x] Zeitpunkt Hilles Erbe vom Vater (vor der Ehe)
-  [x] Sterbeurkunde Gundula (10.05.2009, Hamburg)
-  [x] Hilles Schenkungen 2022 (30.000 EUR)
-  [x] DI Plaza: Erwerb 1994 (waehrend der Ehe)
-  [x] LzO-Saldo 05.02.2026 (6.577,54 EUR, Gemeinschaftskonto Klas/Hille;
-      Haelfte im Nachlassverzeichnis)
+  #  | Unterlage                        | Wofuer                | Wirkung    | Quelle
+  ---+----------------------------------+-----------------------+------------+-----------
+  1  | [ ] Grundbuchauszug Oldenburg    | Beleg Zuwendung Z1    | ca.        | AG Olden-
+     |     A 417 (Uferstr. 2, WE 4.1)   | (§ 1380): Klas'       | -96.000;   | burg Grund-
+     |     mit Abt. I (Eigentuemer-     | Haelfte an Hille,     | ohne Beleg | buchamt
+     |     wechsel, Datum)              | Datum, Wert           | bis        | (Bernd/Fa-
+     | [ ] Ueberlassungs-/Schenkungs-   |                       | +96.000    | bian als
+     |     urkunde 2013 (vermutl.       |                       |            | Erben von
+     |     Notar Schwackenberg, zeitnah |                       |            | Klas: be-
+     |     zum Testament 20.11.2013)    |                       |            | rechtigtes
+     |                                  |                       |            | Interesse)
+  ---+----------------------------------+-----------------------+------------+-----------
+  2  | [~] Einstandskurse Fisher-Depot  | latente Steuer        | ca.        | Fisher /
+     |     je Position zum 05.02.2026   |                       | -88.000    | comdirect
+     |     (angefragt 01.12.2026)       |                       | (bei 200 T)| (fischer_
+     |                                  |                       |            | steuer_an-
+     |                                  |                       |            | frage)
+  ---+----------------------------------+-----------------------+------------+-----------
+  3  | [ ] Kaufvertrag Uferstrasse      | Eigentum je 1/2 seit  | bis ca.    | Klas' Ord-
+     |     31.10.2003 (Notar Wehage)    | 2003 bestaetigen;     | -37.000    | ner, Notar
+     | [ ] LzO-Auszuege 11136090        | wer hat Hilles Haelfte|            | Wehage, LzO
+     |     2003 - 2005                  | bezahlt (Z2)?         |            | (lzo_an-
+     |                                  |                       |            | frage)
+  ---+----------------------------------+-----------------------+------------+-----------
 
 
 -------------------------------------------------------------------------------
-5. VOR DER WEITERGABE MIT DEM ANWALT BESPRECHEN
+2. PRIORITAET MITTEL
 -------------------------------------------------------------------------------
 
-  - Hilles Bankbelege 1992/93 (Commerzbank, Bundesschuldenverwaltung,
-    Deka) - stuetzen Hilles Anfangsvermoegen
-  - Klas' Aufstellungen 1991/92 als Ganzes
-  - Antworten von Fisher und LzO
+  4  | [ ] Bauherren-/Erwerbergemein-   | Gehoert sie ins An-   | offen,     | Klas'
+     |     schaft (FA Duesseldorf):     | fangsvermoegen? Wert  | beide      | Ordner,
+     |     Zeichnungsschein, Datum,     | minus Schulden am     | Richtungen | Fabian
+     |     Finanzierung, Abwicklung     | 20.11.1992            |            | (fabian_
+     |                                  |                       |            | ordner_
+     |                                  |                       |            | nachtrag)
+  ---+----------------------------------+-----------------------+------------+-----------
+  5  | [ ] Grundbuch Luebeck Weber-     | Anteile Else 1/4 und  | einige     | AG Luebeck
+     |     koppel: Eigentuemer 1985,    | Gundula 3/8 belegen   | Tsd.       | (grundbuch-
+     |     1998, 2009                   | (Erbe 1998 + 2009)    |            | amt_luebeck
+     | [ ] Hausverkauf 2009 vollstaen-  | Verkaeufer/Anteile;   |            | _anfrage)
+     |     dig (bisher nur Seite 4)     | Erloesverteilung      |            | eigene Kopie
+  ---+----------------------------------+-----------------------+------------+-----------
+  6  | [ ] Nachlassakte Else Krueger    | Wert Hausanteil 1998  | wenige     | AG Luebeck
+     |     5 VI 1285/98 (Nachlassver-   | (bisher interpoliert) | Tsd.       | (nachlass-
+     |     zeichnis, ErbSt-Wert Haus)   |                       |            | gericht_
+     |                                  |                       |            | luebeck)
+  ---+----------------------------------+-----------------------+------------+-----------
+  7  | [ ] Lebensversicherungen: Police | 22.400 DM nur ge-     | je 10.000  | Klas' Ord-
+     |     Victoria, Rueckkaufswerte    | schaetzt; -35: 7.899  | DM ca.     | ner, Ver-
+     |     1992 (Hannoversche -00/-35)  | oder 9.899 DM?        | +-4.100    | sicherer
+  ---+----------------------------------+-----------------------+------------+-----------
+  8  | [ ] Schuldenstand 1992 (BHW,     | Fortschreibung Status | offen      | Klas' Ord-
+     |     Arbeitgeberdarlehen)         | 1989 auf 20.11.1992   |            | ner; Ver-
+     | [ ] Vermoegensteuer 1993         |                       |            | moegen-
+     |     (falls vorhanden)            |                       |            | steuer FA OL
+  ---+----------------------------------+-----------------------+------------+-----------
+  9  | [ ] VPI Destatis (Monatswerte    | genaue Kaufkraft-     | einige     | Destatis
+     |     11/1992, 11/1998, 12/2004,   | faktoren              | Tsd.       | (selbst
+     |     05/2009, 2013, 02/2026)      |                       |            | abrufbar)
+  ---+----------------------------------+-----------------------+------------+-----------
+
+
+-------------------------------------------------------------------------------
+3. VON ANNE (seit 13.12.2026 zurueck) - geringe Wirkung, da Hilles
+   Zugewinn 0 ist
+-------------------------------------------------------------------------------
+
+  [ ] Hilles Vermoegen zum 05.02.2026, Posten einzeln (Uferstrasse, Konten,
+      DI Plaza, Hoeven). Wirkt erst, wenn es ueber ca. 535.000 EUR liegt.
+  [ ] Weitere Schenkungen Hilles seit 05.02.2016 (bekannt: 02/2019 20.000,
+      07/2022 30.000)
+  [ ] Renovierung 2025: Konto, von dem gezahlt wurde (Z3, klein)
+  Nicht mehr noetig: Postweg-Unterlagen (Schenkung 1998 belegt durch
+  Klas' Notizen 2013), Gutachten Uferstrasse (liegt vor).
+
+
+-------------------------------------------------------------------------------
+4. FRUEHERE ANFRAGEN - JETZT ENTBEHRLICH
+-------------------------------------------------------------------------------
+
+  [x] Kaufvertrag Haus Gifhorn -> liegt vor (UR 271/98, 19.11.1998)
+      -> grundbuchamt_gifhorn_anfrage.txt nicht mehr senden
+  [x] Nachlassakte Gundula -> ErbSt-Bescheid 30.09.2009 reicht vorerst
+      -> nachlassgericht_hamburg_anfrage.txt zurueckstellen
+  [x] Verkaufspreis Haus Luebeck (320.000 EUR) -> liegt vor
+  [ ] Nachlassakte Marianne (AG Gifhorn) -> nur noch Stuetzbeleg fuer
+      Status 1989, zurueckstellen
+  [ ] Treuhand Fabian: Depotwert Fisher 09/2023 -> nur bei Streit noetig
+
+
+-------------------------------------------------------------------------------
+5. ERLEDIGT
+-------------------------------------------------------------------------------
+
+  [x] Aufstellungen 1991/92 Klas und Hille (Originale)
+  [x] Haus Gifhorn: Kaufvertrag 1998, 3/4 = 446.250 DM
+  [x] Haus Luebeck: Anteile 1985 (Brief), Verkauf 2009
+  [x] Erbe Gundula: ErbSt-Bescheid (1/3, 14.640 EUR Steuer)
+  [x] Erbschein Mutter
+  [x] Postweg: Eigentum Hilles 1992, Schenkung an Anne/Jan 1998
+  [x] Schenkungen Hilles 2019 und 2022
+  [x] Treuhand-Notiz Fabian 2019, Rueckzahlung 2023
+  [x] Gutachten Uferstrasse, DI Plaza, Hoeven (vor der Ehe)
+  [x] LzO-Saldo 05.02.2026
 
 
 ===============================================================================
-Anfrage-Entwuerfe: info_anfragen\fischer_steuer_anfrage.txt,
-                   info_anfragen\lzo_anfrage.txt
-Grundlagen: berechnung_grob.txt, auswertung_neue_unterlagen.20261122.txt
-Erstellt: 22.11.2026. Keine Rechtsberatung.
+Grundlagen: berechnung_grob.txt, 25_anwaeltin_berechnung_posten.txt,
+            berechnung_grob.py
+Aktualisiert: 14.12.2026. Keine Rechtsberatung.
 ===============================================================================
