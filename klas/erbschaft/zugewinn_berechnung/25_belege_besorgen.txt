@@ -19,16 +19,25 @@ KEINE RECHTSBERATUNG. Wirkungen grob (auf die Forderung Hilles).
 1. WICHTIG (GROSSE WIRKUNG)
 -------------------------------------------------------------------------------
 
-  1. GRUNDBUCHAUSZUG UFERSTRASSE 2 (Oldenburg A 417) UND
-     UEBERTRAGUNGSURKUNDE VON 2013
-     - Damit ist belegt, dass Klas seine Wohnungshaelfte an Hille
-       uebertragen hat, und wann.
-     - Daran haengen rund 96.000 EUR. Ohne Beleg steigt die Forderung von
-       ca. 299.000 auf bis zu 395.000 EUR.
-     - Die Urkunde duerfte zeitnah zum Testament vom 20.11.2013 entstanden
-       sein, vermutlich beim Notar Schwackenberg. Dort direkt nachfragen.
-     - Den Grundbuchauszug koennen Bernd und Fabian als Erben von Klas
-       beim Grundbuchamt Oldenburg beantragen.
+  1. UEBERTRAGUNGSURKUNDE 2013 (UR-Nr. 58/13 und 62/13, Notar
+     Schwackenberg)
+     - [x] GRUNDBUCHAUSZUG LIEGT VOR (17.12.2026): Kauf 31.10.2003 zu je
+       1/2 (UR 387/2003, Wehage), Eigentum je 1/2 ab 03.01.2005, Hille
+       Alleineigentum: aufgelassen 18.11.2013, eingetragen 06.12.2013.
+       Die Uebertragung (ca. 96.000 EUR Wirkung) ist damit belegt.
+     - NEU: Klas hat sich Wohnrecht, Wohnungsrecht und einen bedingten
+       Rueckuebertragungsanspruch vorbehalten (Abt. II Nr. 4 - 6). Das
+       kann den Wert der Zuwendung mindern: Forderung grob +15.000 bis
+       +30.000 EUR. Klaeren, was genau vereinbart war und ob eine
+       Anrechnung auf den Zugewinn bestimmt wurde.
+     - [ ] Urkunden 58/13 und 62/13 beschaffen, REIHENFOLGE:
+         a) Klas' Ordner / Fabian
+         b) Anne fragen (hat die Ordner Uferstrasse) - neutral, ohne
+            Zahlen
+         c) parallel Grundakte A 417:
+            info_anfragen\grundbuchamt_oldenburg_grundakte_anfrage.txt
+         d) nur falls noetig Notariat:
+            info_anfragen\notar_schwackenberg_urkunde_58-13_anfrage.txt
 
   2. EINSTANDSKURSE DES FISHER-DEPOTS ZUM 05.02.2026
      - Daraus ergibt sich die latente Steuer. Bei 200.000 EUR Steuer sinkt
@@ -41,6 +50,8 @@ KEINE RECHTSBERATUNG. Wirkungen grob (auf die Forderung Hilles).
      - Damit laesst sich klaeren, ob Klas auch einen Teil von Hilles
        Kaufpreishaelfte bezahlt hat.
      - Das waeren bis zu ca. 37.000 EUR weniger.
+     - Gleiche Wege wie bei Punkt 1 (Anne, Grundakte A 417); nur falls
+       noetig: info_anfragen\notar_wehage_urkunde_387-2003_anfrage.txt
      - Entwurf fuer die LzO: info_anfragen\lzo_anfrage.txt
 
 
