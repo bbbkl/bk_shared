@@ -1,23 +1,53 @@
 ===============================================================================
 GROBE BERECHNUNG ZUGEWINNAUSGLEICH + KLEINER PFLICHTTEIL
-Stand 13.12.2026 (inkl. der neuen Unterlagen vom 13.12.2026)
+Stand 18.12.2026 (latente Steuer berechnet; Grundbuch Uferstrasse liegt vor)
 ===============================================================================
 
 KURZ GESAGT
-  Planungswert: ca. 299.000 EUR
+  Planungswert: ca. 299.000 EUR (ohne Abzug der latenten Steuer)
       Zugewinnausgleich   ca. 136.700 EUR
       kleiner Pflichtteil ca. 162.700 EUR
+  Mit Abzug der latenten Steuer (168.200 EUR) beim Zugewinnausgleich:
+                          ca. 225.800 EUR
   Spanne: ca. 180.000 bis 395.000 EUR.
 
   Vergleich: Abfindung aus Vertrag 03 = 190.000 EUR.
 
   Der Planungswert geht davon aus, dass Klas 2013 seine Haelfte der
   Uferstrasse (ca. 165.000 EUR) an Hille uebertragen hat (§ 1380 BGB).
-  Eine latente Steuer ist darin NICHT abgezogen.
+  Das ist seit 18.12.2026 durch das Grundbuch belegt (aufgelassen
+  18.11.2013, eingetragen 06.12.2013). Wohnrecht und Rueckforderungsrecht,
+  die Klas sich vorbehalten hat, koennen den Wert mindern (ca. +15.000 bis
+  +30.000 EUR Forderung) - Urkunde UR 58/13 abwarten.
 
 KEINE RECHTSBERATUNG. Kaufkraftfaktoren grob, nach VPI genau pruefen.
 Rechenskript: berechnung_grob.py. Ausfuehrliche Herleitung mit Belegen:
 25_anwaeltin_berechnung_posten.txt.
+
+
+-------------------------------------------------------------------------------
+UPDATE 18.12.2026 - LATENTE STEUER UND GRUNDBUCH UFERSTRASSE
+-------------------------------------------------------------------------------
+
+  1. LATENTE STEUER BERECHNET (latente_steuer\latente_steuer_berechnung.txt)
+     - Fisher-Depot 05.02.2026: Kurswert 1.319.943,94, Kaufwert 698.729,93,
+       steuerpflichtiger Gewinn 616.415 EUR.
+     - Bernd ohne, Fabian mit Kirchensteuer -> Mischsatz 27,185 %.
+     - Latente Steuer Fisher 167.573 + comdirect-Eigendepot 617
+       = ca. 168.200 EUR (statt pauschal 200.000).
+     - Kontrolle an echten Verkaeufen 26.02.2026: ca. 163.700 EUR.
+
+  2. GRUNDBUCH UFERSTRASSE (Oldenburg A 417, Abdruck 17.12.2026)
+     - Kauf 31.10.2003 je 1/2 (UR 387/2003, Wehage), eingetragen 03.01.2005.
+     - Hille Alleineigentum: aufgelassen 18.11.2013, eingetragen 06.12.2013
+       (UR 58/13 und 62/13, Notar Schwackenberg). Zuwendung damit belegt.
+     - NEU: Wohnrecht, Wohnungsrecht und bedingter Rueckuebertragungs-
+       anspruch fuer Klas (Abt. II Nr. 4 - 6). Mindern ggf. den Wert der
+       Zuwendung 2013 (165.000 -> 140.000: Forderung +14.500; -> 115.000:
+       +29.100). Mit Klas' Tod erloschen, daher keine Wirkung auf Hilles
+       Endvermoegen.
+     - Keine Grundschulden der Kaeufer (Bautraeger-Grundschulden 2005
+       geloescht).
 
 
 -------------------------------------------------------------------------------
@@ -128,15 +158,19 @@ UPDATE 13.12.2026 - NEUE UNTERLAGEN
   Anrechnung § 1380         | lat.   | ZG Klas |     ZGA | PT 1/8 |  SUMME
   --------------------------+--------+---------+---------+--------+--------
   keine                     |      0 | 492.900 | 246.400 |149.000 | 395.400
-  keine                     | 200 T  | 292.900 | 146.400 |161.500 | 307.900
+  keine                     | 168 T  | 324.700 | 162.300 |159.500 | 321.800
   2004: 67.078 (Wertpap.)   |      0 | 595.500 | 195.100 |155.400 | 350.500
-  2004: 67.078 (Wertpap.)   | 200 T  | 395.500 |  95.100 |167.900 | 263.000
+  2004: 67.078 (Wertpap.)   | 168 T  | 427.300 | 111.000 |165.900 | 276.900
   2013: 165.000 (Haelfte    |      0 | 712.300 | 136.700 |162.700 | 299.400 <-
-        Uferstrasse)        | 200 T  | 512.300 |  36.700 |175.200 | 211.900
+        Uferstrasse)        | 168 T  | 544.100 |  52.600 |173.200 | 225.800 <=
   2004: 55.500 + 2013:      |      0 | 797.300 |  94.300 |168.000 | 262.200
-        165.000             | 200 T  | 597.300 |       0 |179.800 | 179.800
+        165.000             | 168 T  | 629.100 |  10.200 |178.500 | 188.600
   --------------------------+--------+---------+---------+--------+--------
-  <- Planungswert. ErbSt Gundula nicht abgezogen: jeweils ca. -9.100 EUR.
+  <- Planungswert ohne Abzug, <= mit Abzug der latenten Steuer beim ZGA.
+  ErbSt Gundula nicht abgezogen: jeweils ca. -9.100 EUR.
+  "168 T" = latente Steuer 168.200 EUR, nur beim Zugewinn abgezogen. Wird
+  sie auch beim Pflichtteil abgezogen, sinkt der PT um weitere ca. 21.000
+  (z. B. Zeile 2013: Summe ca. 204.800).
 
   "2004: 55.500" = Hilles Kaufpreishaelfte 175.000 minus ihr Ackererloes
   119.500 EUR; nur, falls belegt ist, dass Klas den Rest bezahlt hat.
@@ -163,11 +197,12 @@ UPDATE 13.12.2026 - NEUE UNTERLAGEN
 
   Rang | Punkt                              | Wirkung        | Beschaffen
   -----+------------------------------------+----------------+----------------
-   1   | Uebertragung Haelfte Uferstr. 2013 | ca. 96.000     | Grundbuch OL
-       |                                    |                | A 417, Notar-
-       |                                    |                | urkunde 2013
-   2   | Latente Steuer Fisher              | ca. 88.000     | Einstandskurse
-       |                                    | (bei 200 T)    | Fisher
+   1   | Wert der Zuwendung 2013 (Wohnrecht,| +15.000 bis    | UR 58/13, 62/13
+       | Rueckforderungsrecht vorbehalten)  | +30.000        | (Anne, Grund-
+       | Uebertragung selbst: ERLEDIGT      |                | akte, Notar)
+   2   | Abzug latente Steuer (168.200)     | ca. -73.600    | rechtlich
+       | Hoehe: ERLEDIGT (berechnet)        | (nur ZGA)      | klaeren
+       |                                    |                | (RAin Schulze)
    3   | Wer zahlte Hilles Haelfte 2003/04  | bis ca. 37.000 | Kaufvertrag
        |                                    |                | Wehage, LzO
        |                                    |                | 2003-2005
@@ -181,7 +216,8 @@ UPDATE 13.12.2026 - NEUE UNTERLAGEN
 
   ERLEDIGT: Haus Gifhorn (Kaufvertrag), Erbe Gundula (Bescheid), Postweg-
   Szenario (A), Hoeven (vor der Ehe), gemeinsames LzO-Konto (Haelfte im
-  Nachlassverzeichnis), Treuhand Fabian (Notiz 2019).
+  Nachlassverzeichnis), Treuhand Fabian (Notiz 2019), Grundbuch
+  Uferstrasse (Uebertragung 2013), Hoehe der latenten Steuer.
 
 
 -------------------------------------------------------------------------------
@@ -200,6 +236,8 @@ UPDATE 13.12.2026 - NEUE UNTERLAGEN
 
 ===============================================================================
 Grundlagen: berechnung_grob.py, berechnung.20261213.txt,
-            25_anwaeltin_berechnung_posten.txt, zugewinn_berechnung\*.pdf
-Erstellt: 21.11.2026, aktualisiert 13.12.2026. Keine Rechtsberatung.
+            25_anwaeltin_berechnung_posten.txt, zugewinn_berechnung\*.pdf,
+            latente_steuer\latente_steuer_berechnung.txt,
+            Grundbuchauszug Oldenburg A 417 vom 17.12.2026
+Erstellt: 21.11.2026, aktualisiert 18.12.2026. Keine Rechtsberatung.
 ===============================================================================

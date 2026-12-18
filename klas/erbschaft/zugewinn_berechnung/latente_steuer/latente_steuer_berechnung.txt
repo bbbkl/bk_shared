@@ -1,0 +1,259 @@
+===============================================================================
+LATENTE ERTRAGSTEUER FISHER-DEPOT ZUM 05.02.2026
+Depot comdirect Kundennummer 118 1314814 (verwaltet von Fisher Investments)
+Stand 18.12.2026
+===============================================================================
+
+ERGEBNIS
+--------
+
+  Kurswert Depot 05.02.2026 (Saldenbestaetigung)       1.319.943,94 EUR
+  Kaufwert (Finanzreport 02.02.2026)                    - 698.729,93 EUR
+  Unrealisierter Kursgewinn                               621.214,01 EUR
+  steuerpflichtig (nach Teilfreistellung ETF und
+  Rest-Sparerpauschbetrag)                                616.415,37 EUR
+
+  LATENTE STEUER BEI DEN ERBEN (je 1/2; Bernd ohne, Fabian mit
+  Kirchensteuer 9 %; Mischsatz 27,185 %)              ca. 167.600 EUR
+     davon Bernd (26,375 %)                           ca.  81.300 EUR
+     davon Fabian (27,995 %)                          ca.  86.300 EUR
+     Kontrollrechnung an echten Verkaeufen 26.02.2026 ca. 163.700 EUR
+
+  PLANUNGSWERT inkl. comdirect-Eigendepot (ca. 600):  ca. 168.000 EUR
+  (bisher in der Rechnung pauschal 200.000 EUR)
+
+  WIRKUNG AUF DIE FORDERUNG (Planungsvariante: Wohnungshaelfte 2013
+  angerechnet)
+     ohne Abzug                                       ca. 299.400 EUR
+     Abzug nur beim Zugewinnausgleich                 ca. 225.800 EUR
+     Abzug bei Zugewinnausgleich und Pflichtteil      ca. 204.800 EUR
+
+  KEINE STEUERBERATUNG. Die Kaufwerte der Bank sind eine vereinfachte
+  Darstellung; die Kontrollrechnung zeigt, dass sie nur um ca. 2 % vom
+  steuerlichen Einstand abweichen.
+
+
+===============================================================================
+AUSFUEHRLICHE HERLEITUNG
+===============================================================================
+
+-------------------------------------------------------------------------------
+1. GRUNDLAGEN
+-------------------------------------------------------------------------------
+
+  Unterlagen (Ordner zugewinn_berechnung\latente_steuer\):
+    finanzreport.fisher.20251231.12.pdf   Report Nr. 12 per 31.12.2025
+    finanzreport.fisher.20260202.01.pdf   Report Nr. 1  per 02.02.2026
+    finanzreport.fisher.20260302.02.pdf   Report Nr. 2  per 02.03.2026
+  dazu:
+    nachlass\saldenbestaetigung\fisher_depot_saldenbestaetigung.pdf
+    (comdirect 01.10.2026: Depot per 05.02.2026 = 1.319.943,94 EUR,
+     Verrechnungskonto 6.051,48 EUR)
+
+  Rechenskripte (gleicher Ordner):
+    parse_finanzreport.py   liest den Depotbestand je Position aus den PDFs
+    latente_steuer.py       rechnet alle Werte dieser Datei
+
+  Warum der Report vom 02.02.2026 massgeblich ist:
+    - Er ist der letzte Bestand VOR dem Todestag (3 Tage).
+    - Zwischen 31.12.2025 und 02.02.2026 sind alle 90 Positionen nach
+      Stueckzahl und Kaufwert identisch. Es gab im Januar keine Kaeufe oder
+      Verkaeufe.
+    - Zwischen 02.02. und 05.02.2026 gibt es ebenfalls keine Umsaetze: Die
+      ersten Wertpapiergeschaefte danach sind vom 26.02.2026 (Report
+      02.03.2026). Die beiden Buchungen vom 09.02.2026 sind nur
+      Kapitalmassnahmen (Umtausch Unilever/Magnum, +6,04 und +9,02 EUR).
+    - Der KAUFWERT zum 05.02.2026 ist daher exakt der vom 02.02.2026.
+    - Den KURSWERT zum 05.02.2026 liefert die Saldenbestaetigung.
+
+
+-------------------------------------------------------------------------------
+2. DEPOT AM 02.02.2026 (Report Nr. 1)
+-------------------------------------------------------------------------------
+
+  Anzahl Positionen                                    90
+  Gesamtkurswert                                       1.344.863,53 EUR
+  Gesamtkaufwert                                         698.729,93 EUR
+  Gewinn/Verlust laut Bank                              +645.947,05 EUR
+
+  Die Summe der 90 Einzelpositionen stimmt mit den Gesamtwerten der Bank
+  auf den Cent ueberein.
+
+  Groesste Gewinne (Kurswert / Kaufwert / Gewinn, EUR):
+    NVIDIA              67.529,84 /  1.960,63 / +65.569,21
+    Apple               63.446,85 / 13.286,31 / +50.160,54
+    Alphabet A          57.647,70 /  9.608,94 / +48.038,76
+    Microsoft           48.505,50 / 12.889,80 / +35.615,70
+    Caterpillar         34.515,00 /  8.429,24 / +26.085,76
+    ASML                31.974,80 /  8.989,00 / +22.985,80
+    Amazon              33.866,00 / 12.241,70 / +21.624,30
+    Parker-Hannifin     32.304,00 / 10.898,00 / +21.406,00
+    Goldman Sachs       28.976,40 /  6.858,00 / +22.118,40
+    Broadcom            25.675,65 /  4.786,96 / +20.888,69
+
+  Positionen mit Verlust (Summe ca. -29.000 EUR): u. a. UnitedHealth
+  -10.905,60, EOG -2.578,09, American Tower -2.427,59, BP -1.981,90.
+  Sie sind in der Summe bereits verrechnet (Verluste aus Aktien mindern
+  Gewinne aus Aktien).
+
+  Drei Positionen ohne Kaufwert (Sony Financial 174,30, Euroapi 6,32,
+  Magnum 5,93 EUR): Abspaltungen. Sie werden mit Kaufwert 0 angesetzt,
+  zusammen ca. 186 EUR Gewinn - vernachlaessigbar.
+
+  Einziger Fonds: Xtrackers MSCI Japan 1C (DBX1MJ), Kurswert 47.194,35,
+  Kaufwert 32.335,69 EUR. Aktien-ETF -> 30 % Teilfreistellung (§ 20 InvStG).
+  Alle anderen Positionen sind Einzelaktien bzw. ADRs.
+
+
+-------------------------------------------------------------------------------
+3. FORTSCHREIBUNG AUF DEN 05.02.2026
+-------------------------------------------------------------------------------
+
+  Kurswert 05.02.2026 (Saldenbestaetigung)            1.319.943,94 EUR
+  Kaufwert (unveraendert)                             -  698.729,93 EUR
+                                                      ---------------
+  Unrealisierter Gewinn                                  621.214,01 EUR
+
+  Kurse je Position fuer den 05.02. liegen nicht vor. Fuer die Aufteilung
+  ETF / Aktien wird der ETF mit derselben Depotveraenderung fortgeschrieben
+  (Faktor 1.319.943,94 / 1.344.863,53 = 0,98147):
+    ETF-Gewinn 47.194,35 x 0,98147 - 32.335,69 =  13.984,17 EUR
+    Aktiengewinn 621.214,01 - 13.984,17       = 607.229,84 EUR
+  (Die Naeherung betrifft nur die Teilfreistellung; Fehler hoechstens
+  wenige hundert Euro Steuer.)
+
+
+-------------------------------------------------------------------------------
+4. STEUERPFLICHTIGER GEWINN
+-------------------------------------------------------------------------------
+
+  Aktiengewinn                                           607.229,84 EUR
+  ETF-Gewinn x 70 % (30 % Teilfreistellung)              + 9.788,92 EUR
+  - verbleibender Sparer-Pauschbetrag 2026                  - 603,39 EUR
+    (Steueruebersicht 02.02.2026: 2.000 eingereicht,
+     1.396,61 verbraucht)
+                                                      ---------------
+  Steuerpflichtig                                        616.415,37 EUR
+
+  Verlusttoepfe am 02.02.2026: Aktien 0,00, Sonstige 0,00 -> nichts zu
+  verrechnen. (Ende 2025: realisierte Aktiengewinne 118.570,17 EUR bereits
+  versteuert - zeigt, dass Fisher laufend Gewinne realisiert hat; diese
+  stecken als hoehere Kaufwerte schon im Kaufwert.)
+
+
+-------------------------------------------------------------------------------
+5. STEUERSATZ
+-------------------------------------------------------------------------------
+
+  Mit Kirchensteuer 9 % (Niedersachsen), § 32d Abs. 1 Satz 4 EStG:
+    Kapitalertragsteuer 25 % / (1 + 0,25 x 0,09) = 24,4499 %
+    + Soli 5,5 % davon + KiSt 9 % davon        = 27,9951 %
+  Ohne Kirchensteuer: 25 % x 1,055             = 26,3750 %
+
+  Klas war kirchensteuerpflichtig (Report 12/2025: abgefuehrte
+  Kirchensteuer 2.883,92 EUR). Fuer die latente Steuer zaehlt aber die
+  Steuer, die bei BERND UND FABIAN als Erben anfaellt. Sie erben je 1/2.
+  Bernd ist nicht kirchensteuerpflichtig, Fabian ist es (Angabe Bernd
+  18.12.2026). Massgeblich ist daher der Mittelwert:
+    (26,3750 % + 27,9951 %) / 2                = 27,1851 %
+
+  latente Steuer mit KiSt (beide):   616.415,37 x 27,9951 % = 172.566,16 EUR
+  latente Steuer ohne KiSt (beide):  616.415,37 x 26,3750 % = 162.579,55 EUR
+  LATENTE STEUER ERBEN (Mischsatz):  616.415,37 x 27,1851 % = 167.572,86 EUR
+     Bernd  308.207,69 x 26,3750 % =  81.289,78 EUR
+     Fabian 308.207,69 x 27,9951 % =  86.283,08 EUR
+
+
+-------------------------------------------------------------------------------
+6. KONTROLLRECHNUNG AN DEN VERKAEUFEN VOM 26.02.2026
+-------------------------------------------------------------------------------
+
+  Fisher hat am 26.02.2026 sechs Positionen ganz oder teilweise verkauft
+  (Report 02.03.2026). Dort stehen Erloes und tatsaechlich einbehaltene
+  Steuer. Kaufwert-Anteil = Rueckgang des Kaufwerts von 02.02. auf 02.03.
+
+  Position                  Brutto    Kaufwert    Gewinn    Steuer   Quote
+  ---------------------- ---------- ---------- --------- --------- -------
+  Stryker (14 von 14)      4.575,10   2.279,20  2.295,90    639,65  27,86%
+  Abbott (33 von 33)       3.226,82   2.342,34    884,48    244,52  27,65%
+  Walmart (87 von 211)     9.239,60   4.207,89  5.031,71  1.398,04  27,78%
+  Intesa (2.175 v. 3.570) 12.737,00   4.283,01  8.453,99  2.363,79  27,96%
+  BBVA (386 von 712)       7.730,80   1.960,88  5.769,92  1.613,33  27,96%
+  Adobe (21 von 21)        4.648,25   4.717,28    -69,03   -141,10    -
+  ---------------------- ---------- ---------- --------- --------- -------
+  Summe                                        22.366,97  6.118,23
+  Steuerverrechnung 02.03.2026                              -151,63
+  Steuer netto                                            5.966,60
+
+  Steueruebersicht 02.03.2026: realisierter Aktiengewinn 21.854,77 EUR.
+
+  Befunde:
+  a) Steuerquote je Position 27,7 - 28,0 % -> bestaetigt den Satz mit
+     Kirchensteuer (27,995 %), mit dem noch auf Klas' Namen abgerechnet
+     wurde. Kleine Abweichungen: Rundung, Quellensteuer.
+  b) Steuerlicher Gewinn 21.854,77 statt 22.366,97 EUR laut Kaufwert =
+     97,7 %. Der steuerliche Einstand (FIFO, inkl. Kaufnebenkosten) liegt
+     also etwas ueber dem Kaufwert der Bank.
+  c) Auf das ganze Depot uebertragen, mit dem Mischsatz der Erben:
+       616.415,37 x 0,9771 x 27,1851 % = 163.735 EUR
+
+  -> Die Werte 163.700 (Kontrolle) und 167.600 EUR (Kaufwert der Bank)
+     liegen eng beieinander. Planungswert: ca. 167.600 EUR (Fisher-Depot),
+     mit comdirect-Eigendepot (Gewinn 2.269,48 EUR x 27,185 % = 617 EUR,
+     Report 20260202.01 Klas) ca. 168.000 EUR.
+
+
+-------------------------------------------------------------------------------
+7. WIRKUNG AUF ZUGEWINNAUSGLEICH UND PFLICHTTEIL
+-------------------------------------------------------------------------------
+
+  Gerechnet mit berechnung_grob.py, latente Steuer 168.200 EUR,
+  Anrechnung Wohnungshaelfte 2013 (165.000 EUR):
+
+  Variante                         |     ZGA | PT 1/8  |   SUMME
+  ---------------------------------+---------+---------+---------
+  ohne Abzug                       | 136.720 | 162.665 | 299.385
+  Abzug nur beim Zugewinnausgleich |  52.620 | 173.178 | 225.797
+  Abzug auch beim Pflichtteil      |  52.620 | 152.153 | 204.772
+  ---------------------------------+---------+---------+---------
+  Zum Vergleich ohne Anrechnung 2013, Abzug nur ZGA:       321.807
+
+  - Beim Zugewinnausgleich gut begruendet (BGH, latente Steuern als
+    wertmindernder Faktor bei der Bewertung des Endvermoegens).
+  - Beim Pflichtteil umstritten (Nachlasswert = Verkehrswert; Abzug eher,
+    wenn zur Zahlung verkauft werden muss). Anwaltlich klaeren.
+  - Gegenueber dem bisherigen Pauschalwert (200.000) steigt die Forderung
+    um ca. 13.900 EUR (Variante "nur ZGA").
+
+
+-------------------------------------------------------------------------------
+8. EINSCHRAENKUNGEN
+-------------------------------------------------------------------------------
+
+  - Die Kaufwerte der Bank sind keine steuerlichen Anschaffungskosten
+    ("vereinfachte Gewinn/Verlust-Rechnung"). Die Kontrollrechnung (6)
+    zeigt nur ca. 2 % Abweichung; fuer eine Verhandlung ausreichend.
+    Exakt: steuerliche Anschaffungsdaten je Position bei comdirect.
+  - Kurse je Position zum 05.02.2026 liegen nicht vor; nur die Summe
+    (Saldenbestaetigung). Das betrifft nur die Aufteilung ETF/Aktien.
+  - Kirchensteuer: Bernd nein, Fabian ja (Angabe 18.12.2026). Es wird
+    angenommen, dass beide das Depot je zur Haelfte uebernehmen und
+    verkaufen. Andere Aufteilung -> Mischsatz anpassen.
+  - Ermaessigung nach § 35b EStG (Doppelbelastung mit Erbschaftsteuer):
+    hier nicht relevant, solange Bernd und Fabian keine Erbschaftsteuer
+    auf die Depotwerte zahlen; sonst Steuerberater.
+  - Erfolgsabhaengige Fisher-Gebuehr (10 % auf Kurssteigerungen): am
+    05.02.2026 nicht faellig (Q1/2026: 0,00). Nicht abgezogen.
+  - Abweichung Nachlassverzeichnis: Fisher dort 1.325.994,42 EUR; Depot +
+    Verrechnungskonto lt. Saldenbestaetigung = 1.325.995,42 EUR (1 EUR,
+    vermutlich Tippfehler).
+  - Rechtlich: ob und in welcher Hoehe die latente Steuer abgezogen wird,
+    entscheidet nicht diese Rechnung, sondern die Verhandlung bzw. das
+    Gericht. Die Notarin hat sich dazu am 19.11.2026 eher ablehnend
+    geaeussert.
+
+
+===============================================================================
+Erstellt 18.12.2026 mit latente_steuer.py. Keine Steuer- oder
+Rechtsberatung.
+===============================================================================

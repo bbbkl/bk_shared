@@ -1,7 +1,7 @@
 ===============================================================================
 ERBFALL KLAS KRUEGER - BERECHNUNG ZUGEWINNAUSGLEICH UND KLEINER PFLICHTTEIL
 Herleitung der Posten mit Belegen - fuer die Anwaeltin
-Stand 13.12.2026 - VERTRAULICH
+Stand 18.12.2026 - VERTRAULICH
 ===============================================================================
 
 Mandanten: Bernd Krueger und Fabian Krueger (Soehne und Nacherben von Klas)
@@ -26,6 +26,14 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
       kleiner Pflichtteil (1/8)    162.665
       --------------------------------------
       Gesamtforderung Hilles       299.385
+
+  Mit Abzug der latenten Ertragsteuer (168.200, Abschnitt 5) nur beim
+  Zugewinnausgleich:
+      Zugewinnausgleich             52.620
+      kleiner Pflichtteil (1/8)    173.178
+      --------------------------------------
+      Gesamtforderung Hilles       225.797
+  (Abzug auch beim Pflichtteil: 204.772)
 
   Spanne je nach den offenen Punkten: ca. 180.000 bis 395.000
   (Abschnitt 7). Zum Vergleich: Abfindung Vertrag 03 = 190.000.
@@ -236,9 +244,21 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
     Fuer den Zugewinn wird der Aktivnachlass angesetzt (Beerdigungskosten
     sind keine Verbindlichkeit am Stichtag).
 
-    Latente Ertragsteuer: Planungswert 0; Variante 200.000 (fast nur
-    Fisher; Einstandskurse angefordert). comdirect-Depot: Kursgewinn nur
-    2.269 EUR (20260202.01.pdf).
+    Latente Ertragsteuer zum 05.02.2026: 168.200 (Variante; Planungswert 0
+    bis zur rechtlichen Klaerung). Berechnung und Belege:
+    latente_steuer\latente_steuer_berechnung.txt
+      - Fisher-Depot (comdirect KNR 118 1314814): Kurswert 05.02.2026
+        1.319.943,94 (Saldenbestaetigung), Kaufwert 698.729,93 (Finanz-
+        report 02.02.2026, 90 Positionen, keine Umsaetze 31.12.2025 bis
+        26.02.2026). Gewinn 621.214; steuerpflichtig nach 30 %
+        Teilfreistellung (1 Aktien-ETF) und Rest-Sparerpauschbetrag
+        616.415.
+      - Satz: Erben je 1/2, Bernd ohne, Fabian mit Kirchensteuer ->
+        27,185 % -> 167.573.
+      - comdirect-Eigendepot: Gewinn 2.269,48 x 27,185 % = 617.
+      - Kontrolle an tatsaechlichen Verkaeufen 26.02.2026 (Steuer je
+        Position 27,7 - 28,0 %, steuerlicher Gewinn 97,7 % des Gewinns
+        lt. Kaufwert): ca. 163.700.
 
     Hinzurechnung § 1375 Abs. 2 (ab 05.02.2016): 0
       - 08.10.2020: 3.000 an Merle Weniger (Hochzeit) -> Anstand
@@ -291,8 +311,22 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
      brauch "an dem Wohnungseigentum ... Grundbuch von Oldenburg A 417"
      -> setzt Hilles Alleineigentum voraus.
      Wert: 165.000 (Klas' Schaetzung 2013). Index 1,33 -> 219.450.
-     OFFEN: Grundbuchauszug / Ueberlassungsurkunde 2013 (Datum, Wert,
-     Anrechnungsbestimmung).
+     BELEGT (18.12.2026) durch Grundbuch Oldenburg A 417, Abdruck
+     17.12.2026 (Kopie liegt den Mandanten vor):
+       - Abt. II Nr. 3: Auflassungsvormerkung 31.10.2003 (UR 387/2003,
+         Wehage) fuer Klas und Hille je 1/2
+       - Abt. I Nr. 2: Hille 1/2, Klas 1/2, eingetragen 03.01.2005
+       - Abt. I Nr. 3: Hille allein, aufgelassen 18.11.2013, eingetragen
+         06.12.2013
+       - Abt. II Nr. 4: aufloesend bedingtes Wohnrecht (§ 1090) fuer Klas
+       - Abt. II Nr. 5: aufschiebend bedingtes Wohnungsrecht (§ 1093)
+       - Abt. II Nr. 6: Vormerkung fuer bedingten Rueckuebertragungs-
+         anspruch Klas (1/2), jeweils UR 58/13 vom 18.11.2013 und UR 62/13
+         vom 03.12.2013, Notar Wolfgang Schwackenberg
+     OFFEN: Inhalt UR 58/13 und 62/13 (Wert, Anrechnungsbestimmung,
+     Ausloeser der Rueckforderung, Umfang Wohnrecht). Vorbehaltene Rechte
+     mindern ggf. den Wert der Zuwendung 2013: 140.000 -> Forderung
+     +14.500; 115.000 -> +29.100.
 
   Z2 KAUFPREIS 2003/04 (Alternative bzw. Ergaenzung)
      Ueber Klas' comdirect-Konto flossen 222.500 an das LzO-Konto (12/2004),
@@ -343,15 +377,17 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
   Anrechnung § 1380         | lat.   | ZG Klas |     ZGA | PT 1/8 |  SUMME
   --------------------------+--------+---------+---------+--------+--------
   keine                     |      0 | 492.900 | 246.400 |149.000 | 395.400
-  keine                     | 200 T  | 292.900 | 146.400 |161.500 | 307.900
+  keine                     | 168 T  | 324.700 | 162.300 |159.500 | 321.800
   2004: 67.078 (Wertpap.)   |      0 | 595.500 | 195.100 |155.400 | 350.500
-  2004: 67.078 (Wertpap.)   | 200 T  | 395.500 |  95.100 |167.900 | 263.000
+  2004: 67.078 (Wertpap.)   | 168 T  | 427.300 | 111.000 |165.900 | 276.900
   Z1 2013: 165.000          |      0 | 712.300 | 136.700 |162.700 | 299.400
-  Z1 2013: 165.000          | 200 T  | 512.300 |  36.700 |175.200 | 211.900
+  Z1 2013: 165.000          | 168 T  | 544.100 |  52.600 |173.200 | 225.800
   Z1 + Z2 (55.500)          |      0 | 797.300 |  94.300 |168.000 | 262.200
-  Z1 + Z2 (55.500)          | 200 T  | 597.300 |       0 |179.800 | 179.800
+  Z1 + Z2 (55.500)          | 168 T  | 629.100 |  10.200 |178.500 | 188.600
   --------------------------+--------+---------+---------+--------+--------
   ErbSt Gundula nicht abgezogen (K6 brutto): jeweils ca. -9.100.
+  "168 T" = latente Steuer 168.200, nur beim Zugewinn abgezogen. Auch beim
+  Pflichtteil abgezogen: PT jeweils ca. -21.000 (Z1: Summe 204.800).
 
   EMPFINDLICHKEIT (Hilles Zugewinn = 0)
     je 10.000 indexiert mehr AV Klas oder latente Steuer:   ca. -4.375
@@ -380,8 +416,10 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
 -------------------------------------------------------------------------------
 
   1. § 1380 BGB - Uferstrasse
-     a) Genuegen die Entwuerfe 2013 und das Testament als Beleg fuer die
-        Uebertragung, oder ist der Grundbuchauszug zwingend?
+     a) Die Uebertragung ist durch das Grundbuch belegt (18.11.2013).
+        Mindern das vorbehaltene Wohnrecht und der bedingte Rueck-
+        uebertragungsanspruch den anzurechnenden Wert der Zuwendung? Wie
+        sind sie zu bewerten (Klas damals 75 Jahre)?
      b) Wert der Zuwendung: Klas' Schaetzung 165.000 oder Verkehrswert
         2013? Indexierung ab dem Zeitpunkt der Zuwendung richtig?
      c) Gilt die Anrechnungsvermutung (§ 1380 Abs. 1 Satz 2) bei einem
@@ -399,8 +437,9 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
         Fortschreibung auf den Stichtag?
      b) Haus Gifhorn: Verkaufspreis 1998 als Wert 1992 ausreichend?
      c) Bauherrenmodell Duesseldorf: Behandlung und Offenlegung?
-  4. Latente Steuer: Abzug beim Zugewinn (BGH XII ZR 40/09) und beim
-     Pflichtteil?
+  4. Latente Steuer (168.200, berechnet): Abzug beim Zugewinn (BGH XII ZR
+     40/09) und beim Pflichtteil? Ist der Mischsatz der Erben (Bernd ohne,
+     Fabian mit Kirchensteuer) der richtige Ansatz?
   5. Pflichtteil: Basis 1.438.042 (nach Beerdigungskosten) abzueglich ZGA
      richtig? Pflichtteilsergaenzung (§ 2325) ausgeschlossen, da keine
      Schenkungen nach dem 05.02.2016 (Treuhand Fabian, Merle)?
@@ -424,11 +463,15 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
          | hausverkauf_luebeck.pdf, erbschaft_klas_von_gundula.txt
   H1-H3  | 1992_hille_vermoegen.01.pdf, steuerbescheid_1992/1993.pdf
   H3, Z1 | 2013_testament_entwurf.pdf
-  Z1     | notar\01_Testament_UR61-2013_Notar_Schwackenberg.pdf
+  Z1     | notar\01_Testament_UR61-2013_Notar_Schwackenberg.pdf,
+         | Grundbuchauszug Oldenburg A 417 vom 17.12.2026
   Z2     | zugewinnausgleich_kto_comdirect.txt,
          | ..\comdirect_konto\finanzreports_all\2003* - 2005*.pdf
   EV K   | ..\nachlass\nachlassverzeichnis.unteschrieben.pdf,
          | ..\nachlass\saldenbestaetigung\*.pdf
+  lat. St| latente_steuer\latente_steuer_berechnung.txt,
+         | latente_steuer\finanzreport.fisher.*.pdf,
+         | latente_steuer\latente_steuer.py
   EV H   | gutachten_uferstrasse.txt, 19940614.Hille.DI_Plaza.pdf,
          | 20250221.Hille.DI_Plaza.pdf, vermoegensuebersicht_hille.txt
   Schenk.| 201902_hille_schenkung.pdf, 202207_hille_schenkung_anne_jan.pdf,
@@ -438,6 +481,6 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
   Rechnung| berechnung_grob.py (alle Werte im Abschnitt EINGABEN)
 
 ===============================================================================
-Erstellt 13.12.2026 von den Mandanten. Laienrechnung, keine Rechts-
-beratung. Um Pruefung und Korrektur wird gebeten.
+Erstellt 13.12.2026, aktualisiert 18.12.2026 von den Mandanten.
+Laienrechnung, keine Rechtsberatung. Um Pruefung und Korrektur wird gebeten.
 ===============================================================================
