@@ -1,6 +1,6 @@
 ===============================================================================
 WELCHE UNTERLAGEN FUER DIE ZUGEWINNBERECHNUNG NOCH ZU BESORGEN SIND
-Stand 14.12.2026
+Stand 19.12.2026
 ===============================================================================
 
 KURZ GESAGT
@@ -30,11 +30,12 @@ KEINE RECHTSBERATUNG. Wirkungen grob (auf die Forderung Hilles).
        kann den Wert der Zuwendung mindern: Forderung grob +15.000 bis
        +30.000 EUR. Klaeren, was genau vereinbart war und ob eine
        Anrechnung auf den Zugewinn bestimmt wurde.
-     - [ ] Urkunden 58/13 und 62/13 beschaffen, REIHENFOLGE:
+     - [~] Urkunden 58/13 und 62/13 beschaffen, REIHENFOLGE:
          a) Klas' Ordner / Fabian
-         b) Anne fragen (hat die Ordner Uferstrasse) - neutral, ohne
-            Zahlen
-         c) parallel Grundakte A 417:
+         b) [~] Anne gefragt per E-Mail am 17.12.2026 (Belege Uferstrasse,
+            Mietvertrag, Zeitpunkt und Kosten der Renovierung,
+            Vermoegensstand 30.09.2025) - Antwort steht aus
+         c) [~] Grundakte A 417 angefragt, versendet am 19.12.2026:
             info_anfragen\grundbuchamt_oldenburg_grundakte_anfrage.txt
          d) nur falls noetig Notariat:
             info_anfragen\notar_schwackenberg_urkunde_58-13_anfrage.txt
@@ -50,8 +51,10 @@ KEINE RECHTSBERATUNG. Wirkungen grob (auf die Forderung Hilles).
      - Damit laesst sich klaeren, ob Klas auch einen Teil von Hilles
        Kaufpreishaelfte bezahlt hat.
      - Das waeren bis zu ca. 37.000 EUR weniger.
-     - Gleiche Wege wie bei Punkt 1 (Anne, Grundakte A 417); nur falls
-       noetig: info_anfragen\notar_wehage_urkunde_387-2003_anfrage.txt
+     - Gleiche Wege wie bei Punkt 1 (Anne angefragt 17.12.2026, Grundakte
+       A 417 angefragt 19.12.2026 - der Kaufvertrag UR 387/2003 ist dort
+       mit beantragt); nur falls noetig:
+       info_anfragen\notar_wehage_urkunde_387-2003_anfrage.txt
      - Entwurf fuer die LzO: info_anfragen\lzo_anfrage.txt
 
 
@@ -92,7 +95,11 @@ KEINE RECHTSBERATUNG. Wirkungen grob (auf die Forderung Hilles).
 3. VON ANNE (WENIG WIRKUNG, WEIL HILLE KEINEN ZUGEWINN HAT)
 -------------------------------------------------------------------------------
 
-  - Eine Aufstellung von Hilles Vermoegen zum 05.02.2026.
+  - E-Mail an Anne versendet am 17.12.2026: Belege zur Uferstrasse,
+    Mietvertrag, Zeitpunkt und Kosten der Renovierung, Vermoegensstand
+    30.09.2025. Antwort steht aus.
+  - Eine Aufstellung von Hilles Vermoegen zum 05.02.2026 (angefragt ist
+    der Stand 30.09.2025).
   - Weitere Schenkungen Hilles seit dem 05.02.2016 (bekannt: 02/2019
     20.000 EUR, 07/2022 30.000 EUR).
 
@@ -113,5 +120,5 @@ KEINE RECHTSBERATUNG. Wirkungen grob (auf die Forderung Hilles).
 
 
 ===============================================================================
-Erstellt: 14.12.2026. Keine Rechtsberatung.
+Erstellt: 14.12.2026, aktualisiert 19.12.2026. Keine Rechtsberatung.
 ===============================================================================

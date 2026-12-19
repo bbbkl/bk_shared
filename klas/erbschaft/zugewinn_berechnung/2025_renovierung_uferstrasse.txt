@@ -10,3 +10,13 @@ Kosten Renovierung + Makler für Mieter Uferstr. 2 in 2025
 ===============
 11688.68
 
+Zahlung (Angabe Bernd 19.12.2026):
+  Die Renovierung wurde vom gemeinsamen LzO-Konto Klas/Hille bezahlt.
+  19.01.2026: Fabian ueberweist 4.000 EUR von Klas' comdirect-Konto auf
+  das LzO-Konto, damit dieses gedeckt ist.
+  Beleg comdirect-Finanzreport 20260202.01.pdf (Konto Klas):
+    19.01.2026  -4.000,00  an Klas Krueger, DE08 2805 0100 0011 1360 90
+                           (LzO 11 13 60 90), "Kontoauffuellung von Comdirect"
+    15.01.2026  -3.134,46  Makler an Meyerdierks, "Rechnung 202610006"
+                           -> Makler direkt von Klas' comdirect-Konto bezahlt
+

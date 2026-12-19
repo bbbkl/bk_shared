@@ -1,6 +1,6 @@
 ===============================================================================
 OFFENE INFORMATIONEN FUER DIE ZUGEWINNBERECHNUNG
-Stand 14.12.2026 (zuerst 22.11.2026; nach Auswertung der Unterlagen vom
+Stand 19.12.2026 (zuerst 22.11.2026; nach Auswertung der Unterlagen vom
 13.12.2026, siehe berechnung_grob.txt / 25_anwaeltin_berechnung_posten.txt)
 ===============================================================================
 
@@ -20,15 +20,15 @@ KEINE RECHTSBERATUNG. Wirkungen grob (Forderung Hilles).
 
   #  | Unterlage                        | Wofuer                | Wirkung    | Quelle
   ---+----------------------------------+-----------------------+------------+-----------
-  1  | [ ] Grundbuchauszug Oldenburg    | Beleg Zuwendung Z1    | ca.        | AG Olden-
+  1  | [x] Grundbuchauszug Oldenburg    | Beleg Zuwendung Z1    | ca.        | AG Olden-
      |     A 417 (Uferstr. 2, WE 4.1)   | (§ 1380): Klas'       | -96.000;   | burg Grund-
-     |     mit Abt. I (Eigentuemer-     | Haelfte an Hille,     | ohne Beleg | buchamt
-     |     wechsel, Datum)              | Datum, Wert           | bis        | (Bernd/Fa-
-     | [ ] Ueberlassungs-/Schenkungs-   |                       | +96.000    | bian als
-     |     urkunde 2013 (vermutl.       |                       |            | Erben von
-     |     Notar Schwackenberg, zeitnah |                       |            | Klas: be-
-     |     zum Testament 20.11.2013)    |                       |            | rechtigtes
-     |                                  |                       |            | Interesse)
+     |     liegt vor (Abdruck           | Haelfte an Hille,     | ohne Beleg | buchamt
+     |     17.12.2026)                  | Datum, Wert           | bis        | (Bernd/Fa-
+     | [~] Urkunden UR 58/13 und 62/13  |                       | +96.000    | bian als
+     |     (Notar Schwackenberg):       |                       |            | Erben von
+     |     Grundakte angefragt          |                       |            | Klas: be-
+     |     19.12.2026; Anne um Belege   |                       |            | rechtigtes
+     |     Uferstr. gebeten 17.12.2026  |                       |            | Interesse)
   ---+----------------------------------+-----------------------+------------+-----------
   2  | [~] Einstandskurse Fisher-Depot  | latente Steuer        | ca.        | Fisher /
      |     je Position zum 05.02.2026   |                       | -88.000    | comdirect
@@ -36,8 +36,10 @@ KEINE RECHTSBERATUNG. Wirkungen grob (Forderung Hilles).
      |                                  |                       |            | steuer_an-
      |                                  |                       |            | frage)
   ---+----------------------------------+-----------------------+------------+-----------
-  3  | [ ] Kaufvertrag Uferstrasse      | Eigentum je 1/2 seit  | bis ca.    | Klas' Ord-
+  3  | [~] Kaufvertrag Uferstrasse      | Eigentum je 1/2 seit  | bis ca.    | Klas' Ord-
      |     31.10.2003 (Notar Wehage)    | 2003 bestaetigen;     | -37.000    | ner, Notar
+     |     Grundakte angefragt          |                       |            |
+     |     19.12.2026                   |                       |            |
      | [ ] LzO-Auszuege 11136090        | wer hat Hilles Haelfte|            | Wehage, LzO
      |     2003 - 2005                  | bezahlt (Z2)?         |            | (lzo_an-
      |                                  |                       |            | frage)
@@ -86,11 +88,23 @@ KEINE RECHTSBERATUNG. Wirkungen grob (Forderung Hilles).
    Zugewinn 0 ist
 -------------------------------------------------------------------------------
 
-  [ ] Hilles Vermoegen zum 05.02.2026, Posten einzeln (Uferstrasse, Konten,
-      DI Plaza, Hoeven). Wirkt erst, wenn es ueber ca. 535.000 EUR liegt.
+  E-Mail an Anne am 17.12.2026 versendet: Bitte um Belege zur Uferstrasse,
+  Mietvertrag, Zeitpunkt und Kosten der Renovierung, Vermoegensstand
+  30.09.2025. Antwort steht aus.
+
+  [~] Belege Uferstrasse (u. a. Urkunden 2003/2013, s. Nr. 1 und 3)
+      - angefragt 17.12.2026
+  [~] Mietvertrag Uferstrasse - angefragt 17.12.2026
+  [~] Hilles Vermoegen, Posten einzeln (Uferstrasse, Konten, DI Plaza,
+      Hoeven) - angefragt 17.12.2026 zum Stand 30.09.2025; massgeblich ist
+      der 05.02.2026. Wirkt erst, wenn es ueber ca. 535.000 EUR liegt.
   [ ] Weitere Schenkungen Hilles seit 05.02.2016 (bekannt: 02/2019 20.000,
       07/2022 30.000)
-  [ ] Renovierung 2025: Konto, von dem gezahlt wurde (Z3, klein)
+  [~] Renovierung 2025: Zeitpunkt und Kosten angefragt 17.12.2026
+  [x] Renovierung 2025: Konto geklaert (Angabe Bernd 19.12.2026) - bezahlt
+      vom gemeinsamen LzO-Konto; Fabian hat am 19.01.2026 4.000 EUR von
+      Klas' comdirect-Konto auf das LzO-Konto ueberwiesen (Deckung).
+      Siehe 2025_renovierung_uferstrasse.txt (Z3, klein)
   Nicht mehr noetig: Postweg-Unterlagen (Schenkung 1998 belegt durch
   Klas' Notizen 2013), Gutachten Uferstrasse (liegt vor).
 
@@ -128,5 +142,6 @@ KEINE RECHTSBERATUNG. Wirkungen grob (Forderung Hilles).
 ===============================================================================
 Grundlagen: berechnung_grob.txt, 25_anwaeltin_berechnung_posten.txt,
             berechnung_grob.py
-Aktualisiert: 14.12.2026. Keine Rechtsberatung.
+Aktualisiert: 14.12.2026, 19.12.2026 (Versand Grundakte, Anfrage Anne).
+Keine Rechtsberatung.
 ===============================================================================
