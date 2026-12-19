@@ -1,0 +1,65 @@
+Pruefung: Verdacht auf Gemeinschaftskonto (Klas Krueger / Hille Krueger)
+=========================================================================
+
+Fragestellung:
+Das Konto laeuft unter dem Kontoinhaber Klas Krueger. Es besteht der Verdacht,
+dass es sich um ein Gemeinschaftskonto (mit Hille Krueger) handelt. Wie stark
+ist dieser Verdacht berechtigt auf einer Skala von 0 (gar nicht) bis 10 (mit
+Sicherheit)?
+
+Bewertung: 7 von 10
+=========================================================================
+
+Starke Belege FUER ein Gemeinschaftskonto/gemeinsamen Freistellungsauftrag
+mit Hille Krueger:
+
+1. Staerkster Beleg: Ab 2020 wird im Feld "Eingereichter Freibetrag" durch-
+   gaengig 1.602,00 EUR (2020-2022) bzw. 2.000,00 EUR (2023-2026) ausgewiesen.
+   Der Finanzreport selbst erklaert im Dezember 2022 (Datei 20221201.txt)
+   explizit:
+
+   "Erhoehung des Sparer-Pauschbetrages zum 01.01.2023 von 801 Euro/1.602
+   Euro (bei Ehegatten/Lebenspartnern) auf 1.000 Euro/2.000 Euro erfolgen..."
+
+   Der Single-Betrag waere 801 EUR/1.000 EUR gewesen - hier wird aber
+   durchgehend exakt der DOPPELTE (Ehegatten-/Lebenspartner-) Betrag
+   genutzt. Das ist ein sehr starkes, direktes Indiz fuer einen
+   gemeinsamen Freistellungsauftrag mit einem Ehe- oder Lebenspartner.
+
+2. Wiederkehrende Zahlungen ueber Jahre an eine feste IBAN
+   (DE10280501004587351323) mit dem Empfaengernamen "Hille u. Klas
+   Krueger" (z.B. monatlich "Fortsetzg. Hauszinsen", "Enkelfuehrerscheine"
+   - 2014 bis 2019 nahezu jeden Monat).
+
+3. Namensnennung "Hille Krueger" bzw. "Klas Krueger Hille Krueger" als
+   Empfaenger/Auftraggeber bei zahlreichen Kontouebertraegen auf andere
+   eigene Konten (z.B. Tagesgeld) - deutet auf eine Person mit engster
+   finanzieller Verbindung/Mitverfuegung hin.
+
+Was dagegen spricht / Einschraenkungen:
+
+- Das comdirect-Konto selbst laeuft ausschliesslich auf "Herrn Klas
+  Krueger" (Anrede, Kontoinhaberschaft, Depot) - NICHT als "Herrn und
+  Frau" oder "Eheleute Krueger". Formal-rechtlich ist Klas Krueger der
+  alleinige Inhaber dieses comdirect-Kontos/Depots.
+
+- Ein gemeinsamer Freistellungsauftrag setzt zwar typischerweise eine
+  Ehe/Lebenspartnerschaft voraus, beweist aber nicht automatisch ein
+  gemeinsames Konto - er kann z.B. nur fuer die Kapitalertragssteuer-
+  Berechnung hinterlegt sein, waehrend die Konten selbst Einzelkonten
+  bleiben.
+
+- Die Zahlungen "Hille u. Klas Krueger" gehen an eine externe IBAN
+  (vermutlich bei einer anderen Bank, Sparda/BRLADE21LZO) - das deutet
+  eher auf ein gemeinsames Konto bei einer ANDEREN Bank hin, nicht
+  notwendigerweise auf dieses comdirect-Konto.
+
+Fazit:
+Es gibt sehr starke Evidenz fuer eine enge finanzielle Partnerschaft
+(Ehe/Lebenspartnerschaft) zwischen Klas und Hille Krueger mit gemeinsamer
+steuerlicher Veranlagung (Freistellungsauftrag). Dass DIESES konkrete
+comdirect-Konto aber formal ein Gemeinschaftskonto ist, ist dadurch nicht
+bewiesen - im Gegenteil, alle Dokumente weisen es als Einzelkonto von Klas
+Krueger aus. Daher 7/10: hoher Verdacht auf eine gemeinsame finanzielle
+Verbindung, aber kein direkter Beweis, dass das comdirect-Konto selbst
+gemeinschaftlich gefuehrt wird.

@@ -1,0 +1,241 @@
+comdirect, 25449 Quickborn  118 72 010
+
+Herrn                                      Telefon:  04106 - 708 25 00
+Klas Krüger NACHLASS                       Telefax:  04106 - 708 25 85
+z.H. Herrn Fabian Krüger                    E-Mail:  www.comdirect.de/kontakt
+Sandfurter Weg 26 b
+26131 Oldenburg                                      (E-Mail über Kontaktformular)
+
+                                           Kundennummer: 118 7285638
+
+Finanzreport Nr. 5 per 01.06.2026                    02.06.2026
+
+Sehr geehrter Herr Krüger,
+in Ihrem aktuellen Finanzreport finden Sie alle Informationen rund um Ihre Kundenverbindung:
+• die Übersicht über Einzelsalden sowie Ihr bei comdirect verfügbarer Gesamtsaldo
+• in der aktuellen Periode angefallene Umsätze und/oder eine Übersicht Ihrer Depotstände
+
+ zum Stichtag mit Ausweis der Veränderung zum Kaufwert
+Haben Sie noch Fragen? Alle Informationen zu unseren Produkten und Services finden Sie unter
+www.comdirect.de
+
+Viele Grüße
+
+Ihr comdirect Team
+
+comdirect – eine Marke der Commerzbank AG            USt-ID: DE 114 103 514
+25449 Quickborn
+Finanzreport Nr. 5 per 01.06.2026 - Seite 2
+Kundennummer 118 7285638
+
+Kontoübersicht                             IBAN                                                     Saldo in
+                                                                                                         EUR
+Ihre aktuellen Salden                      DE78 2004 1111 0728 5638 00
+                                           DE40 2004 1111 0728 5638 05                        +211.162,96
+Girokonto                                  DE65 2004 1111 0728 5638 40                         +25.270,18
+Tagesgeld PLUS-Konto                                                                             +6.556,27
+Verrechnungskonto                                                                              +54.079,00
+Depot                                                                                                  +0,00
+Visa-Karte 7902
+Gesamtsaldo 01.06.2026                                                                        +297.068,41
+
+Girokonto                                                               Dispositionskredit 0 EUR
+
+Buchungstag Vorgang          Auftraggeber/Empfänger       Buchungstext                        Ausgang
+                             IBAN/BIC                                                         Eingang
+Valuta       Referenz
+
+Alter Saldo  04.05.2026      Klas Krueger                 Uebertrag auf Auszahlungskonto       +10.539,90
+18.05.2026                                                End-to-End-Ref.:                    +200.000,00
+18.05.2026   Übertrag /      Green Planet Anlegerservice  nicht angegeben
+             Überweisung     GmbH                                                                   +624,96
+28.05.2026   CM5C29461TIN                                 AUSZAHLUNG GENUSSRECHTE
+28.05.2026   FKYW/1                                       VERTRAGSNR.                                   -1,90
+                                                          20120365 SAUBERE KRAFTWERKE 3 FUER
+01.06.2026   Übertrag /                                   GESCHAEFTSJAHR 2025
+29.05.2026   Überweisung                                  End-to-End-Ref.:
+             AN2C294G2VQ                                  20120365
+             28S0M/22221
+                                                          Entgelt
+             Kontoführungse                               Visa-Kreditkarte
+             ntgelt                                       Zeitraum: 01.05.2026
+             852C296H2WA                                  bis 31.05.2026
+             36TWP/655085
+
+Neuer Saldo 01.06.2026                                                                        +211.162,96
+
+Tagesgeld PLUS-Konto
+
+Buchungstag Vorgang          Auftraggeber/Empfänger       Buchungstext                           Ausgang
+                             IBAN/BIC                                                             Eingang
+Valuta       Referenz
+                                                                                              +25.270,18
+Alter Saldo  04.05.2026                                                                       +25.270,18
+Neuer Saldo  01.06.2026
+
+Verrechnungskonto
+
+Buchungstag Vorgang          Auftraggeber/Empfänger       Buchungstext                         Ausgang
+                             IBAN/BIC                                                           Eingang
+Valuta       Referenz
+                                                                                              +6.239,31
+Alter Saldo 04.05.2026
+
+comdirect – eine Marke der Commerzbank AG                               USt-ID: DE 114 103 514
+25449 Quickborn
+Finanzreport Nr. 5 per 01.06.2026 - Seite 3
+Kundennummer 118 7285638
+
+Buchungstag Vorgang        Auftraggeber/Empfänger        Buchungstext                                         Ausgang
+                           IBAN/BIC2                                                                           Eingang
+Valuta       Referenz                                                                                          +316,96
+
+11.05.2026   Kupon                                       ERTRAEGNISGUTSCHRIFT VOM 11.05.26                   +6.556,27
+11.05.2026   6C5C293X16ZQ
+             G4UG/4                                      DEPOTBESTAND:                   350,000
+
+                                                         FUCHS SE VZO NA O.N.
+
+                                                         A3E5D6           EUR 1,23
+
+                                                         Abr.Betrag Brutto 430,50 EUR
+
+                                                         Steuerabzug 113,54- EUR
+
+Neuer Saldo 01.06.2026
+
+Visa-Karte 7902                                                              Visa Limit   Verfügungslimit am Geldautomat
+                                                                  1.000 EUR/Monat                                      600 EUR/Tag
+
+Buchungstag Vorgang                        Buchungstext                                                                       Ausgang
+                                                                                                                               Eingang
+Valuta       Referenz
+                                                                                                                                   +0,00
+Alter Saldo  04.05.2026                                                                                                            +0,00
+Neuer Saldo  01.06.2026
+
+Depot
+
+Depotbestand                                                                         EUR          EUR        EUR
+
+WKN / Verwahrart               Anzahl / Nominal          letzter Währung     Kurswert             Kaufwert Gewinn / Verlust
+Bezeichnung                                                 Kurs          Stückzinsen
+
+A0Q4DC / Wertpapierrechnung                160,000       85,000   EUR     13.600,00               14.993,00  -1.393,00
+Schweiz über AKV                                                  EUR           +0,00             14.271,20     -565,20
+NESTLE NAM. SF-,10                         350,000       39,160   EUR                             13.534,15
+                                           182,000       51,500   EUR     13.706,00               13.851,00  -4.161,15
+A3E5D6 / Girosammelverwahrung                                                   +0,00                        +3.549,00
+FUCHS SE VZO NA O.N.                       50,000        348,000
+                                                                           9.373,00
+A420TB / Wertpapierrechnung                                                     +0,00
+Grossbritannien über AKV
+RECKITT BENCK.LS-,1041666                                                 17.400,00
+                                                                                +0,00
+A424UK / Wertpapierrechnung
+Schweiz über AKV
+ROCHE HOLDING PS SF -,001
+
+Gesamtkurswert                                                            54.079,00               56.649,35  -2.570,35
+Stückzinsen gesamt                                                              +0,00
+Gesamtwert
+                                                                          54.079,00
+
+Die Kaufwerte und damit die Gesamtbewertung in der Depotübersicht stellt lediglich eine vereinfachte
+Gewinn/Verlust-Rechnung dar. Steuerliche Gesichtspunkte werden bei dieser Darstellung nicht berücksichtigt.
+
+comdirect – eine Marke der Commerzbank AG                                                         USt-ID: DE 114 103 514
+25449 Quickborn
+Finanzreport Nr. 5 per 01.06.2026 - Seite 4
+Kundennummer 118 7285638
+
+Steuerübersicht1                                                                                 EUR
+                                                                                       168.072,11
+Steuerliche Daten
+Gewinne/Verluste Aktien (Saldo)                                                                 0,00
+Verlustverrechnungstopf Aktien
+Gewinne/Verluste Sonstige (Saldo)                                                       16.423,20
+                                                                                                0,00
+Verlustverrechnungstopf Sonstige
+                                                                                                0,00
+Eingereichter Freibetrag                                                                        0,00
+In Anspruch genommener Freibetrag                                                               0,00
+Verbleibender Freibetrag                                                                        0,00
+Anrechenbare ausländische Quellensteuer
+Abgeführte Kapitalertragsteuer                                                          44.882,82
+                                                                                          2.467,90
+Abgeführter Solidaritätszuschlag                                                                0,00
+Abgeführte Kirchensteuer                                                                  1.241,16
+Angerechnete ausländische Quellensteuer
+
+1 Dieses ist keine Steuerbescheinigung.
+
+Zinsübersicht
+
+Girokonto                                                                8,65 % p. a. (gültig ab: 20.06.2025)
+Zinssatz für die Inanspruchnahme des Dispositionskredites:              13,15 % p. a. (gültig ab: 20.06.2025)
+Zinssatz für geduldete Überziehungen:
+
+Verrechnungskonto/Tagesgeld PLUS-Konto/O&F-Konto                        13,15 % p. a. (gültig ab: 20.06.2025)
+Zinssatz für geduldete Überziehungen:
+
+Zinsgleitklausel für variable Sollzinssätze:
+comdirect – eine Marke der Commerzbank AG (im Folgenden comdirect genannt) wird variable Sollzinssätze entsprechend den Änderungen des
+Hauptrefinanzierungszinssatzes der Europäischen Zentralbank (nachfolgend EZB-Zinssatz) nach folgender Maßgabe anpassen: Sofern am
+letzten Bankarbeitstag vor dem 15. eines Kalendermonats von comdirect eine Erhöhung des EZB-Zinssatzes um mindestens 0,25 Prozentpunkte
+gegenüber dem EZB-Zinssatz im Monat der letzten Zinsanpassung festgestellt wird, erhöht comdirect den variablen Sollzinssatz entsprechend.
+comdirect verpflichtet sich dagegen zur Senkung des variablen Sollzinssatzes um die Veränderung des EZB-Zinssatzes, wenn der EZB-Zinssatz
+um mindestens 0,25 Prozentpunkte gesunken ist. Die Zinsanpassungen werden 5 Bankarbeitstage nach dem 15. eines Kalendermonats ohne
+gesonderte Erklärung gegenüber dem Kontoinhaber bei comdirect wirksam. comdirect wird den Kontoinhaber in regelmäßigen Zeitabständen im
+Finanzreport unterrichten. Der Kontoinhaber kann die Höhe des EZB-Zinssatzes jederzeit auf der Webseite von comdirect bzw. in anderen
+öffentlich zugänglichen Medien (insbesondere www.bundesbank.de) einsehen.
+
+Wichtige Hinweise
+
+1. Ihre individuellen Vergünstigungen
+
+Vergünstigungen                                             Gültigkeit
+
+0 Euro Depotführung (5,85 Euro pro Quartal gespart)         01.04.2026 bis 30.06.2026
+
+Details zu Ihren persönlichen Vergünstigungen können Sie unter www.comdirect.de im Persönlichen Bereich unter Verwaltung
+> Depot & Trading > Vergünstigungen einsehen. Es gilt das aktuelle Preis- und Leistungsverzeichnis.
+
+2. Einwendungen zu Konto- und Depotbuchungen
+Sollten Sie Fragen oder Einwendungen zu den Konto- und Depotbuchungen haben, bitten wir Sie, uns dieses innerhalb 6
+Wochen nach Erhalt des Finanzreportes unter Angabe Ihrer Kundennummer in Textform mitzuteilen.
+
+comdirect – eine Marke der Commerzbank AG                                              USt-ID: DE 114 103 514
+25449 Quickborn
+Finanzreport Nr. 5 per 01.06.2026 - Seite 5
+Kundennummer 118 7285638
+
+3. Ihre Kontodisposition
+Der Kontostand berücksichtigt nicht die Valuta (Wertstellung) der einzelnen Buchungen. Das bedeutet, dass der angezeigte
+Kontostand nicht dem tatsächlichen Kontoguthaben entsprechen muss und bei Verfügungen möglicherweise Zinsen für die
+Inanspruchnahme einer eingeräumten oder geduldeten Kontoüberziehung anfallen können. Bitte berücksichtigen Sie bei Ihrer
+Disposition daher ggf. die Wertstellungen der Kontoumsätze der letzten Tage.
+
+4. Hinweis zur Einlagensicherung
+Guthaben sind als Einlagen nach Maßgabe des Einlagensicherungsgesetzes entschädigungsfähig. Nähere Informationen
+können dem "Informationsbogen für den Einleger" entnommen werden. Diesen finden Sie unter www.comdirect.de/infobogen
+
+5. Information zu Ihren Wertpapieren
+In Ihrem Depot verwahrte Wertpapiere und Kundengelder unterliegen der EU-Richtlinie 2014/65/EU (MIFID II-Richtlinie) und
+ihren Durchführungsbestimmungen.
+
+6. Hinweis zur standardisierten Zahlungskontenterminologie
+Nachfolgende Begriffe entsprechen den Begriffen der standardisierten Zahlungskontenterminologie: girocard (Debitkarte),
+Bankkarte (Visa-Debitkarte), Visa-Karte (Kreditkarte) und Dispositionskredit (eingeräumte Kontoüberziehung).
+
+7. Übersicht Ihrer Kontodaten                IBAN                         BIC
+
+Girokonto                                    DE78 2004 1111 0728 5638 00 COBADEHDXXX
+
+Tagesgeld PLUS-Konto                         DE40 2004 1111 0728 5638 05
+
+Verrechnungskonto                            DE65 2004 1111 0728 5638 40
+
+comdirect – eine Marke der Commerzbank AG                                      USt-ID: DE 114 103 514
+25449 Quickborn
+

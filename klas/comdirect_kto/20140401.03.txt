@@ -1,0 +1,319 @@
+                                                      Telefon: 04106 - 708 25 00
+
+Herrn                    118 72 010                   Ihre Kontonummer:              7285638
+Klas Krüger                                           Bankleitzahl:               200 411 11
+Uferstr. 2
+26135 Oldenburg
+
+Finanzreport Nr. 3 per 01.04.2014
+
+Sehr geehrter Herr Krüger,
+
+hier sind 125 Euro für Sie drin! Empfehlen Sie das kostenlose comdirect Girokonto und sichern Sie sich für jeden von Ihnen
+geworbenen Neukunden bis zu 125 Euro. Alle weiteren Informationen erhalten Sie unter www.comdirect.de/kwk-aktion
+
+Widerrufsrecht Abfrage Kirchensteuerdaten: Künftig erfolgt jährlich beim Bundeszentralamt für Steuern (BZSt) eine Abfrage
+Ihrer Kirchensteuerdaten. Eine eventuelle Kirchensteuerpflicht wird bei Erträgen automatisch berücksichtigt. Sie können bis
+zum 30.06. eines Jahres gegen die Herausgabe dieser Daten Widerspruch beim BZSt mittels eines amtlichen Formulars
+einlegen. Die Kirchensteuer ist dann im Rahmen der Einkommensteuerveranlagung abzuführen. Weitere Informationen und
+das Formular finden Sie unter www.comdirect.de/kist
+
+Mit freundlichen Grüßen
+
+Ihre comdirect
+
+Kontoübersicht           IBAN                                                 Saldo in
+                                                                                   EUR
+  Ihre aktuellen Salden  DE78 2004 1111 0728 5638 00
+                         DE40 2004 1111 0728 5638 05                        +1.166,00
+  Girokonto              DE65 2004 1111 0728 5638 40                      +43.188,78
+  Tagesgeld PLUS
+  Verrechnungskonto                                                               +0,97
+  Depot                                                                  +232.121,07
+  Visa-Karte 0946
+                                                                                    0,00
+  Gesamtsaldo
+                                                                         +276.476,82
+
+                                                                                                                                                                                           USt-ID: DE 812 279 461
+
+comdirect bank AG • 25449 Quickborn • E-Mail: info@comdirect.de • Internet: www.comdirect.de • Telefax: 04106 - 708 25 85
+Finanzreport Nr. 3 per 01.04.2014 - Seite 2
+Kontonummer 7285638 / BLZ 20041111
+
+Ihre individuellen Vergünstigungen
+
+Vergünstigungen                                         Gültigkeit
+Kostenlose Depotführung (5,85 EUR pro Quartal gespart)  01.01.2014 bis 31.03.2014
+
+Details zu Ihren persönlichen Vergünstigungen können Sie bei www.comdirect.de im Persönlichen Bereich unter
+Verwaltung > Depot & Trading > Vergünstigungen einsehen. Es gilt das aktuelle Preis- und Leistungsverzeichnis.
+
+Girokonto                                               Dispositionskredit girocard Tages-/Wochenlimit
+
+                                                              EUR 0,-              EUR 1.000,-/EUR 2.000,-
+
+Buchungstag Vorgang                 Auftraggeber / Empfänger  Buchungstext                                      Ausgang
+                                    Kto. / IBAN BLZ / BIC                                                       Eingang
+Valuta      Referenz
+
+Alter Saldo 03.03.2014                                                                                              +20,44
+                                                                                                                  +373,00
+06.03.2014  Übertrag/Überweisung    Klas Krueger              Uebertrag comdirect bank                             -377,00
+06.03.2014  HB21406595911894/1                                End-to-End-Ref.:                                    +500,00
+                                                              nicht angegeben                                      -500,00
+06.03.2014  Übertrag/Überweisung    Klas Krueger                                                                +1.549,56
+06.03.2014  II214065E2048402/2      DE40200411110728563805    Novartis auf Pluskonto
+                                    COBADEHDXXX               End-to-End-Ref.:                                     -400,00
+18.03.2014  Kontoübertrag                                     nicht angegeben
+18.03.2014  GS214077H2817289/1      Klas Krueger                                                                +1.166,00
+                                    DE40200411110728563805    Uebertrag auf Girokonto
+18.03.2014  Übertrag/Überweisung    COBADEHDXXX               End-to-End-Ref.:
+18.03.2014  J9214077H3408686/2                                nicht angegeben
+                                    Klas u. Hille Krueger
+31.03.2014  Übertrag/Überweisung    DE08280501000011136090    Uebertrag
+31.03.2014  H9214085C2144862/47028  BRLADE21LZO               End-to-End-Ref.:
+                                                              nicht angegeben
+                                    Renten Service
+                                                              97050220438K00711 RV-RENTE
+01.04.2014  Übertrag/Überweisung    Klas Krueger              04.2014
+01.04.2014  IU214091F4246169/2      DE40200411110728563805    End-to-End-Ref.:
+                                    COBADEHDXXX               PANR97050220438K00711
+
+                                                              Uebertrag auf Tagesgeld PLUS
+                                                              End-to-End-Ref.:
+                                                              nicht angegeben
+
+Neuer Saldo 01.04.2014
+
+Tagesgeld PLUS
+
+Buchungstag Vorgang                 Auftraggeber / Empfänger  Buchungstext                                        Ausgang
+                                    Kto. / IBAN BLZ / BIC                                                         Eingang
+Valuta      Referenz                                                                                            +42.007,00
+                                                                                                                    +866,00
+Alter Saldo 03.03.2014
+                                                                                                                    +377,00
+06.03.2014  Kontoübertrag           Klas Krueger              Novartis + GE Capital auf Plus
+06.03.2014  HS214065A0846013/1      DE65200411110728563840    End-to-End-Ref.:                                       -500,00
+                                    COBADEHDXXX               nicht angegeben
+06.03.2014  Kontoübertrag
+06.03.2014  II214065E2048402/1      Klas Krueger              Novartis auf Pluskonto
+                                    DE78200411110728563800    End-to-End-Ref.:
+18.03.2014  Übertrag/Überweisung    COBADEHDXXX               nicht angegeben
+18.03.2014  GS214077H2817289/2
+                                    Klas Krueger              Uebertrag auf Girokonto
+                                    DE78200411110728563800    End-to-End-Ref.:
+                                    COBADEHDXXX               nicht angegeben
+
+                                                                                                                                                                                           USt-ID: DE 812 279 461
+
+comdirect bank AG • 25449 Quickborn • E-Mail: info@comdirect.de • Internet: www.comdirect.de • Telefax: 04106 - 708 25 85
+Finanzreport Nr. 3 per 01.04.2014 - Seite 3
+Kontonummer 7285638 / BLZ 20041111
+
+Buchungstag Vorgang                Auftraggeber / Empfänger  Buchungstext                        Ausgang
+                                   Kto. / IBAN BLZ / BIC                                         Eingang
+Valuta      Referenz
+                                                                                                    +38,78
+31.03.2014  Kontoabschluss                                   Abschluss Zinsen Kto
+31.03.2014  0EE14090L0346857/9784                                                                  +400,00
+                                                             728563805EUR                      +43.188,78
+
+                                                             von 31.12.2013 bis 31.03.2014
+
+                                                             Habenzinsen
+
+                                                             0,600% ab 31.12. 15,00 EUR
+
+                                                             0,350% ab 31.12. 38,84 EUR
+
+                                                             vom 31.12.2013 bis 31.03.2014
+
+                                                             Kapitalertragsteuer 13,16- EUR
+
+                                                             Solidaritätszuschlag 0,72- EUR
+
+                                                             Kirchensteuer  1,18- EUR
+
+                                                             Abschlussrechnung 38,78
+
+                                                             EUR
+
+                                                             Saldo nach Abschluss
+
+                                                             42.788,78 EUR
+
+01.04.2014  Kontoübertrag          Klas Krueger              Uebertrag auf Tagesgeld PLUS
+01.04.2014  IU214091F4246169/1     DE78200411110728563800    End-to-End-Ref.:
+                                   COBADEHDXXX               nicht angegeben
+
+Neuer Saldo 01.04.2014
+
+Verrechnungskonto
+
+Buchungstag Vorgang                Auftraggeber / Empfänger  Buchungstext                      Ausgang
+                                   Kto. / IBAN BLZ / BIC                                       Eingang
+Valuta      Referenz                                                                             +434,43
+                                                                                                 +432,54
+Alter Saldo 03.03.2014
+                                                                                                 -866,00
+05.03.2014  Kupon                                            ERTRAEGNISGUTSCHRIFT VOM
+06.03.2014  2AE14063K3526020/5                                                                      +0,97
+                                                             04.03.14
+
+                                                             DEPOTBESTAND:            400,000
+
+                                                             NOVARTIS NAM. SF 0,50
+
+                                                             904278         CHF 2,45
+
+                                                             Abr.Betrag Brutto 522,56 EUR
+
+                                                             Steuerabzug 90,02- EUR
+
+06.03.2014  Übertrag/Überweisung   Klas Krueger              Novartis + GE Capital auf Plus
+06.03.2014  HS214065A0846013/2     DE40200411110728563805    End-to-End-Ref.:
+                                   COBADEHDXXX               nicht angegeben
+
+Neuer Saldo 01.04.2014
+
+Visa-Karte 0946                                              Visa Limit Verfügungslimit am Geldautomat
+
+Buchungstag Vorgang                          EUR 500,-/Woche                                 EUR 600,-/Tag
+Umsatztag Referenz
+Alter Saldo 03.03.2014                                       Buchungstext                      Ausgang
+Neuer Saldo 01.04.2014                                                                         Eingang
+
+                                                                                               0,00
+
+                                                                                               0,00
+
+                                                                                                                                                                                           USt-ID: DE 812 279 461
+
+comdirect bank AG • 25449 Quickborn • E-Mail: info@comdirect.de • Internet: www.comdirect.de • Telefax: 04106 - 708 25 85
+Finanzreport Nr. 3 per 01.04.2014 - Seite 4
+Kontonummer 7285638 / BLZ 20041111
+
+ Depot
+
+Depotbestand                                                  EUR                                   EUR         EUR
+
+Bezeichnung                    Anzahl/Nominal letzter Kurs Währung Kurswert                         Kaufwert Gewinn/Verlust
+                                                                                       Stückzinsen
+
+A0Q4DC              SF-,10         200,000       54,614  EUR  10.922,80                              6.300,00    +4.622,80
+    NESTLE NAM.                10.000,000        138,65  EUR                                        11.400,00    +2.465,00
+                               10.000,000        123,73  EUR  13.865,00                             10.524,00    +1.849,00
+A0TSC4                         11.000,000        102,37  EUR       51,17                            10.877,90
+    GE CAP.EUROP. 08/38                                  EUR                                        10.253,85       +382,80
+                                   300,000        59,31  EUR  12.373,00                             38.452,00    +7.539,15
+A1C90N                             900,000       42,384  EUR      370,83                            21.416,01
+    HDLBGCEM.FIN.LU.NTS 10/20   1.300,000                EUR                                        41.566,40        -306,40
+                                   700,000        18,73  EUR  11.260,70                                          +2.932,99
+A1PGWA                             650,000       58,292  EUR      143,87                             8.524,75
+    DAIMLER AG.MTN 12/22           400,000       16,722  EUR                                        14.000,00        -762,00
+                                   272,000       61,087       17.793,00                             16.775,28    +2.344,55
+716460                                                                                                          +10.434,80
+    SAP AG O.N.                                   98,30       38.145,60                                          +9.962,32
+
+850388                                                        24.349,00
+    BK NOVA SCOTIA
+                                                              40.804,40
+851144              DL -,06
+    GENL EL. CO.                                              10.869,30
+
+852062                                                        24.434,80
+    PROCTER GAMBLE
+                                                              26.737,60
+878841
+    CISCO SYSTEMS DL-,001
+
+904278
+    NOVARTIS NAM. SF 0,50
+
+904297
+    AIR LIQUIDE PR. FID. 5395
+
+Gesamtkurswert                                                231.555,20                            190.090,19  +41.465,01
+Stückzinsen gesamt                                                 565,87
+Gesamtwert
+                                                              232.121,07
+
+Die Kaufwerte und damit die Gesamtbewertung in der Depotübersicht stellt lediglich eine vereinfachte
+Gewinn/Verlust-Rechnung dar. Steuerliche Gesichtspunkte werden bei dieser Darstellung nicht berücksichtigt.
+
+Steuerübersicht¹                                                                                                       EUR
+
+Steuerliche Daten                                                                                               -5.380,23
+                                                                                                                +2.421,37
+Gewinne/Verluste aus Aktien (Verrechnungssaldo)
+Gewinne/Verluste Sonstige (Verrechnungssaldo)                                                                       572,00
+                                                                                                                    572,00
+Eingereichter Freibetrag
+In Anspruch genommener Freibetrag                                                                                      0,00
+Verbleibender Freibetrag                                                                                               0,00
+Anrechenbare ausländische Quellensteuer
+                                                                                                                    264,64
+Abgeführte Kapitalertragsteuer                                                                                        14,54
+Abgeführter Solidaritätszuschlag                                                                                      23,79
+Abgeführte Kirchensteuer
+Angerechnete ausländische Quellensteuer                                                                             264,75
+
+¹ Dies ist keine Steuerbescheinigung.
+
+                                                                                                                                                                                           USt-ID: DE 812 279 461
+
+comdirect bank AG • 25449 Quickborn • E-Mail: info@comdirect.de • Internet: www.comdirect.de • Telefax: 04106 - 708 25 85
+Finanzreport Nr. 3 per 01.04.2014 - Seite 5                   9,15% p.a. (gültig ab: 22.11.2013)
+Kontonummer 7285638 / BLZ 20041111                           13,65% p.a. (gültig ab: 22.11.2013)
+
+ Zinsübersicht
+
+  Girokonto
+  Zinssatz für die Inanspruchnahme des Dispositionskredits:
+  Zinssatz für geduldete Überziehungen:
+
+Verrechnungskonto / Tagesgeld PLUS / O&F-Konto               13,65% p.a. (gültig ab: 22.11.2013)
+Zinssatz für geduldete Überziehungen:
+
+Zinsgleitklausel für variable Sollzinssätze:
+
+Die Bank wird variable Sollzinssätze entsprechend den Änderungen des Hauptrefinanzierungszinssatzes der Europäischen Zentralbank (nachfolgend
+EZB-Zinssatz) nach folgender Maßgabe anpassen: Sofern am letzten Bankarbeitstag vor dem 15. eines Kalendermonats von der Bank eine Erhöhung des
+EZB-Zinssatzes um mindestens 0,25 Prozentpunkte gegenüber dem EZB-Zinssatz im Monat der letzten Zinsanpassung festgestellt wird, erhöht die Bank den
+variablen Sollzinssatz entsprechend. Die Bank verpflichtet sich dagegen zur Senkung des variablen Sollzinssatzes um die Veränderung des EZB-Zinssatzes,
+wenn der EZB-Zinssatz um mindestens 0,25 Prozentpunkte gesunken ist. Die Zinsanpassungen werden 5 Bankarbeitstage nach dem 15. eines Kalendermonats
+ohne gesonderte Erklärung gegenüber dem Kontoinhaber bei der comdirect bank AG wirksam. Die comdirect bank AG wird den Kontoinhaber in regelmäßigen
+Zeitabständen im Finanzreport unterrichten. Der Kontoinhaber kann die Höhe des EZB-Zinssatzes jederzeit auf der Webseite der comdirect bank AG bzw. in
+anderen öffentlich zugänglichen Medien (insbes. www.bundesbank.de) einsehen.
+
+Am Ende des Finanzreports noch wichtige Hinweise:
+
+1.Einwendungen gegen den Rechnungsabschluss
+  Einwendungen wegen Unrichtigkeit oder Unvollständigkeit dieses Rechnungsabschlusses sind gem. Nr. 7.2 unserer
+  Allgemeinen Geschäftsbedingungen spätestens vor Ablauf von sechs Wochen nach Zugang des Rechnungsabschlusses
+  zu erheben. Sofern Sie Ihre Einwendungen schriftlich geltend machen, richten Sie diese bitte unter Angabe der
+  Kontonummer an die comdirect bank AG, Innenrevision, 25449 Quickborn. Es genügt die Absendung innerhalb der
+  Sechs-Wochen-Frist. Das Unterlassen rechtzeitiger Einwendungen gilt als Genehmigung.
+
+2.Hinweis zu Ihrer Kontodisposition
+  Der Kontostand berücksichtigt nicht die Valuta (Wertstellung) der einzelnen Buchungen. Das bedeutet, dass der
+  angezeigte Kontostand nicht dem tatsächlichen Kontoguthaben entsprechen muss und bei Verfügungen möglicherweise
+  Zinsen für die Inanspruchnahme einer eingeräumten oder geduldeten Kontoüberziehung anfallen können. Bitte
+  berücksichtigen Sie bei Ihrer Disposition daher ggf. die Wertstellungen der Kontoumsätze der letzten Tage.
+
+3.Übersicht Ihrer Kontodaten
+  Für Ihre Überweisungen zugunsten Ihrer comdirect-Konten verwenden Sie bitte folgende Kontonummern:
+
+Bankleitzahl:         200 411 11                   IBAN DE78 2004 1111 0728 5638 00
+BIC/SWIFT-Code:       COBADEHDXXX                  IBAN DE40 2004 1111 0728 5638 05
+                                                   IBAN DE65 2004 1111 0728 5638 40
+- Girokonto:          Konto 728563800
+- Tagesgeld PLUS:     Konto 728563805
+- Verrechnungskonto:  Konto 728563840
+
+                                                                                                                                                                                           USt-ID: DE 812 279 461
+
+comdirect bank AG • 25449 Quickborn • E-Mail: info@comdirect.de • Internet: www.comdirect.de • Telefax: 04106 - 708 25 85
+

@@ -1,0 +1,232 @@
+comdirect, 25449 Quickborn  118 72 010
+
+Herrn                                      Telefon:  04106 - 708 25 00
+Klas Krüger                                Telefax:
+Uferstr. 2                                  E-Mail:  04106 - 708 25 85
+26135 Oldenburg
+                                                     www.comdirect.de/kontakt
+
+                                                     (E-Mail über Kontaktformular)
+
+                                           Kundennummer: 118 7285638
+
+Finanzreport Nr. 10 per 03.11.2025                   04.11.2025
+
+Sehr geehrter Herr Krüger,
+in Ihrem aktuellen Finanzreport finden Sie alle Informationen rund um Ihre Kundenverbindung:
+• die Übersicht über Einzelsalden sowie Ihr bei comdirect verfügbarer Gesamtsaldo
+• in der aktuellen Periode angefallene Umsätze und/oder eine Übersicht Ihrer Depotstände
+
+ zum Stichtag mit Ausweis der Veränderung zum Kaufwert
+Haben Sie noch Fragen? Alle Informationen zu unseren Produkten und Services finden Sie unter
+www.comdirect.de
+
+Viele Grüße
+
+Ihr comdirect Team
+
+comdirect – eine Marke der Commerzbank AG            USt-ID: DE 114 103 514
+25449 Quickborn
+Finanzreport Nr. 10 per 03.11.2025 - Seite 2
+Kundennummer 118 7285638
+
+Kontoübersicht                             IBAN                                                      Saldo in
+                                                                                                          EUR
+Ihre aktuellen Salden                      DE78 2004 1111 0728 5638 00
+                                           DE40 2004 1111 0728 5638 05                          +24.386,74
+Girokonto                                  DE65 2004 1111 0728 5638 40                          +25.201,30
+Tagesgeld PLUS-Konto
+Verrechnungskonto                                                                                 +5.162,03
+Depot                                                                                           +53.526,40
+Visa-Karte 7902
+Gesamtsaldo 03.11.2025                                                                                  +0,00
+
+                                                                                               +108.276,47
+
+Girokonto                                                               Dispositionskredit 0 EUR
+
+Buchungstag Vorgang          Auftraggeber/Empfänger       Buchungstext                         Ausgang
+                             IBAN/BIC                                                          Eingang
+Valuta       Referenz
+
+Alter Saldo  01.10.2025      Meyerdierks Immobilien       11877.103700 Hille Krueger Hausgeld  +22.166,69
+08.10.2025                   Treuhand- un d               abrechnung 2024                          +796,74
+08.10.2025   Übertrag /      Verwaltungsgesellschaft mit  End-to-End-Ref.:
+             Überweisung     besch                        nicht angegeben                       +2.199,21
+30.10.2025   3R2C21S02NG     Renten Service                                                        -774,00
+30.10.2025   MKS5X/47592                                  97050220438K00711 RV-RENTE 11.2025
+             Übertrag /      Meyerdierks Immobilien       End-to-End-Ref.:                             -1,90
+03.11.2025   Überweisung     Treuhand- un d               PANR97050220438K00711
+03.11.2025   5H2C21SM0C9     Verwaltungsgesellschaft mit
+             Y0HCD/29965     besch                        11877.103700 Krueger Hille Lastschr
+03.11.2025   Lastschrift /                                ift 11/2025
+31.10.2025   Belastung                                    End-to-End-Ref.:
+             322C21SN2LLH                                 11877/103700
+             0W73/26088                                   CORE / Mandatsref.:
+                                                          10100009670800001877003701
+             Kontoführungse                               Gläubiger-ID:
+             ntgelt                                       DE83ZZZ00000195870
+             AV2C21UN2US
+             E27Y8/405235                                 Entgelt
+                                                          Visa-Kreditkarte
+                                                          Zeitraum: 01.10.2025
+                                                          bis 31.10.2025
+
+Neuer Saldo 03.11.2025                                                                         +24.386,74
+
+Tagesgeld PLUS-Konto
+
+Buchungstag Vorgang          Auftraggeber/Empfänger       Buchungstext                            Ausgang
+                             IBAN/BIC                                                              Eingang
+Valuta       Referenz
+                                                                                               +25.201,30
+Alter Saldo  01.10.2025                                                                        +25.201,30
+Neuer Saldo  03.11.2025
+
+comdirect – eine Marke der Commerzbank AG                                                      USt-ID: DE 114 103 514
+25449 Quickborn
+Finanzreport Nr. 10 per 03.11.2025 - Seite 3
+Kundennummer 118 7285638
+
+Verrechnungskonto
+
+Buchungstag Vorgang      Auftraggeber/Empfänger          Buchungstext                                         Ausgang
+                         IBAN/BIC                                                                              Eingang
+Valuta       Referenz
+                                                                                                             +5.162,03
+Alter Saldo  01.10.2025                                                                                      +5.162,03
+Neuer Saldo  03.11.2025
+
+Visa-Karte 7902                                                              Visa Limit   Verfügungslimit am Geldautomat
+                                                                  1.000 EUR/Monat                                      600 EUR/Tag
+
+Buchungstag Vorgang                        Buchungstext                                                                       Ausgang
+                                                                                                                               Eingang
+Valuta       Referenz
+                                                                                                                                   +0,00
+Alter Saldo  01.10.2025                                                                                                            +0,00
+Neuer Saldo  03.11.2025
+
+Depot
+
+Depotbestand                                                                         EUR  EUR                EUR
+
+WKN / Verwahrart               Anzahl / Nominal          letzter Währung     Kurswert     Kaufwert Gewinn / Verlust
+Bezeichnung                                                 Kurs          Stückzinsen
+
+A0M1W6 / Wertpapierrechnung                190,000       65,920   EUR     12.524,80       13.563,90          -1.039,10
+Grossbritannien über AKV                                                        +0,00
+RECKITT BENCK.GRP LS -,10                  160,000        83,560  EUR                     14.993,00          -1.623,40
+                                           350,000        39,020  EUR     13.369,60       14.271,20            -614,20
+A0Q4DC / Girosammelverwahrung                            279,500  EUR           +0,00     13.851,00            +124,00
+NESTLE NAM. SF-,10                          50,000
+                                                                          13.657,00
+A3E5D6 / Girosammelverwahrung                                                   +0,00
+FUCHS SE VZO NA O.N.
+                                                                          13.975,00
+855167 / Girosammelverwahrung                                                   +0,00
+ROCHE HLDG AG GEN.
+
+Gesamtkurswert                                                            53.526,40       56.679,10          -3.152,70
+Stückzinsen gesamt                                                              +0,00
+Gesamtwert
+                                                                          53.526,40
+
+Die Kaufwerte und damit die Gesamtbewertung in der Depotübersicht stellt lediglich eine vereinfachte
+Gewinn/Verlust-Rechnung dar. Steuerliche Gesichtspunkte werden bei dieser Darstellung nicht berücksichtigt.
+
+comdirect – eine Marke der Commerzbank AG                                                 USt-ID: DE 114 103 514
+25449 Quickborn
+Finanzreport Nr. 10 per 03.11.2025 - Seite 4
+Kundennummer 118 7285638
+
+Steuerübersicht1                                                                                 EUR
+                                                                                       119.255,45
+Steuerliche Daten
+Gewinne/Verluste Aktien (Saldo)                                                                 0,00
+Verlustverrechnungstopf Aktien
+Gewinne/Verluste Sonstige (Saldo)                                                       21.594,54
+                                                                                                0,00
+Verlustverrechnungstopf Sonstige
+                                                                                          2.000,00
+Eingereichter Freibetrag                                                                  2.000,00
+In Anspruch genommener Freibetrag
+Verbleibender Freibetrag                                                                        0,00
+Anrechenbare ausländische Quellensteuer                                                         0,00
+Abgeführte Kapitalertragsteuer
+                                                                                        31.769,02
+Abgeführter Solidaritätszuschlag                                                          1.746,24
+Abgeführte Kirchensteuer                                                                  2.858,15
+Angerechnete ausländische Quellensteuer                                                   2.228,89
+
+1 Dieses ist keine Steuerbescheinigung.
+
+Zinsübersicht
+
+Girokonto                                                                8,65 % p. a. (gültig ab: 20.06.2025)
+Zinssatz für die Inanspruchnahme des Dispositionskredites:              13,15 % p. a. (gültig ab: 20.06.2025)
+Zinssatz für geduldete Überziehungen:
+
+Verrechnungskonto/Tagesgeld PLUS-Konto/O&F-Konto                        13,15 % p. a. (gültig ab: 20.06.2025)
+Zinssatz für geduldete Überziehungen:
+
+Zinsgleitklausel für variable Sollzinssätze:
+comdirect – eine Marke der Commerzbank AG (im Folgenden comdirect genannt) wird variable Sollzinssätze entsprechend den Änderungen des
+Hauptrefinanzierungszinssatzes der Europäischen Zentralbank (nachfolgend EZB-Zinssatz) nach folgender Maßgabe anpassen: Sofern am
+letzten Bankarbeitstag vor dem 15. eines Kalendermonats von comdirect eine Erhöhung des EZB-Zinssatzes um mindestens 0,25 Prozentpunkte
+gegenüber dem EZB-Zinssatz im Monat der letzten Zinsanpassung festgestellt wird, erhöht comdirect den variablen Sollzinssatz entsprechend.
+comdirect verpflichtet sich dagegen zur Senkung des variablen Sollzinssatzes um die Veränderung des EZB-Zinssatzes, wenn der EZB-Zinssatz
+um mindestens 0,25 Prozentpunkte gesunken ist. Die Zinsanpassungen werden 5 Bankarbeitstage nach dem 15. eines Kalendermonats ohne
+gesonderte Erklärung gegenüber dem Kontoinhaber bei comdirect wirksam. comdirect wird den Kontoinhaber in regelmäßigen Zeitabständen im
+Finanzreport unterrichten. Der Kontoinhaber kann die Höhe des EZB-Zinssatzes jederzeit auf der Webseite von comdirect bzw. in anderen
+öffentlich zugänglichen Medien (insbesondere www.bundesbank.de) einsehen.
+
+Wichtige Hinweise
+
+1. Ihre individuellen Vergünstigungen
+
+Vergünstigungen                                             Gültigkeit
+
+Kostenlose Depotführung (5,85 Euro pro Quartal gespart)     01.10.2025 bis 31.12.2025
+
+Details zu Ihren persönlichen Vergünstigungen können Sie unter www.comdirect.de im Persönlichen Bereich unter Verwaltung
+> Depot & Trading > Vergünstigungen einsehen. Es gilt das aktuelle Preis- und Leistungsverzeichnis.
+
+2. Einwendungen zu Konto- und Depotbuchungen
+Sollten Sie Fragen oder Einwendungen zu den Konto- und Depotbuchungen haben, bitten wir Sie, uns dieses innerhalb 6
+Wochen nach Erhalt des Finanzreportes unter Angabe Ihrer Kundennummer in Textform mitzuteilen.
+
+comdirect – eine Marke der Commerzbank AG                                              USt-ID: DE 114 103 514
+25449 Quickborn
+Finanzreport Nr. 10 per 03.11.2025 - Seite 5
+Kundennummer 118 7285638
+
+3. Ihre Kontodisposition
+Der Kontostand berücksichtigt nicht die Valuta (Wertstellung) der einzelnen Buchungen. Das bedeutet, dass der angezeigte
+Kontostand nicht dem tatsächlichen Kontoguthaben entsprechen muss und bei Verfügungen möglicherweise Zinsen für die
+Inanspruchnahme einer eingeräumten oder geduldeten Kontoüberziehung anfallen können. Bitte berücksichtigen Sie bei Ihrer
+Disposition daher ggf. die Wertstellungen der Kontoumsätze der letzten Tage.
+
+4. Hinweis zur Einlagensicherung
+Guthaben sind als Einlagen nach Maßgabe des Einlagensicherungsgesetzes entschädigungsfähig. Nähere Informationen
+können dem "Informationsbogen für den Einleger" entnommen werden. Diesen finden Sie unter www.comdirect.de/infobogen
+
+5. Information zu Ihren Wertpapieren
+In Ihrem Depot verwahrte Wertpapiere und Kundengelder unterliegen der EU-Richtlinie 2014/65/EU (MIFID II-Richtlinie) und
+ihren Durchführungsbestimmungen.
+
+6. Hinweis zur standardisierten Zahlungskontenterminologie
+Nachfolgende Begriffe entsprechen den Begriffen der standardisierten Zahlungskontenterminologie: girocard (Debitkarte),
+Bankkarte (Visa-Debitkarte), Visa-Karte (Kreditkarte) und Dispositionskredit (eingeräumte Kontoüberziehung).
+
+7. Übersicht Ihrer Kontodaten                 IBAN                         BIC
+
+Girokonto                                     DE78 2004 1111 0728 5638 00 COBADEHDXXX
+
+Tagesgeld PLUS-Konto                          DE40 2004 1111 0728 5638 05
+
+Verrechnungskonto                             DE65 2004 1111 0728 5638 40
+
+comdirect – eine Marke der Commerzbank AG                                       USt-ID: DE 114 103 514
+25449 Quickborn
+

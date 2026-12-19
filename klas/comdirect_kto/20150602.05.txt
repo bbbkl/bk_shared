@@ -1,0 +1,391 @@
+comdirect bank AG, 25449 Quickborn 118 72 010  Telefon:  04106 - 708 25 00
+                                               Telefax:
+Herrn                                           E-Mail:  04106 - 708 25 85
+Klas Krüger
+Uferstr. 2                                               www.comdirect.de/kontakt
+26135 Oldenburg
+                                                         (E-Mail über Kontaktformular)
+
+                                               Kundennummer: 118 7285638
+
+> Finanzreport Nr. 5 per 01.06.2015
+
+Sehr geehrter Herr Krüger,
+in Ihrem aktuellen Finanzreport finden Sie alle Informationen rund um Ihre Konten und Ihr Depot.
+Für Fragen zum Finanzreport oder unseren Leistungen stehen Ihnen unsere Kundenbetreuer
+unter 04106 - 708 25 00 rund um die Uhr gerne zur Verfügung.
+
+Mit freundlichen Grüßen
+
+comdirect bank AG
+
+Aktuelle Informationen:
+
+Sie haben bereits ein comdirect Depot? Dann machen Sie jetzt den nächsten Schritt und lassen sich
+von unserer Online-Anwendung Bessere Geldanlage kostenlos einen professionellen
+Anlagevorschlag erstellen. Jetzt testen unter www.comdirect.de/bga
+Kostenloses CFD-Konto eröffnen und bis zu 500 Euro Trade-Guthaben sichern! Eröffnen Sie bis
+30.06.2015 ein CFD-Konto. Handeln Sie CFDs auf deutsche Aktien und deutsche Aktienindizes bis
+zum 31.12.2015 und Sie erhalten für 250 CFD-Trades ein 250 Euro Trade-Guthaben und ab 500
+CFD-Trades ein 500 Euro Trade-Guthaben. Mehr Informationen unter www.comdirect.de/cfd
+
+comdirect bank AG                                        USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 5 per 01.06.2015 - Seite 2
+Kundennummer 118 7285638
+
+Kontoübersicht               IBAN                                                                            Saldo in
+                                                                                                                  EUR
+Ihre aktuellen Salden        DE78 2004 1111 0728 5638 00
+                             DE40 2004 1111 0728 5638 05                                                     +428,36
+Girokonto                    DE65 2004 1111 0728 5638 40                                                 +10.000,00
+Tagesgeld PLUS-Konto
+Verrechnungskonto                                                                                               +0,98
+Depot                                                                                                  +406.823,52
+Visa-Karte 0946
+Gesamtsaldo 01.06.2015                                                                                          +0,00
+                                                                                                       +417.252,86
+
+Girokonto                                                          Dispositionskredit    girocard Tages-/Wochenlimit
+                                                                                  EUR 0            EUR 1.000/EUR 2.000
+
+Buchungstag Vorgang                        Auftraggeber/Empfänger  Buchungstext                         Ausgang
+                                           IBAN/BIC                                                      Eingang
+Valuta             Referenz                Klas Krueger                                                  +136,56
+                                           DE40200411110728563805                                        -131,00
+Alter Saldo 04.05.2015                     COBADEHDXXX                                                   +200,00
+                                           PE ANLEGERSERVICE GMBH
+06.05.2015         Übertrag/Überweisung                            Uebertrag auf Tagesgeld                +29,87
+06.05.2015         JO215126B5128542/2      PLANET ENERGY GMBH      PLUS-Konto
+                                                                   End-to-End-Ref.:                    +1.571,93
+                                           Renten Service          nicht angegeben                     -1.379,00
+
+22.05.2015         Übertrag/Überweisung    Klas Krueger            AUSZAHLUNG SAUBERE                    +428,36
+22.05.2015         HY215142C3734114/8324   DE40200411110728563805  KRAFTWERKE 3 FUE
+                                           COBADEHDXXX             R DAS GESCHAEFTSJAHR 2014
+                                                                   End-to-End-Ref.:
+                                                                   20120365
+
+25.05.2015         Übertrag/Überweisung                            AUSZAHLUNG GENUSSRECHTE III
+25.05.2015         I921514575659387/4568
+                                                                   DER PLA                  NET
+
+                                                                   ENERGY GMBH FUER DAS
+
+                                                                   GESCHAEFTS                    JAHR
+
+                                                                   2014
+
+                                                                   End-to-End-Ref.:
+
+                                                                   20060338
+
+29.05.2015         Übertrag/Überweisung                            97050220438K00711 RV-RENTE
+29.05.2015         IF215142B5118861/26183                          06.2015
+                                                                   End-to-End-Ref.:
+                                                                   PANR97050220438K00711
+
+01.06.2015         Übertrag/Überweisung                            Uebertrag auf Tagesgeld
+01.06.2015         HG215150E5557558/2                              PLUS-Konto
+                                                                   End-to-End-Ref.:
+                                                                   nicht angegeben
+
+Neuer Saldo 01.06.2015
+
+Tagesgeld PLUS-Konto
+
+Buchungstag Vorgang                        Auftraggeber/Empfänger  Buchungstext                         Ausgang
+                                           IBAN/BIC                                                      Eingang
+Valuta             Referenz
+                                                                                                       +5.469,00
+Alter Saldo 04.05.2015
+
+comdirect bank AG                                                                                USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 5 per 01.06.2015 - Seite 3
+Kundennummer 118 7285638
+
+Buchungstag        Vorgang                Auftraggeber/Empfänger    Buchungstext                          Ausgang
+Valuta             Referenz               IBAN/BIC                                                        Eingang
+                                          Klas Krueger              Uebertrag auf Tagesgeld               +131,00
+06.05.2015         Kontoübertrag          DE78200411110728563800    PLUS-Konto                            +290,00
+06.05.2015         JO215126B5128542/1     COBADEHDXXX               End-to-End-Ref.:
+                                                                    nicht angegeben                       +887,00
+                                          Klas Krueger
+20.05.2015         Kontoübertrag          DE65200411110728563840    Uebertrag auf Tagesgeld             +1.379,00
+20.05.2015         J8215139J5855647/1     COBADEHDXXX               PLUS-Konto,                             +44,00
+                                                                    Procter Dividende
+                                          Klas Krueger              End-to-End-Ref.:                    +1.800,00
+                                          DE65200411110728563840    nicht angegeben                    +10.000,00
+                                          COBADEHDXXX
+21.05.2015         Kontoübertrag                                    Uebertrag auf Tagesgeld               Ausgang
+21.05.2015         II215141H4530943/1     Klas Krueger              PLUS-Konto                            Eingang
+                                          DE78200411110728563800    Divid. v. SAP u. Air Liquide
+                                          COBADEHDXXX               End-to-End-Ref.:                          +0,75
+                                                                    nicht angegeben                       +289,99
+                                          Klas Krueger
+01.06.2015         Kontoübertrag          DE65200411110728563840    Uebertrag auf Tagesgeld                -290,00
+01.06.2015         HG215150E5557558/1     COBADEHDXXX               PLUS-Konto
+                                                                    End-to-End-Ref.:                      +451,34
+                                          KLAS KRUGER HILLE KRUGER  nicht angegeben
+
+01.06.2015         Kontoübertrag                                    Uebertrag auf Tagesgeld
+01.06.2015         HG215150E5557632/1
+                                                                    PLUS-Konto                    Air
+
+                                                                    Liquide
+
+                                                                    End-to-End-Ref.:
+
+                                                                    nicht angegeben
+
+01.06.2015         Übertrag/Überweisung                             Ubertrag auf Pluskonto
+01.06.2015         IE215152C5427262/7382                            End-to-End-Ref.:
+                                                                    nicht angegeben
+
+Neuer Saldo 01.06.2015
+
+Verrechnungskonto
+
+Buchungstag        Vorgang                Auftraggeber/Empfänger    Buchungstext
+Valuta             Referenz               IBAN/BIC
+                                                                    ERTRAEGNISGUTSCHRIFT VOM
+Alter Saldo        04.05.2015             Klas Krueger
+                                          DE40200411110728563805    15.05.15
+18.05.2015         Kupon                  COBADEHDXXX
+19.05.2015         3KE15135K3058064/5
+
+                                                                    DEPOTBESTAND:           675,000
+
+                                                                    PROCTER GAMBLE
+
+                                                                    852062            USD 0,6629
+
+                                                                    Abr.Betrag Brutto 333,98 EUR
+
+                                                                    Steuerabzug 43,99- EUR
+
+20.05.2015         Übertrag/Überweisung                             Uebertrag auf Tagesgeld
+20.05.2015         J8215139J5855647/2                               PLUS-Konto,
+                                                                    Procter Dividende
+                                                                    End-to-End-Ref.:
+                                                                    nicht angegeben
+
+20.05.2015         Kupon                                            ERTRAEGNISGUTSCHRIFT VOM
+20.05.2015         04E1514012527625/5
+                                                                    20.05.15
+
+                                                                    DEPOTBESTAND:           301,000
+
+                                                                    AIR LIQUIDE PR. FID. 5395
+
+                                                                    904297            EUR 2,55
+
+                                                                    Abr.Betrag Brutto 537,28 EUR
+
+                                                                    Steuerabzug 85,94- EUR
+
+comdirect bank AG                                                                                      USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 5 per 01.06.2015 - Seite 4
+Kundennummer 118 7285638
+
+Buchungstag        Vorgang               Auftraggeber/Empfänger             Buchungstext                       Ausgang
+Valuta             Referenz              IBAN/BIC                                                              Eingang
+                                                                            ERTRAEGNISGUTSCHRIFT VOM           +435,64
+21.05.2015         Kupon                 Klas Krueger
+21.05.2015         04E1514111906015/5    DE40200411110728563805             21.05.15                            -887,00
+                                         COBADEHDXXX                                                             +44,26
+                                                                            DEPOTBESTAND:          550,000
+                                         Klas Krueger                                                             -44,00
+                                         DE40200411110728563805             SAP SE O.N.                            +0,98
+                                         COBADEHDXXX
+                                                                            716460            EUR 1,10
+
+                                                                            Abr.Betrag Brutto 605,00 EUR
+
+                                                                            Steuerabzug 169,36- EUR
+
+21.05.2015         Übertrag/Überweisung                                     Uebertrag auf Tagesgeld
+21.05.2015         II215141H4530943/2                                       PLUS-Konto
+                                                                            Divid. v. SAP u. Air Liquide
+                                                                            End-to-End-Ref.:
+                                                                            nicht angegeben
+
+01.06.2015         Kupon                                                    ERTRAEGNISGUTSCHRIFT VOM
+20.05.2015         1IE1515014209081/5
+                                                                            01.06.15
+
+                                                                            DEPOTBESTAND:          301,000
+
+                                                                            AIR LIQUIDE PR. FID. 5395
+
+                                                                            904297            EUR 0,25
+
+                                                                            Abr.Betrag Brutto 52,67 EUR
+
+                                                                            Steuerabzug 8,41- EUR
+
+01.06.2015         Übertrag/Überweisung                                     Uebertrag auf Tagesgeld
+01.06.2015         HG215150E5557632/2
+                                                                            PLUS-Konto                    Air
+
+                                                                            Liquide
+
+                                                                            End-to-End-Ref.:
+
+                                                                            nicht angegeben
+
+Neuer Saldo 01.06.2015
+
+Visa-Karte 0946                                                          Visa Limit        Verfügungslimit am Geldautomat
+                                                                 EUR 500/Woche                                       EUR 600/Tag
+
+Buchungstag        Vorgang               Auftraggeber/Empfänger             Buchungstext                       Ausgang
+Valuta             Referenz              IBAN/BIC                                                              Eingang
+
+Alter Saldo        04.05.2015                                                                                      +0,00
+
+Neuer Saldo        01.06.2015                                                                                      +0,00
+
+Depot                                  Anzahl/Nominal letzter Kurs Währung            EUR            EUR                      EUR
+                                                                                              Kaufwert         Gewinn/Verlust
+Depotbestand                                                                   Kurswert
+Bezeichnung                                                                 Stückzinsen
+
+A0Q4DC                                   500,000  70,637         EUR          35.318,50       27.594,00        +7.724,50
+NESTLE NAM.                                                                         +0,00
+                   SF-,10
+                                                                              16.965,00
+A0TSC4                                   10.000,000 169,650      EUR            +151,45       11.400,00        +5.565,00
+GE CAP.EURO. 08/38
+                                                                              12.780,00
+A1C90N                                   10.000,000 127,800      EUR            +120,83       10.524,00        +2.256,00
+HDLBGCEM.FIN.LU.NTS 10/20
+                                                                              12.095,60
+A1PGWA                                   11.000,000 109,960      EUR            +187,53       10.877,90        +1.217,70
+DAIMLER AG.MTN 12/22
+                                                                              42.167,50
+BASF11                                   500,000  84,335         EUR                +0,00     40.707,17        +1.460,33
+BASF SE NA O.N.
+
+comdirect bank AG                                                                                              USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 5 per 01.06.2015 - Seite 5
+Kundennummer 118 7285638
+
+Depotbestand                                             EUR                                     EUR         EUR
+
+Bezeichnung                 Anzahl/Nominal letzter Kurs Währung Kurswert                         Kaufwert Gewinn/Verlust
+                                                                                    Stückzinsen
+
+716460                      550,000              67,524  EUR 37.138,20                           24.712,35   +12.425,85
+SAP SE O.N.                                                              +0,00
+
+850388                      790,000              48,539  EUR 38.345,81                           33.752,31   +4.593,50
+BK NOVA SCOTIA                                                           +0,00
+
+851144                      1.500,000            24,956  EUR 37.434,00                           26.036,01   +11.397,99
+GENL EL. CO.                                                             +0,00
+                   DL -,06
+
+852062                      675,000              72,166  EUR 48.712,05                           40.081,88   +8.630,17
+PROCTER GAMBLE                                                           +0,00
+
+852549                      450,000              77,836  EUR 35.026,20                           33.605,43   +1.420,77
+EXXON MOBIL CORP.                                                        +0,00
+
+878841                      650,000              26,705  EUR 17.358,25                           8.524,75    +8.833,50
+CISCO SYSTEMS DL-,001                                                    +0,00
+
+904278                      400,000              94,514  EUR 37.805,60                           14.000,00   +23.805,60
+NOVARTIS NAM. SF 0,50                                                    +0,00
+
+904297                      301,000 117,000              EUR 35.217,00                           16.724,17   +18.492,83
+AIR LIQUIDE PR. FID. 5395                                                +0,00
+
+Gesamtkurswert                                           406.363,71                              298.539,97  +107.823,74
+Stückzinsen gesamt                                           +459,81
+Gesamtwert
+                                                         406.823,52
+
+Die Kaufwerte und damit die Gesamtbewertung in der Depotübersicht stellt lediglich eine vereinfachte Gewinn/Verlust-Rechnung
+dar. Steuerliche Gesichtspunkte werden bei dieser Darstellung nicht berücksichtigt.
+
+Steuerübersicht1                                                                                                    EUR
+
+Steuerliche Daten                                                                                            -4.352,79
+Gewinne/Verluste aus Aktien (Verrechnungssaldo)                                                              +8.539,64
+Gewinne/Verluste Sonstige (Verrechnungssaldo)
+                                                                                                                572,00
+Eingereichter Freibetrag                                                                                        572,00
+In Anspruch genommener Freibetrag
+Verbleibender Freibetrag                                                                                            0,00
+Anrechenbare ausländische Quellensteuer                                                                             0,00
+
+Abgeführte Kapitalertragsteuer                                                                                1.133,87
+Abgeführter Solidaritätszuschlag                                                                                  62,29
+Abgeführte Kirchensteuer
+Angerechnete ausländische Quellensteuer                                                                         101,99
+1 Dies ist keine Steuerbescheinigung.                                                                           832,54
+
+comdirect bank AG                                                                                            USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 5 per 01.06.2015 - Seite 6
+Kundennummer 118 7285638
+
+Zinsübersicht
+
+Girokonto                                                                8,95 % p. a. (gültig ab: 23.09.2014)
+Zinssatz für die Inanspruchnahme des Dispositionskredites:              13,45 % p. a. (gültig ab: 23.09.2014)
+Zinssatz für geduldete Überziehungen:
+
+Verrechnungskonto / Tagesgeld PLUS-Konto / O&F-Konto                    13,45 % p. a. (gültig ab: 23.09.2014)
+Zinssatz für geduldete Überziehungen:
+
+Zinsgleitklausel für variable Sollzinssätze:
+
+Die Bank wird variable Sollzinssätze entsprechend den Änderungen des Hauptrefinanzierungszinssatzes der Europäischen Zentralbank (nachfolgend
+EZB-Zinssatz) nach folgender Maßgabe anpassen: Sofern am letzten Bankarbeitstag vor dem 15. eines Kalendermonats von der Bank eine Erhöhung des
+EZB-Zinssatzes um mindestens 0,25 Prozentpunkte gegenüber dem EZB-Zinssatz im Monat der letzten Zinsanpassung festgestellt wird, erhöht die Bank den
+variablen Sollzinssatz entsprechend. Die Bank verpflichtet sich dagegen zur Senkung des variablen Sollzinssatzes um die Veränderung des EZB-Zinssatzes,
+wenn der EZB-Zinssatz um mindestens 0,25 Prozentpunkte gesunken ist. Die Zinsanpassungen werden 5 Bankarbeitstage nach dem 15. eines Kalendermonats ohne
+gesonderte Erklärung gegenüber dem Kontoinhaber bei der comdirect bank AG wirksam. Die comdirect bank AG wird den Kontoinhaber in regelmäßigen
+Zeitabständen im Finanzreport unterrichten. Der Kontoinhaber kann die Höhe des EZB-Zinssatzes jederzeit auf der Webseite der comdirect bank AG bzw. in anderen
+öffentlich zugänglichen Medien (insbesondere www.bundesbank.de) einsehen.
+
+Wichtige Hinweise:
+
+1. Ihre individuellen Vergünstigungen
+
+Vergünstigungen                                             Gültigkeit
+
+Kostenlose Depotführung (5,85 EUR pro Quartal gespart)      01.04.2015 bis 30.06.2015
+
+Details zu Ihren persönlichen Vergünstigungen können Sie bei www.comdirect.de im Persönlichen Bereich unter Verwaltung >
+Depot & Trading > Vergünstigungen einsehen. Es gilt das aktuelle Preis- und Leistungsverzeichnis.
+
+2. Einwendungen zu Konto- und Depotbuchungen
+Sollten Sie Fragen oder Einwendungen zu den Konto- und Depotbuchungen haben, bitten wir Sie, uns dies innerhalb sechs
+Wochen nach Erhalt des Finanzreportes unter Angabe Ihrer Kundennummer mitzuteilen. Ihre schriftliche Einwendung richten Sie
+bitte an die comdirect bank AG, Innenrevision, 25449 Quickborn.
+
+3. Ihre Kontodisposition
+Der Kontostand berücksichtigt nicht die Valuta (Wertstellung) der einzelnen Buchungen. Das bedeutet, dass der angezeigte
+Kontostand nicht dem tatsächlichen Kontoguthaben entsprechen muss und bei Verfügungen möglicherweise Zinsen für die
+Inanspruchnahme einer eingeräumten oder geduldeten Kontoüberziehung anfallen können. Bitte berücksichtigen Sie bei Ihrer
+Disposition daher ggf. die Wertstellungen der Kontoumsätze der letzten Tage.
+
+4. Übersicht Ihrer Kontodaten
+
+- Girokonto:                   DE78 2004 1111 0728 5638 00
+
+- Tagesgeld PLUS-Konto:        DE40 2004 1111 0728 5638 05
+
+- Verrechnungskonto:           DE65 2004 1111 0728 5638 40
+
+BIC:                           COBADEHDXXX
+
+comdirect bank AG                                                                      USt-ID: DE 812 279 461
+25449 Quickborn
+

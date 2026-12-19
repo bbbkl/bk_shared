@@ -1,0 +1,422 @@
+comdirect bank AG, 25449 Quickborn 118 72 010  Telefon:  04106 - 708 25 00
+                                               Telefax:
+Herrn                                           E-Mail:  04106 - 708 25 85
+Klas Krüger
+Uferstr. 2                                               www.comdirect.de/kontakt
+26135 Oldenburg
+                                                         (E-Mail über Kontaktformular)
+
+                                               Kundennummer: 118 7285638
+
+Finanzreport Nr. 9 per 03.10.2017
+
+Sehr geehrter Herr Krüger,
+
+in Ihrem aktuellen Finanzreport finden Sie alle Informationen rund um Ihre Konten und Ihr
+Depot.
+Für Fragen zum Finanzreport oder unseren Leistungen stehen Ihnen unsere Kundenbetreuer
+telefonisch unter 04106 - 708 25 00 rund um die Uhr gerne zur Verfügung.
+
+Mit freundlichen Grüßen
+
+comdirect bank AG
+
+Aktuelle Informationen:
+
+Attraktive Gewinne bei den Top-Preis ETFs: Investieren Sie bis 30.11.2017 in einen der 90
+Top-Preis ETFs und nehmen Sie automatisch am comdirect Gewinnspiel teil. Es werden je drei
+Apple iPad, Leica Sofortbildkameras und Fitbit Fitnesstracker verlost. Weitere Informationen
+und Bedingungen zum Gewinnspiel finden Sie unter www.comdirect.de/ETF-Gewinnspiel
+Jetzt bringt mehr noch mehr: Ab sofort Wertpapiere von anderen Banken zu comdirect
+übertragen und bis 15.10.2017 bis zu 1.000 Euro Übertragsprämie sichern. Alle Details unter:
+www.comdirect.de/depotuebertrag
+
+comdirect bank AG                                        USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 9 per 03.10.2017 - Seite 2
+Kundennummer 118 7285638
+
+Kontoübersicht                              IBAN                                                         Saldo in
+                                                                                                              EUR
+Ihre aktuellen Salden                       DE78 2004 1111 0728 5638 00
+                                            DE40 2004 1111 0728 5638 05                                  +729,33
+Girokonto                                   DE65 2004 1111 0728 5638 40                               +5.100,23
+Tagesgeld PLUS-Konto
+Verrechnungskonto                                                                                          +12,27
+Depot                                                                                              +497.130,38
+Visa-Karte 0946
+Gesamtsaldo 03.10.2017                                                                                      +0,00
+
+                                                                                                   +502.972,21
+
+Girokonto                                                          Dispositionskredit       girocard Tages-/Wochenlimit
+                                                                                     EUR 0             EUR 1.000/EUR 2.000
+
+Buchungstag Vorgang         Auftraggeber/Empfänger  Buchungstext                                   Ausgang
+                            IBAN/BIC                                                               Eingang
+Valuta       Referenz                               Hausgeld fuer lfd. Monat
+                                                    End-to-End-Ref.:
+Alter Saldo  01.09.2017                             angegeben                                      +1.302,07
+04.09.2017                                                                                            -548,00
+04.09.2017   Übertrag/Über  Grossmann Immobilien
+             weisung        DE90280501000000808964                                          nicht
+08.09.2017   IE21724704414  SLZODE22XXX
+08.09.2017   177/2
+
+29.09.2017   Übertrag/Über  Klas Krueger            Uebertrag auf Tagesgeld PLUS-Konto             -754,00
+29.09.2017   weisung        DE40200411110728563805  End-to-End-Ref.:
+             IB21725190750  COBADEHDXXX             angegeben                               nicht
+02.10.2017   275/2
+02.10.2017
+             Übertrag/Über  Renten Service          97050220438K00711 RV-RENTE 10.2017             +1.697,26
+02.10.2017   weisung                                End-to-End-Ref.:
+02.10.2017   IF217268B4908                          PANR97050220438K00711
+             724/4218
+03.10.2017
+03.10.2017   Übertrag/Über  Hille und Klas Krueger  Enkelfuehrerscheine                            -200,00
+             weisung        DE10280501004587351323  End-to-End-Ref.:
+             GQ2172750464   SLZODE22XXX             angegeben                               nicht
+             1092/2
+
+             Übertrag/Über  Klas Krueger            Fortsetzung Hauszinsen                         -220,00
+             weisung        DE64280501004587150725  End-to-End-Ref.:
+             GQ2172750460   SLZODE22XXX             angegeben                               nicht
+             7925/2
+
+             Übertrag/Über  Grossmann Immobilien    Hausgeld fuer lfd. Monat                       -548,00
+             weisung        DE90280501000000808964  End-to-End-Ref.:
+             H821727630707  SLZODE22XXX             angegeben                               nicht
+             440/2
+
+Neuer Saldo 03.10.2017                                                                             +729,33
+
+Tagesgeld PLUS-Konto
+
+Buchungstag Vorgang         Auftraggeber/Empfänger  Buchungstext                                      Ausgang
+                            IBAN/BIC                                                                   Eingang
+Valuta       Referenz
+                                                                                                   +20.300,00
+Alter Saldo 01.09.2017
+
+comdirect bank AG                                                                           USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 9 per 03.10.2017 - Seite 3
+Kundennummer 118 7285638
+
+Buchungstag Vorgang          Auftraggeber/Empfänger  Buchungstext                                 Ausgang
+                             IBAN/BIC                                                              Eingang
+Valuta       Referenz
+                                                                                                     +36,00
+08.09.2017   Kontoübertrag   Klas Krueger            Uebertrag auf Tagesgeld PLUS-Konto  nicht     +754,00
+08.09.2017   IB21725190749   DE65200411110728563840  End-to-End-Ref.:                    nicht   +1.910,00
+             947/1           COBADEHDXXX             angegeben                           nicht  -23.000,00
+08.09.2017                                                                               nicht   +5.078,00
+08.09.2017   Kontoübertrag   Klas Krueger            Uebertrag auf Tagesgeld PLUS-Konto  nicht
+             IB21725190750   DE78200411110728563800  End-to-End-Ref.:                    nicht       +22,00
+08.09.2017   275/1           COBADEHDXXX             angegeben                                         +0,23
+08.09.2017
+             Übertrag/Über   KLAS KRUGER HILLE       Ubertrag auf Pluskonto                      +5.100,23
+11.09.2017   weisung         KRUGER                  End-to-End-Ref.:
+11.09.2017   IK217251F0812                           angegeben
+             863/4964
+15.09.2017
+15.09.2017   Übertrag/Über   Klas Krueger            Uebertrag auf Verrechnungskonto
+             weisung         DE65200411110728563840  End-to-End-Ref.:
+18.09.2017   HX217254F4022   COBADEHDXXX             angegeben
+18.09.2017   860/2
+
+29.09.2017   Kontoübertrag   Klas Krueger            Uebertrag auf Tagesgeld PLUS-Konto
+30.09.2017   IH217258H5625   DE65200411110728563840  End-to-End-Ref.:
+             871/1           COBADEHDXXX             angegeben
+
+             Kontoübertrag   Klas Krueger            Uebertrag auf Tagesgeld PLUS-Konto
+             GQ217261H071    DE65200411110728563840  End-to-End-Ref.:
+             7436/1          COBADEHDXXX             angegeben
+
+             Kontoabschluss                          Abschluss Zinsen Kto 728563805EUR
+             22E17272L4432
+             753/8067                                von 30.06.2017 bis 30.09.2017
+
+                                                     Habenzinsen
+
+                                                     0,010% ab 30.06. 0,20 EUR
+
+                                                     0,010% ab 14.08. 0,10 EUR
+
+                                                     vom 30.06.2017 bis 30.09.2017
+
+                                                     Kapitalertragsteuer 0,07- EUR
+
+                                                     Solidaritätszuschlag 0,00 EUR
+
+                                                     Kirchensteuer   0,00 EUR
+
+                                                     Abschlussrechnung 0,23 EUR
+
+                                                     Saldo nach Abschluss
+
+                                                     5.100,23 EUR
+
+Neuer Saldo 03.10.2017
+
+Verrechnungskonto
+
+Buchungstag Vorgang          Auftraggeber/Empfänger  Buchungstext                                  Ausgang
+                             IBAN/BIC                                                               Eingang
+Valuta       Referenz
+                                                                                                        +0,31
+Alter Saldo  01.09.2017                              STEUERERSTATTUNG VOM 06.09.17                    +35,83
+
+07.09.2017   Kupon                                   DEPOTBESTAND:            930,000                 -36,00
+01.08.2017   3GE17249K280
+             3382/2                                                                             +23.000,00
+                                                     BK NOVA SCOTIA
+
+                                                     850388         CAD 0,74
+
+08.09.2017   Übertrag/Über   Klas Krueger            Uebertrag auf Tagesgeld PLUS-Konto  nicht
+08.09.2017   weisung         DE40200411110728563805  End-to-End-Ref.:
+             IB21725190749   COBADEHDXXX             angegeben
+11.09.2017   947/2
+11.09.2017
+             Kontoübertrag Klas Krueger              Uebertrag auf Verrechnungskonto
+                                                     End-to-End-Ref.:
+             HX217254F4022 DE40200411110728563805    angegeben                           nicht
+
+             860/1           COBADEHDXXX
+
+comdirect bank AG                                                                        USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 9 per 03.10.2017 - Seite 4
+Kundennummer 118 7285638
+
+Buchungstag Vorgang         Auftraggeber/Empfänger  Buchungstext                                       Ausgang
+                            IBAN/BIC                                                                    Eingang
+Valuta       Referenz                                                                               +35.090,52
+                                                                                                    -29.497,56
+11.09.2017   Wertpapiere                            CISCO SYSTEMS DL-,001                             -9.921,12
+13.09.2017   1UE1725512138                          WPKNR: 878841 ISIN: US17275R1023                  -3.311,64
+             882/9                                  Abr.Betrag Brutto 37.018,96 EUR                 -10.729,14
+                                                    Steuerabzug 1.928,44- EUR                           +259,57
+11.09.2017   Wertpapiere
+13.09.2017   1UE1725512139                          LINDT SPRUENGLI PS SF 10                            +188,12
+             893/2                                  WPKNR: 870503 ISIN: CH0010570767
+11.09.2017                                                                                            -5.078,00
+13.09.2017   Wertpapiere                            GENL EL. CO. DL -,06                                  +33,38
+             1UE1725512142                          WPKNR: 851144 ISIN: US3696041033                      -22,00
+11.09.2017   068/2                                                                                        +12,27
+13.09.2017                                          EXXON MOBIL CORP.
+             Wertpapiere                            WPKNR: 852549 ISIN: US30231G1022
+11.09.2017   1UE1725512142
+13.09.2017   249/2                                  NOVARTIS NAM. SF 0,50
+                                                    WPKNR: 904278 ISIN: CH0012005267
+12.09.2017   Wertpapiere
+13.09.2017   1UE1725512142                          ERTRAEGNISGUTSCHRIFT VOM 11.09.17
+             994/2
+                                                    DEPOTBESTAND:                 550,000
+             Kupon
+             1UE17254K2931                          EXXON MOBIL CORP.
+             216/5
+
+                                                    852549        USD 0,77
+
+                                                    Abr.Betrag Brutto 298,95 EUR
+
+                                                    Steuerabzug 39,38- EUR
+
+12.09.2017   Kupon                                  ERTRAEGNISGUTSCHRIFT VOM 12.09.17
+12.09.2017   10E1725514824
+             332/5                                  DEPOTBESTAND:                 11000,000
+
+                                                    DAIMLER AG.MTN 12/22
+
+                                                    A1PGWA        EUR 2,375
+
+                                                    Abr.Betrag Brutto 261,25 EUR
+
+                                                    Steuerabzug 73,13- EUR
+
+15.09.2017   Übertrag/Über  Klas Krueger            Uebertrag auf Tagesgeld PLUS-Konto       nicht
+15.09.2017   weisung        DE40200411110728563805  End-to-End-Ref.:
+             IH217258H5625  COBADEHDXXX             angegeben
+18.09.2017   871/2
+13.09.2017
+             Kupon                                  STEUERERSTATTUNG VOM 15.09.17
+             3SE17258K2819
+             924/2                                  DEPOTBESTAND:                 900,000
+
+                                                    BK NOVA SCOTIA
+
+                                                    850388        CAD 0,76
+
+18.09.2017   Übertrag/Über  Klas Krueger            Uebertrag auf Tagesgeld PLUS-Konto       nicht
+18.09.2017   weisung        DE40200411110728563805  End-to-End-Ref.:
+             GQ217261H071   COBADEHDXXX             angegeben
+             7436/2
+
+Neuer Saldo 03.10.2017
+
+Visa-Karte 0946                                                       Visa Limit  Verfügungslimit am Geldautomat
+                                                           EUR 1.000/Monat                                     EUR 600/Tag
+Buchungstag Vorgang         Auftraggeber/Empfänger
+                            IBAN/BIC                Buchungstext                                                      Ausgang
+                                                                                                                       Eingang
+Valuta       Referenz
+                                                                                                                           +0,00
+Alter Saldo  01.09.2017                                                                                                    +0,00
+Neuer Saldo  03.10.2017
+
+comdirect bank AG                                                                            USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 9 per 03.10.2017 - Seite 5
+Kundennummer 118 7285638
+
+Depot
+
+Depotbestand                Anzahl/Nominal   letzter Währung             EUR         EUR                                      EUR
+Bezeichnung                                     Kurs                          Kaufwert                       Gewinn/Verlust
+                                                                 Kurswert
+                                                              Stückzinsen
+
+A0Q4DC                      500,000          71,999   EUR     35.999,50       27.594,00                       +8.405,50
+NESTLE NAM.                                           EUR           +0,00     10.524,00                       +1.333,50
+                   SF-,10                             EUR                     10.877,90                       +1.185,80
+                                                      EUR     11.857,50       40.707,17                       +4.267,83
+A1C90N                      10.000,000       118,575  EUR           +0,00     34.539,30                      +10.367,10
+HDLBGCEM.FIN.LU.NTS 10/20                             EUR                     24.712,35                      +26.904,60
+                                                      EUR     12.063,70       10.900,45
+A1PGWA                      11.000,000       109,670  EUR         +15,03                                         +657,39
+DAIMLER AG.MTN 12/22                                  EUR                      2.812,00                          +982,35
+                                                      EUR     44.975,00       37.723,84                      +11.506,16
+BASF11                      500,000          89,950   EUR           +0,00     35.925,02                       +5.850,98
+BASF SE NA O.N.                                       EUR                     35.628,34                      +11.537,66
+                                                      EUR     44.906,40       44.402,43                        -2.739,03
+579043                      900,000          49,896   EUR           +0,00     29.435,16                          -239,35
+FUCHS PETROL.SE VZO O.N.                              EUR                     24.695,00                      +15.750,35
+                                                              51.616,95       16.724,17                      +14.143,38
+716460                      550,000          93,849                 +0,00
+SAP SE O.N.
+                                                              11.557,84
+850133                      112,000          103,195                +0,00
+AIR LIQUIDE INH. EO 5,50
+                                                               3.794,35
+850133                      37,000           102,550                +0,00
+AIR LIQUIDE INH. EO 5,50
+                                                              49.230,00
+850388                      900,000          54,700                 +0,00
+BK NOVA SCOTIA
+                                                              41.776,00
+851144                      2.000,000        20,888                 +0,00
+GENL EL. CO.
+                   DL -,06                                    47.166,00
+                                                                    +0,00
+852062                      600,000          78,610
+PROCTER GAMBLE                                                41.663,40
+                                                                    +0,00
+852549                      600,000          69,439
+EXXON MOBIL CORP.                                             29.195,81
+                                                                    +0,00
+870503                      6,000 4.865,969
+LINDT SPRUENGLI PS SF 10                                      40.445,35
+                                                                    +0,00
+904278                      550,000          73,537
+NOVARTIS NAM. SF 0,50                                         30.867,55
+                                                                    +0,00
+904297                      301,000          102,550
+AIR LIQUIDE PR. FID. 5395
+
+Gesamtkurswert                                                497.115,35      387.201,13                     +109.914,22
+Stückzinsen gesamt                                                  +15,03
+Gesamtwert
+                                                              497.130,38
+
+Die Kaufwerte und damit die Gesamtbewertung in der Depotübersicht stellt lediglich eine vereinfachte
+Gewinn/Verlust-Rechnung dar. Steuerliche Gesichtspunkte werden bei dieser Darstellung nicht berücksichtigt.
+
+comdirect bank AG                                                             USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 9 per 03.10.2017 - Seite 6
+Kundennummer 118 7285638
+
+Steuerübersicht1                                                                                EUR
+                                                                                        +6.888,54
+Steuerliche Daten                                                                      +12.575,87
+Gewinne/Verluste aus Aktien (Verrechnungssaldo)
+Gewinne/Verluste Sonstige (Verrechnungssaldo)                                                   0,00
+                                                                                                0,00
+Eingereichter Freibetrag                                                                        0,00
+In Anspruch genommener Freibetrag                                                               0,00
+Verbleibender Freibetrag
+Anrechenbare ausländische Quellensteuer                                                   3.446,06
+                                                                                             189,40
+Abgeführte Kapitalertragsteuer                                                               309,99
+Abgeführter Solidaritätszuschlag
+Abgeführte Kirchensteuer                                                                  1.342,53
+Angerechnete ausländische Quellensteuer
+
+1 Dies ist keine Steuerbescheinigung.
+
+Zinsübersicht
+
+Girokonto                                                                6,50 % p. a. (gültig ab: 03.04.2017)
+Zinssatz für die Inanspruchnahme des Dispositionskredites:              11,00 % p. a. (gültig ab: 03.04.2017)
+Zinssatz für geduldete Überziehungen:
+
+Verrechnungskonto/Tagesgeld PLUS-Konto/O&F-Konto                        11,00 % p. a. (gültig ab: 03.04.2017)
+Zinssatz für geduldete Überziehungen:
+
+Zinsgleitklausel für variable Sollzinssätze:
+Die Bank wird variable Sollzinssätze entsprechend den Änderungen des Hauptrefinanzierungszinssatzes der Europäischen Zentralbank
+(nachfolgend EZB-Zinssatz) nach folgender Maßgabe anpassen: Sofern am letzten Bankarbeitstag vor dem 15. eines Kalendermonats von der
+Bank eine Erhöhung des EZB-Zinssatzes um mindestens 0,25 Prozentpunkte gegenüber dem EZB-Zinssatz im Monat der letzten Zinsanpassung
+festgestellt wird, erhöht die Bank den variablen Sollzinssatz entsprechend. Die Bank verpflichtet sich dagegen zur Senkung des variablen
+Sollzinssatzes um die Veränderung des EZB-Zinssatzes, wenn der EZB-Zinssatz um mindestens 0,25 Prozentpunkte gesunken ist. Die
+Zinsanpassungen werden 5 Bankarbeitstage nach dem 15. eines Kalendermonats ohne gesonderte Erklärung gegenüber dem Kontoinhaber bei
+der comdirect bank AG wirksam. Die comdirect bank AG wird den Kontoinhaber in regelmäßigen Zeitabständen im Finanzreport unterrichten.
+Der Kontoinhaber kann die Höhe des EZB-Zinssatzes jederzeit auf der Webseite der comdirect bank AG bzw. in anderen öffentlich zugänglichen
+Medien (insbesondere www.bundesbank.de) einsehen.
+
+Wichtige Hinweise
+
+1. Ihre individuellen Vergünstigungen
+
+Vergünstigungen                                             Gültigkeit
+
+Kostenlose Depotführung (5,85 EUR pro Quartal gespart)      01.07.2017 bis 30.09.2017
+
+Details zu Ihren persönlichen Vergünstigungen können Sie bei www.comdirect.de im Persönlichen Bereich unter Verwaltung >
+Depot & Trading > Vergünstigungen einsehen. Es gilt das aktuelle Preis- und Leistungsverzeichnis.
+
+2. Einwendungen gegen den Rechnungsabschluss
+Einwendungen wegen Unrichtigkeit oder Unvollständigkeit dieses Rechnungsabschlusses sind gem. Nr. 7.2 unserer allgemeinen
+Geschäftsbedingungen spätestens vor Ablauf von sechs Wochen nach Zugang des Rechnungsabschlusses zu erheben. Sofern
+Sie Ihre Einwendungen schriftlich geltend machen, richten Sie diese bitte unter Angabe Ihrer Kundennummer an die comdirect
+bank AG, Innenrevision, 25449 Quickborn. Es genügt die Absendung innerhalb der Sechs-Wochen-Frist. Das Unterlassen
+rechtzeitiger Einwendungen gilt als Genehmigung.
+
+comdirect bank AG                                                                      USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 9 per 03.10.2017 - Seite 7
+Kundennummer 118 7285638
+
+3. Ihre Kontodisposition
+Der Kontostand berücksichtigt nicht die Valuta (Wertstellung) der einzelnen Buchungen. Das bedeutet, dass der angezeigte
+Kontostand nicht dem tatsächlichen Kontoguthaben entsprechen muss und bei Verfügungen möglicherweise Zinsen für die
+Inanspruchnahme einer eingeräumten oder geduldeten Kontoüberziehung anfallen können. Bitte berücksichtigen Sie bei Ihrer
+Disposition daher ggf. die Wertstellungen der Kontoumsätze der letzten Tage.
+
+4. Hinweis zur Einlagensicherung
+Guthaben sind als Einlagen nach Maßgabe des Einlagensicherungsgesetzes entschädigungsfähig. Nähere Informationen
+können dem "Informationsbogen für den Einleger" entnommen werden. Diesen finden Sie unter www.comdirect.de/infobogen
+
+5. Übersicht Ihrer Kontodaten                IBAN                         BIC
+
+Girokonto                                    DE78 2004 1111 0728 5638 00 COBADEHDXXX
+
+Tagesgeld PLUS-Konto                         DE40 2004 1111 0728 5638 05
+
+Verrechnungskonto                            DE65 2004 1111 0728 5638 40
+
+comdirect bank AG                                                              USt-ID: DE 812 279 461
+25449 Quickborn
+

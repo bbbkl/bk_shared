@@ -1,0 +1,171 @@
+Finanzreport
+
+Herrn                          118 72 010  Postanschrift:
+Klas Krüger                                comdirect bank AG
+Kattowitzer Str. 5                         D-25449 Quickborn
+                                           BLZ: 200 411 11
+26127 Oldenburg
+                                           Kontonummer: 7285638
+
+Finanzreport Nr. 6 per 05.07.2002
+
+Aktuelle Mitteilungen
+
+Sehr geehrter Herr Krüger,
+
+nehmen Sie teil an unserer LiveTrading Sommeraktion: Bis zum 16. August 2002 zahlen Sie für den außerbörslichen Handel mit
+Optionsscheinen von Goldman Sachs keine Provision. Dieses Angebot gilt für alle Online-Orders im Wert von 500 bis 15.000 Euro.
+Informieren Sie sich unter www.comdirect.de und lassen Sie sich diese Gelegenheit nicht entgehen.
+Informieren Sie sich mit dem Chart Analyzer über die Entwicklung Ihrer Wertpapiere. Diesen haben wir für Sie völlig neu überarbeitet. Er
+bietet Ihnen jetzt neue Indikatoren, Intraday-Kurse mit historischem Chartverlauf, monatliche und wöchentliche Chartfrequenzen und
+vieles mehr. Das alles noch übersichtlicher und mit der Möglichkeit, Ihre persönlichen Einstellungen und Listen zu speichern.
+
+Mit freundlichen Grüßen
+
+Ihre comdirect bank
+
+Aktuelle Zinsen
+
+Tagesgeldkonto          0,-     1,400 %    Laufzeitkonto (Beispiele)                           3,100 %
+  Habenzinsen      5.000,-      1,550 %      Habenzinsen                                       4,400 %
+    ab EUR        25.000,-      1,750 %        6 Monate
+    ab EUR                                     5 Jahre                                         5,900 %
+    ab EUR                     13,000 %                                                        6,030 %
+                                           Wertpapierkredit                                    9,900 %
+Sollzinsen                                   Sollzinsen
+  Überziehung der Kreditlinie                  Zinssatz p.a.
+                                               - anfänglicher effektiver Jahreszins
+Aktuelle Salden                                Überziehung der Kreditlinie
+
+Tagesgeldkonto                                                                           EUR
+Depot
+Wertpapierkredit                                                               Soll / Haben
+Gesamtsaldo                                                                       +4.002,37
+
+                                                                               +141.670,35
+                                                                                        +0,00
+
+                                                                               +145.672,72
+
+Telefon: 01803 - 33 63 66, Fax: 01803 - 33 63 60, E-Mail: Info@comdirect.de
+Finanzreport Nr. 6 per 05.07.2002                                                                        EUR
+Kontonummer 7285638 - Seite 2
+                                                                                                 Soll / Haben
+Tagesgeldkonto                                                                                     +3.705,88
+                                                                                                       +62,39
+Umsätze                                                                                               +231,00
+                                                                                                         +3,10
+Alter Saldo                                   Buchungstag                 Valuta
+
+Kupon                                          12.06.2002               12.06.2002
+                                               27.06.2002               27.06.2002
+Kupon                                          05.07.2002               30.06.2002
+
+Abschluss
+
+RECHNUNGSABSCHLUSS KTO 7285638/00
+
+FUER DIE ZEIT 30.05.02 - 28.06.02
+
+SALDO VOR ABSCHL. 3.999,27H
+
+1,400%*HABENZINSEN bis 30.06. 4,38H
+
+P O R T O           1,28S
+
+SALDO NACH ABSCHL 4.002,37H
+
+DM 6,06. AW = Euro
+
+Neuer Saldo                                                                                      +4.002,37
+
+Depot
+
+Depotbestand                       Anzahl/Nominal letzter Kurs Währung    Kurswert   Kaufwert Gewinn/Verlust
+Bezeichnung                                                                3.670,00
+                                                                           7.170,00
+542190                               100,000   36,70 EUR                   9.617,85   3.320,00      +350,00
+    DEGUSSA AG AKTIEN O.N.           300,000   23,90 EUR                   4.812,50  13.200,00    -6.030,00
+                                     201,000   47,85 EUR                             16.838,81    -7.220,96
+695200                                50,000   96,25 EUR                     470,50   5.690,00
+    TUI AG AKTIEN O.N.                10,000   47,05 EUR                   4.717,50                 -877,50
+                                     150,000   31,45 EUR                   8.090,00     100,21      +370,29
+710000                               100,000   80,90 EUR                 12.825,00    1.739,93   +2.977,57
+    DAIMLERCHRYSLER AG NA O.N      1.500,000     8,55 EUR                  6.096,00   7.480,00      +610,00
+                                     200,000   30,48 EUR                   6.960,00  14.500,01    -1.675,01
+716460                               200,000   34,80 EUR                   7.314,00   8.940,00    -2.844,00
+    SAP AG ST O.N.                   345,000   21,20 EUR                 13.995,00    9.000,00    -2.040,00
+                                     900,000   15,55 EUR                   2.815,00  11.880,00    -4.566,00
+766400                                50,000   56,30 EUR                 12.325,00   16.490,20    -2.495,20
+    VOLKSWAGEN AG ST O.N.            850,000   14,50 EUR                 40.792,00    3.885,00    -1.070,00
+                                     400,000  101,98 EUR                             30.220,00   -17.895,00
+766403                                                                  141.670,35   40.328,00      +464,00
+    VOLKSWAGEN AG VZO O.N.
+
+840221
+    HANN.RUECKVER.AG NA O.N.
+
+850517
+    BP PLC SHARES DL -,25
+
+851144
+    GENL EL. CO. DL -,06
+
+852009              DL-,05
+    PFIZER INC.
+
+858185              EO-12
+    AEGON NV
+
+870737              EO-,06
+    NOKIA CORP.
+
+870747
+    MICROSOFT CORP. DL -,001
+
+878841
+    CISCO SYSTEMS
+
+978704
+    COMDIRECT EURO MONEY MKT.
+
+Gesamtbestand                                                                        183.612,16  -41.941,81
+
+Telefon: 01803 - 33 63 66, Fax: 01803 - 33 63 60, E-Mail: Info@comdirect.de
+Finanzreport Nr. 6 per 05.07.2002
+Kontonummer 7285638 - Seite 3
+
+Aufgelaufene Zinsabschlagsteuer¹
+
+Übersicht                                                                       EUR
+
+Eingereichter Freistellungsauftrag                                           870,00
+Gebuchte Zinsen/Erträge                                                      855,77
+Verbleibender Freibetrag                                                     408,23
+Abgeführte Zinsabschlagsteuer
+Abgeführter Solidaritätszuschlag                                                0,00
+Abgeführte Kapitalertragsteuer                                                  0,00
+                                                                                0,00
+
+¹ Dies ist keine Steuerbescheinigung. Bitte beachten Sie, dass ein ggf. von Ihnen eingereichter Freistellungsauftrag erst nach der ersten
+kapitalertragsteuerpflichtigen Buchung für Sie im Finanzreport ersichtlich wird.
+
+Am Ende des Finanzreports noch ein wichtiger Hinweis:
+
+1. Alle VISA-Kartenumsätze in Fremdwährung beinhalten 1,5% Entgelt für Auslandseinsatz.
+
+2. Sollten Sie Fragen oder Einwendungen zu den Konto- und Depotbuchungen haben, bitten wir Sie, uns dies innerhalb sechs Wochen
+      nach Erhalt des Finanzreports unter Angabe der Konto-/Depotnummer mitzuteilen. Ihre schriftliche Einwendung richten Sie bitte
+      an die comdirect bank AG, Innenrevision, 25449 Quickborn.
+
+3. Genehmigung von Belastungen aus Lastschriften
+      Haben Sie eine Belastungsbuchung aus einer Lastschrift, für die Sie dem Gläubiger eine Einzugsermächtigung erteilt haben, nicht
+      schon genehmigt, so müssen Sie Einwendungen gegen die im Saldo dieses Rechnungsabschlusses enthaltene Belastungsbuchung
+      spätestens vor Ablauf von sechs Wochen nach Zugang des Rechnungsabschlusses erheben. Sofern Sie Ihre Einwendung schriftlich
+      geltend machen, genügt die Absendung innerhalb der Sechs-Wochen-Frist. Das Unterlassen rechtzeitiger Einwendungen gilt als
+      Genehmigung der Belastungsbuchung.
+
+Bitte beachten Sie, dass der Rechnungsabschluss nach Ablauf der oben genannten Frist als genehmigt gilt.
+
+Telefon: 01803 - 33 63 66, Fax: 01803 - 33 63 60, E-Mail: Info@comdirect.de
+

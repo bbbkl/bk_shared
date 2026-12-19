@@ -1,0 +1,87 @@
+Jahr    Anzahl   Eingaenge (+)   Ausgaenge (-)        Saldo
+2012        12        2,481.46       -4,105.00    -1,623.54
+2014        12       11,980.50       -2,364.00     9,616.50
+2015         8        3,524.88       -2,130.00     1,394.88
+2016        10        2,164.18       -1,714.00       450.18
+2017         7        5,200.23       -2,049.00     3,151.23
+2018         1        1,753.93            0.00     1,753.93
+2019         4        4,500.11       -5,000.00      -499.89
+2020         5        2,442.34       -2,635.00      -192.66
+2021         4       21,950.79          -50.00    21,900.79
+2022         2        1,968.00       -2,990.79    -1,022.79
+2024         1        3,785.39            0.00     3,785.39
+2025         3            0.00         -299.80      -299.80
+Summe       69       61,751.81      -23,337.59    38,414.22
+
+Nicht zuordenbare 'Hille'-Zeilen (kein Betrag/Jahr in derselben Zeile): 136
+
+Details (Datei, Jahr, Betrag, Text):
+('20120202.txt', '2012', -210.0, '03.01.2012  Übertrag/Überweisung    HILLE U. KLAS KRÜGER                                       ')
+('20120301.txt', '2012', -520.0, '03.02.2012  Übertrag/Überweisung    HILLE U. KLAS KRÜGER      ENBKELFÜHRERSCHEINE            -5')
+('20120402.txt', '2012', -365.0, '05.03.2012  HS51206535452925/2      HILLE U. KLAS KRÜGER                                     -3')
+('20120502.txt', '2012', -680.0, 'HILLE U. KLAS KRÜGER      TO                             -680,00')
+('20120502.txt', '2012', 324.04, '03.04.2012  Übertrag/Überweisung   KLAS KRÜGER HILLE         ÜBERTRAG FÄLLIGER                 ')
+('20120502.txt', '2012', 610.0, '04.04.2012  IE212094L3142982/6734  KLAS KRÜGER HILLE         REST ÜBERTRAG FÄLLIGER            ')
+('20120604.txt', '2012', -320.0, 'HILLE U. KLAS KRÜGER      ÜBERTRAG AUF                   -320,00')
+('20120604.txt', '2012', -570.0, '04.05.2012  Übertrag/Überweisung    HILLE KRÜGER              ÜBERTRAG AUF TAGESGELD         -5')
+('20120801.txt', '2012', -220.0, '03.07.2012  Übertrag/Überweisung    HILLE U. KLAS KRÜGER      ENBKELFÜHRERSCHEINE            -2')
+('20120903.txt', '2012', 1547.42, 'HILLE U. KLAS KRÜGER                                  +1.547,42')
+('20121101.txt', '2012', -1000.0, '04.10.2012  HW51227842120572/2      HILLE U. KLAS KRÜGER                                   -1.0')
+('20121204.txt', '2012', -220.0, '05.11.2012  Übertrag/Überweisung    HILLE U. KLAS KRÜGER      ENBKELFÜHRERSCHEINE            -2')
+('20140203.txt', '2014', -220.0, '03.01.2014  Übertrag/Überweisung    Hille u. Klas Krueger     Enbkelfuehrerscheine             ')
+('20140502.txt', '2014', -220.0, '03.04.2014  Übertrag/Überweisung    Hille u. Klas Krueger     Enbkelfuehrerscheine             ')
+('20140603.txt', '2014', -200.0, 'Hille u. Klas Krueger                                        -200,00')
+('20140702.txt', '2014', 36.5, '03.06.2014         Übertrag/Überweisung    Hille u. Klas Krueger   Fortsetzg. Hauszinsen       ')
+('20140804.txt', '2014', -200.0, 'Hille u. Klas Krueger                                      -200,00')
+('20140902.txt', '2014', 106.0, '04.08.2014         Übertrag/Überweisung   Hille u. Klas Krueger                                ')
+('20140902.txt', '2014', 11815.0, '05.08.2014         JN214216K3941251/1      KLAS KRUGER HILLE KRUGER  Ubertrag auf Plus         ')
+('20141002.txt', '2014', -200.0, 'Hille u. Klas Krueger   End-to-End-Ref.:                    -200,00')
+('20141104.txt', '2014', -580.0, '02.10.2014         Übertrag/Überweisung    Hille u. Klas Krueger   Enbkelfuehrerscheine        ')
+('20150106.txt', '2014', -544.0, '03.12.2014         Übertrag/Überweisung    Hille u. Klas Krueger   Fortsetzg. Hauszinsen       ')
+('20150106.txt', '2014', 23.0, 'Klas Kruger Hille Kruger                                         +23,00')
+('20150203.txt', '2014', -200.0, 'Hille u. Klas Krueger     End-to-End-Ref.:                  -200,00')
+('20150303.txt', '2015', -200.0, 'Hille u. Klas Krueger   End-to-End-Ref.:                 -200,00')
+('20150505.txt', '2015', 1525.92, 'Hille Krueger              End-to-End-Ref.:                +1.525,92')
+('20150505.txt', '2015', 394.08, 'Hille u. Klas Krueger                                        +394,08')
+('20150804.txt', '2015', 1604.88, '03.07.2015         Übertrag/Überweisung    Hille u. Klas Krueger                               ')
+('20151002.txt', '2015', -615.0, '03.09.2015         Übertrag/Überweisung    Hille u. Klas Krueger   Fortsetzg. Hauszinsen       ')
+('20151103.txt', '2015', -200.0, 'Hille u. Klas Krueger   End-to-End-Ref.:              -200,00')
+('20151202.txt', '2015', -665.0, 'Hille Krueger           End-to-End-Ref.:              -665,00')
+('20160102.txt', '2015', -450.0, '03.12.2015         GR21533725615554/2      Hille u. Klas Krueger   End-to-End-Ref.:            ')
+('20160302.txt', '2016', -200.0, 'Hille u. Klas Krueger                                     -200,00')
+('20160404.txt', '2016', -576.0, '02.03.2016         HT216062B0223836/2    Hille u. Klas Krueger   Enbkelfuehrerscheine          ')
+('20160404.txt', '2016', 0.6, 'KLAS KRUGER HILLE KRUGER                                        +0,60')
+('20160503.txt', '2016', 1054.0, 'KLAS KRUGER HILLE KRUGER  Ubertrag auf Pluskonto           +1.054,00')
+('20160602.txt', '2016', -13.0, 'Hille Krueger                                                      -13,00')
+('20160704.txt', '2016', -200.0, 'Hille u. Klas Krueger                                      -200,00')
+('20160902.txt', '2016', -200.0, '15.08.2016         Kontoübertrag           Klas Krueger Hille Krueger                          ')
+('20161005.txt', '2016', -525.0, 'Hille und Klas Krueger  Fortsetzung Hauszinsen             -525,00')
+('20161102.txt', '2016', 874.58, 'Hille und Klas Krueger  Hausgeld f. lfd. Monat        +874,58')
+('20170101.txt', '2016', 235.0, 'KLAS KRUGER HILLE KRUGER  Ubertrag auf Plus               +235,00')
+('20170202.txt', '2017', -720.0, '02.01.2017         Übertrag/Überweisung    Hille und Klas Krueger  Enkelfuehrerscheine         ')
+('20170303.txt', '2017', -220.0, '28.02.2017         Übertrag/Überweisung   Hille und Klas Krueger  End-to-End-Ref.:             ')
+('20170901.txt', '2017', 100.0, 'Übertrag/Über   KLAS KRUGER HILLE       Ubertrag von A nach B                      +100,00')
+('20171003.txt', '2017', -200.0, '03.10.2017   Übertrag/Über  Hille und Klas Krueger  Enkelfuehrerscheine                        ')
+('20171003.txt', '2017', 5100.23, 'Übertrag/Über   KLAS KRUGER HILLE       Ubertrag auf Pluskonto                      +5.100,23')
+('20171101.txt', '2017', -200.0, 'Übertrag/Über  Hille und Klas Krueger  Enkelfuehrerscheine                        -200,00')
+('20171201.txt', '2017', -709.0, '01.12.2017   Übertrag/Über   Hille und Klas Krueger  angegeben                            nicht')
+('20181203.txt', '2018', 1753.93, '05.11.2018   Übertrag /      Hille Krueger                Ackerpacht                           ')
+('20190301.txt', '2019', -5000.0, '14.02.2019   Übertrag /      KLAS KRUGER HILLE                                                 ')
+('20190301.txt', '2019', 200.0, '15.02.2019   Übertrag /      KLAS KRUGER HILLE       Uebertrag auf Girokonto fuer Lesege  nicht')
+('20190701.txt', '2019', 0.11, '25.06.2019   Übertrag /      KLAS KRUGER HILLE       Ubertrag auf Pluskonto                    ')
+('20191101.txt', '2019', 4300.0, '01.11.2019   Übertrag /     KLAS KRUGER HILLE       End-to-End-Ref.:                    +4.300,')
+('20200302.txt', '2020', 100.95, '26.02.2020   Übertrag /     KLAS KRUGER HILLE       nicht angegeben                       +100,')
+('20200602.txt', '2020', -375.0, '741/1          KLAS KRUGER HILLE       End-to-End-Ref.:                         -375,00')
+('20200803.txt', '2020', -240.0, '03.07.2020   Übertrag /      KLAS KRUGER HILLE            Barausschuttung 2019 v. DI Plaza Fr  ')
+('20200803.txt', '2020', -2020.0, '03.07.2020   Überweisung     KRUGER                       ankfurter Allee, fur Hille           ')
+('20201102.txt', '2020', 2341.39, 'Übertrag /     KLAS KRUGER HILLE                                            +2.341,39')
+('20210301.txt', '2021', 6000.0, '18.02.2021   Übertrag /     KLAS KRUGER HILLE            nicht angegeben                       ')
+('20210601.txt', '2021', 9500.0, '01.06.2021                  KLAS KRUGER HILLE       nicht angegeben                      +9.500')
+('20211001.txt', '2021', 6450.79, '01.10.2021   Übertrag /     KLAS KRUGER HILLE       End-to-End-Ref.:                     +6.450')
+('20211231.txt', '2021', -50.0, '30.12.2021   Übertrag /      Klas Krueger Hille Krueger  Uebertrag                           -5')
+('20220301.txt', '2022', -2990.79, 'Übertrag /     KLAS KRUGER HILLE                                           -2.990,79')
+('20220801.txt', '2022', 1968.0, '25.07.2022   Übertrag /     Klas Krueger Hille Krueger   Uebertrag fuer Hilles Schenkung      +')
+('20240902.txt', '2024', 3785.39, '20.08.2024   Übertrag /    KLAS KRUGER HILLE             nicht angegeben                       ')
+('20250701.txt', '2025', -296.0, 'Taschengeld Hille                        -296,00')
+('20251001.txt', '2025', -1.9, '01.10.2025   1D2C21PU0HJ4    Verwaltungsgesellschaft mit  11877.103700 Krueger Hille Lastschr  ')
+('20251201.txt', '2025', -1.9, '01.12.2025   5Y2C21VC0HM     Verwaltungsgesellschaft mit  11877.103700 Krueger Hille Lastschr  ')

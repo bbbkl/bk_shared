@@ -1,0 +1,28 @@
+ACHTUNG - KORREKTUR 20.10.2026: Die Werte fuer 2025 sind FALSCH.
+Der Nestle-Storno vom 27.05.2025 (Brutto 336,69- EUR, Steuergutschrift
+57,99 EUR) wurde als weitere Gutschrift gezaehlt statt abgezogen.
+Richtig 2025: Dividenden netto 1.177,53 EUR, Kontozinsen netto 135,87 EUR,
+zusammen 1.313,40 EUR (plus Steuererstattung 204,23 EUR = 1.517,63 EUR).
+Siehe erbschaft\situation\comdirect_konto_bewertung.txt Abschnitt 6.
+Die Werte fuer 2024 sind nicht nachgeprueft.
+
+Netto-Werte: Dividenden + Zinsen 2024 und 2025
+
+Jahr | Dividenden/Kupon brutto | Kapitalertragsteuer-Abzug | Dividenden/Kupon netto | Kontozinsen (bereits netto) | Summe netto
+2024 | 1.468,81 EUR            | 341,99 EUR                | 1.126,82 EUR           | 126,89 EUR                  | 1.253,71 EUR
+2025 | 1.872,28 EUR            | 416,05 EUR                | 1.456,23 EUR           | 135,87 EUR                  | 1.592,10 EUR
+
+Methodik/Korrektur gegenueber der vorherigen Brutto-Antwort:
+- Zunaechst wurden faelschlich auch "Abr.Betrag Brutto"-Zeilen aus Wertpapierkaeufen/-verkaeufen
+  (Buchungsart "Wertpapiere") mitgezaehlt - diese sind keine Ertraege und wurden ausgeschlossen.
+  Nur Buchungen vom Typ "Kupon" (= Dividenden-/Zinsgutschriften aus dem Depot) zaehlen.
+- Dividenden/Kupon-Ertraege: Bruttobetrag minus den zugehoerigen "Steuerabzug"
+  (Kapitalertragsteuer + Solidaritaetszuschlag + Kirchensteuer in einer Zeile) = Netto.
+- Kontozinsen (aus den vierteljaehrlichen "Abschlussrechnung"-Zeilen) sind in den Reports
+  bereits netto ausgewiesen (Kapitalertragsteuer/Soli/Kirchensteuer werden davor einzeln
+  aufgefuehrt und sind schon abgezogen).
+
+Hinweis: Diese Werte weichen leicht von einer rein brutto-basierten Betrachtung ab, da bei
+der ersten Analyse versehentlich auch ein paar Wertpapier-Transaktionszeilen mitgezaehlt wurden
+(bei 2024/2025 betraf das nur Rundungsdifferenzen, bei anderen Jahren wie 2017 oder 2020 war
+der Effekt groesser).

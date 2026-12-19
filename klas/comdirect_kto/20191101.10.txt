@@ -1,0 +1,343 @@
+comdirect bank AG, 25449 Quickborn 118 72 010  Telefon:  04106 - 708 25 00
+                                               Telefax:
+Herrn                                           E-Mail:  04106 - 708 25 85
+Klas Krüger
+Uferstr. 2                                               www.comdirect.de/kontakt
+26135 Oldenburg
+                                                         (E-Mail über Kontaktformular)
+
+                                               Kundennummer: 118 7285638
+
+Finanzreport Nr. 10 per 01.11.2019                       04.11.2019
+
+Sehr geehrter Herr Krüger,
+
+in Ihrem aktuellen Finanzreport finden Sie alle Informationen rund um Ihre Kundenverbindung.
+Haben Sie noch Fragen? Alle Informationen zu unseren Produkten und Services finden Sie unter
+www.comdirect.de
+Mit freundlichen Grüßen
+comdirect bank AG
+
+Aktuelle Informationen:
+
+Noch bis 30.11.2019 Top-Fonds von Allianz GI ohne Ausgabeaufschlag kaufen. Jetzt aktuelles
+AnlageSpezial entdecken unter www.comdirect.de/anlagespezial
+
+Die große Freiheit ist jetzt kostenlos: den neuen comdirect lntraday-Kredit kennenlernen.
+Mehr dazu unter www.comdirect.de/intradaykredit
+
+Immobilienfinanzierung zu Top-Zinsen durch Kreditvergleiche bei über 400
+Finanzierungspartnern. Mehr dazu unter www.comdirect.de/baufinanzierung
+
+Bis 30.11.2019 alle Knockout-Derivate der BNP Paribas für 0 Euro Orderentgelt handeln –
+bereits ab 1.000 Euro Ordervolumen. Mehr Infos unter www.comdirect.de/nofee
+
+comdirect bank AG                                        USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 10 per 01.11.2019 - Seite 2
+Kundennummer 118 7285638
+
+Kontoübersicht                              IBAN                                                    Saldo in
+                                                                                                         EUR
+Ihre aktuellen Salden                       DE78 2004 1111 0728 5638 00
+                                            DE40 2004 1111 0728 5638 05                               +79,84
+Girokonto                                   DE65 2004 1111 0728 5638 40                          +4.300,00
+Tagesgeld PLUS-Konto
+Verrechnungskonto                                                                                      +0,95
+Depot                                                                                         +115.752,95
+Visa-Karte 7902
+Gesamtsaldo 01.11.2019                                                                                 +0,00
+
+                                                                                              +120.133,74
+
+Girokonto                                                Dispositionskredit      girocard Tages-/Wochenlimit
+                                                                          EUR 0             EUR 1.000/EUR 2.000
+
+Buchungstag Vorgang         Auftraggeber/Empfänger       Buchungstext                         Ausgang
+                            IBAN/BIC                                                          Eingang
+Valuta       Referenz
+
+Alter Saldo  01.10.2019                                                                             +0,03
+17.10.2019                                                                                    +5.000,00
+17.10.2019   Kontoübertrag  Klas Krueger                 Uebertrag auf Girokonto              -5.000,00
+18.10.2019   IQ219290G4338  DE40200411110728563805       End-to-End-Ref.:                     +1.810,81
+18.10.2019   818/1          COBADEHDXXX                  nicht angegeben
+                                                                                                 -581,00
+30.10.2019   Übertrag /     Klas Krueger                 Uebertrag fuer Stuttgarter Aktienfo
+30.10.2019   Überweisung    DE77200411330128237500       nds                                     -420,00
+             JE219291A4555  COBADEHD001                  End-to-End-Ref.:                        -730,00
+01.11.2019   400/2                                       nicht angegeben
+01.11.2019
+             Übertrag /     Renten Service               97050220438K00711 RV-RENTE 11.2019
+01.11.2019   Überweisung                                 End-to-End-Ref.:
+01.11.2019   H9219301B2108                               PANR97050220438K00711
+             474/94605
+01.11.2019                                               1877003701 ZAHL. LT. 11.19 / 20010.
+01.11.2019   Lastschrift /  Meyerdierks Immobilien       1877003701
+             Belastung      Treuhand- un d               End-to-End-Ref.:
+             HZ21930473651  Verwaltungsgesellschaft mit  001877003701 0111 2019-0000360520
+             599/10684      besch                        CORE / Mandatsref.:
+                                                         10100009670800001877003701
+             Übertrag /     Klas Krueger                 Gläubiger-ID:
+             Überweisung    DE40200411110728563805       DE83ZZZ00000195870
+             JK21930515011  COBADEHDXXX
+             210/2                                       Fortsetzung Hauszinsen, weiter
+                                                         End-to-End-Ref.:
+             Übertrag /     Klas Krueger                 nicht angegeben
+             Überweisung    DE40200411110728563805
+             H8219305B3345  COBADEHDXXX                  Uebertrag auf Tagesgeld PLUS-Konto
+             356/2                                       End-to-End-Ref.:
+                                                         nicht angegeben
+
+Neuer Saldo 01.11.2019                                                                        +79,84
+
+comdirect bank AG                                                                             USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 10 per 01.11.2019 - Seite 3
+Kundennummer 118 7285638
+
+Tagesgeld PLUS-Konto
+
+Buchungstag Vorgang         Auftraggeber/Empfänger  Buchungstext                         Ausgang
+                            IBAN/BIC                                                      Eingang
+Valuta       Referenz                               Uebertrag auf Girokonto             +5.400,00
+                                                    End-to-End-Ref.:                    -5.000,00
+Alter Saldo  01.10.2019                             nicht angegeben
+17.10.2019                                                                              +2.665,00
+17.10.2019   Übertrag /     Klas Krueger            Ubertrag auf Pluskonto
+             Überweisung    DE78200411110728563800  End-to-End-Ref.:                      +420,00
+18.10.2019   IQ219290G4338  COBADEHDXXX             nicht angegeben                         +85,00
+18.10.2019   818/2
+                                                    Fortsetzung Hauszinsen, weiter        +730,00
+01.11.2019   Übertrag /     KLAS KRUGER HILLE       End-to-End-Ref.:                    +4.300,00
+01.11.2019   Überweisung    KRUGER                  nicht angegeben
+             IR21929180400                          Uebertrag auf Tagesgeld PLUS-Konto   Ausgang
+01.11.2019   928/15570                              End-to-End-Ref.:                      Eingang
+01.11.2019                                          nicht angegeben
+             Kontoübertrag  Klas Krueger            Uebertrag auf Tagesgeld PLUS-Konto        +0,11
+01.11.2019   JK21930515011  DE78200411110728563800  End-to-End-Ref.:                          +6,76
+01.11.2019   210/1          COBADEHDXXX             nicht angegeben
+                                                                                            +79,08
+             Kontoübertrag Klas Krueger
+                                                                                             -85,00
+             JB219305B2836 DE65200411110728563840
+                                                                                              +0,95
+             613/1          COBADEHDXXX
+
+             Kontoübertrag Klas Krueger
+
+             H8219305B3345 DE78200411110728563800
+
+             356/1          COBADEHDXXX
+
+Neuer Saldo 01.11.2019
+
+Verrechnungskonto
+
+Buchungstag Vorgang         Auftraggeber/Empfänger  Buchungstext
+                            IBAN/BIC
+Valuta       Referenz
+
+Alter Saldo  01.10.2019                             ERTRAEGNISGUTSCHRIFT VOM 25.10.19
+
+28.10.2019   Kupon                                  DEPOTBESTAND:           60,000
+29.10.2019   4OE19298K361
+             7359/5
+                                                    DANAHER CORP. DL-,01
+
+                                                    866197        USD 0,17
+
+                                                    Abr.Betrag Brutto 7,78 EUR
+
+                                                    Steuerabzug 1,02- EUR
+
+30.10.2019   Kupon                                  ERTRAEGNISGUTSCHRIFT VOM 29.10.19
+31.10.2019   3AE19302K3502
+             287/5                                  DEPOTBESTAND:           200,000
+
+                                                    BK NOVA SCOTIA
+
+                                                    850388        CAD 0,90
+
+                                                    Abr.Betrag Brutto 92,96 EUR
+
+                                                    Steuerabzug 13,88- EUR
+
+01.11.2019   Übertrag /     Klas Krueger            Uebertrag auf Tagesgeld PLUS-Konto
+01.11.2019   Überweisung    DE40200411110728563805  End-to-End-Ref.:
+             JB219305B2836  COBADEHDXXX             nicht angegeben
+             613/2
+
+Neuer Saldo 01.11.2019
+
+comdirect bank AG                                                                       USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 10 per 01.11.2019 - Seite 4
+Kundennummer 118 7285638
+
+Visa-Karte 7902                                                   Visa Limit   Verfügungslimit am Geldautomat
+                                                       EUR 1.000/Monat                                      EUR 600/Tag
+
+Buchungstag Vorgang         Buchungstext                                                                           Ausgang
+                                                                                                                    Eingang
+Valuta        Referenz
+                                                                                                                        +0,00
+Alter Saldo   01.10.2019                                                                                                +0,00
+Neuer Saldo   01.11.2019
+
+Depot
+
+Depotbestand                Anzahl/Nominal    letzter Währung             EUR         EUR                                     EUR
+Bezeichnung                                      Kurs                          Kaufwert                      Gewinn/Verlust
+                                                                  Kurswert
+                                                               Stückzinsen
+
+A0D94M                      215,000           26,450   EUR      5.686,75       5.912,50                         -225,75
+ROYAL DUTCH SHELL A EO-07                              EUR           +0,00     5.886,70                        +114,38
+                                                       CHF                     6.000,00                      +1.176,34
+A0M1W6                      86,000            69,780   EUR      6.001,08       9.674,40                        +681,60
+RECKITT BENCK.GRP LS -,10                              EUR           +0,00     9.650,00                        +105,00
+                                                       EUR                     6.142,50                      +1.626,30
+A0Q4DC                      75,000            105,320  EUR      7.176,34       9.914,00                        +430,00
+NESTLE NAM.                                            EUR           +0,00     9.488,60                      -1.349,70
+                   SF-,10                              EUR                     6.090,00                      +1.666,00
+                                                       CHF     10.356,00       7.308,00                        +781,40
+BASF11                      150,000           69,040   EUR           +0,00     6.174,62                        +432,06
+BASF SE NA O.N.                                        EUR                     6.104,00                        +392,00
+                                                       EUR      9.755,00       5.910,00                      +1.482,00
+579043                      250,000           39,020   EUR           +0,00     5.708,00                        +708,00
+FUCHS PETROL.SE VZO O.N.                               EUR                     8.503,78                         -733,78
+                                                                7.768,80
+716460                      65,000            119,520                +0,00
+SAP SE O.N.
+                                                               10.344,00
+850388                      200,000           51,720                 +0,00
+BK NOVA SCOTIA
+                                                                8.138,90
+851745                      55,000            147,980                +0,00
+3M CO.
+              DL-,01                                            7.756,00
+                                                                     +0,00
+852062                      70,000            110,800
+PROCTER GAMBLE                                                  8.089,40
+                                                                     +0,00
+855167                      30,000            296,800
+ROCHE HLDG AG GEN.                                              6.606,68
+                                                                     +0,00
+856958                      38,000            173,860
+MCDONALDS CORP. DL-,01                                          6.496,00
+                                                                     +0,00
+857675                      28,000            232,000
+BECTON, DICKINSON DL 1                                          7.392,00
+                                                                     +0,00
+866197                      60,000            123,200
+DANAHER CORP.                                                   6.416,00
+                    DL-,01                                           +0,00
+
+906866                      4,000 1.604,000                     7.770,00
+AMAZON.COM INC. DL-,01                                               +0,00
+
+909497                      300,000           25,900
+SAPUTO INC. SHARES O.N.
+
+Gesamtkurswert                                                 115.752,95      108.467,10                    +7.285,85
+Stückzinsen gesamt                                                     +0,00
+Gesamtwert
+                                                               115.752,95
+
+Die Kaufwerte und damit die Gesamtbewertung in der Depotübersicht stellt lediglich eine vereinfachte
+Gewinn/Verlust-Rechnung dar. Steuerliche Gesichtspunkte werden bei dieser Darstellung nicht berücksichtigt.
+
+comdirect bank AG                                                              USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 10 per 01.11.2019 - Seite 5
+Kundennummer 118 7285638
+
+Steuerübersicht1                                                                              EUR
+                                                                                         +360,19
+Steuerliche Daten                                                                      +1.919,25
+Gewinne/Verluste aus Aktien (Verrechnungssaldo)
+Gewinne/Verluste Sonstige (Verrechnungssaldo)                                                  0,00
+                                                                                               0,00
+Eingereichter Freibetrag                                                                       0,00
+In Anspruch genommener Freibetrag                                                              0,00
+Verbleibender Freibetrag
+Anrechenbare ausländische Quellensteuer                                                    378,05
+                                                                                             20,68
+Abgeführte Kapitalertragsteuer                                                               33,89
+Abgeführter Solidaritätszuschlag
+Abgeführte Kirchensteuer                                                                   183,35
+Angerechnete ausländische Quellensteuer
+
+1 Dieses ist keine Steuerbescheinigung.
+
+Zinsübersicht
+
+Girokonto                                                                6,50 % p. a. (gültig ab: 03.04.2017)
+Zinssatz für die Inanspruchnahme des Dispositionskredites:              11,00 % p. a. (gültig ab: 03.04.2017)
+Zinssatz für geduldete Überziehungen:
+
+Verrechnungskonto/Tagesgeld PLUS-Konto/O&F-Konto                        11,00 % p. a. (gültig ab: 03.04.2017)
+Zinssatz für geduldete Überziehungen:
+
+Zinsgleitklausel für variable Sollzinssätze:
+Die Bank wird variable Sollzinssätze entsprechend den Änderungen des Hauptrefinanzierungszinssatzes der Europäischen Zentralbank
+(nachfolgend EZB-Zinssatz) nach folgender Maßgabe anpassen: Sofern am letzten Bankarbeitstag vor dem 15. eines Kalendermonats von der
+Bank eine Erhöhung des EZB-Zinssatzes um mindestens 0,25 Prozentpunkte gegenüber dem EZB-Zinssatz im Monat der letzten Zinsanpassung
+festgestellt wird, erhöht die Bank den variablen Sollzinssatz entsprechend. Die Bank verpflichtet sich dagegen zur Senkung des variablen
+Sollzinssatzes um die Veränderung des EZB-Zinssatzes, wenn der EZB-Zinssatz um mindestens 0,25 Prozentpunkte gesunken ist. Die
+Zinsanpassungen werden 5 Bankarbeitstage nach dem 15. eines Kalendermonats ohne gesonderte Erklärung gegenüber dem Kontoinhaber bei
+der comdirect bank AG wirksam. Die comdirect bank AG wird den Kontoinhaber in regelmäßigen Zeitabständen im Finanzreport unterrichten.
+Der Kontoinhaber kann die Höhe des EZB-Zinssatzes jederzeit auf der Webseite der comdirect bank AG bzw. in anderen öffentlich zugänglichen
+Medien (insbesondere www.bundesbank.de) einsehen.
+
+Wichtige Hinweise
+
+1. Ihre individuellen Vergünstigungen
+
+Vergünstigungen                                             Gültigkeit
+
+Kostenlose Depotführung (5,85 Euro pro Quartal gespart)     01.10.2019 bis 31.12.2019
+
+Details zu Ihren persönlichen Vergünstigungen können Sie unter www.comdirect.de im Persönlichen Bereich unter Verwaltung
+> Depot & Trading > Vergünstigungen einsehen. Es gilt das aktuelle Preis- und Leistungsverzeichnis.
+
+2. Einwendungen zu Konto- und Depotbuchungen
+Sollten Sie Fragen oder Einwendungen zu den Konto- und Depotbuchungen haben, bitten wir Sie, uns dies innerhalb sechs
+Wochen nach Erhalt des Finanzreportes unter Angabe Ihrer Kundennummer mitzuteilen. Ihre schriftliche Einwendung richten
+Sie bitte an die comdirect bank AG, Innenrevision, 25449 Quickborn.
+
+comdirect bank AG                                                                      USt-ID: DE 812 279 461
+25449 Quickborn
+Finanzreport Nr. 10 per 01.11.2019 - Seite 6
+Kundennummer 118 7285638
+
+3. Ihre Kontodisposition
+Der Kontostand berücksichtigt nicht die Valuta (Wertstellung) der einzelnen Buchungen. Das bedeutet, dass der angezeigte
+Kontostand nicht dem tatsächlichen Kontoguthaben entsprechen muss und bei Verfügungen möglicherweise Zinsen für die
+Inanspruchnahme einer eingeräumten oder geduldeten Kontoüberziehung anfallen können. Bitte berücksichtigen Sie bei Ihrer
+Disposition daher ggf. die Wertstellungen der Kontoumsätze der letzten Tage.
+
+4. Hinweis zur Einlagensicherung
+Guthaben sind als Einlagen nach Maßgabe des Einlagensicherungsgesetzes entschädigungsfähig. Nähere Informationen
+können dem "Informationsbogen für den Einleger" entnommen werden. Diesen finden Sie unter www.comdirect.de/infobogen
+
+5. Information zu Ihren Wertpapieren
+In Ihrem Depot verwahrte Wertpapiere und Kundengelder unterliegen der EU-Richtlinie 2014/65/EU (MIFID II-Richtlinie) und
+ihrer Durchführungsbestimmungen.
+
+6. Hinweis zur standardisierten Zahlungskontenterminologie
+Nachfolgende Begriffe entsprechen den Begriffen der standardisierten Zahlungskontenterminologie: Visa-Karte (Kreditkarte),
+girocard (Debitkarte), Dispositionskredit (eingeräumte Kontoüberziehung).
+
+7. Übersicht Ihrer Kontodaten                 IBAN                         BIC
+
+Girokonto                                     DE78 2004 1111 0728 5638 00 COBADEHDXXX
+
+Tagesgeld PLUS-Konto                          DE40 2004 1111 0728 5638 05
+
+Verrechnungskonto                             DE65 2004 1111 0728 5638 40
+
+comdirect bank AG                                                               USt-ID: DE 812 279 461
+25449 Quickborn
+

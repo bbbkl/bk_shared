@@ -1,0 +1,61 @@
+Pruefung: Wahrscheinlichkeit gerichtlicher Einordnung als Gemeinschaftskonto
+(nach Erbfall)
+=========================================================================
+
+Fragestellung:
+Klas Krueger ist am 05.02.2026 verstorben. Es gibt Erbstreitigkeiten. Es ist
+unklar, ob dieses Konto nicht ein Gemeinschaftskonto ist. Wie hoch ist die
+Wahrscheinlichkeit, dass dieses Konto vor Gericht als Gemeinschaftskonto
+gewertet wird?
+
+WICHTIGER HINWEIS: Dies ist keine Rechtsberatung, sondern eine rein
+datenbasierte Einschaetzung anhand der vorliegenden Finanzreporte. Fuer den
+konkreten Erbfall ist zwingend ein Rechtsanwalt (Erbrecht/Bankrecht)
+hinzuzuziehen.
+
+Einschaetzung: ca. 1-2 von 10
+=========================================================================
+
+Rechtlicher Massstab (vereinfacht):
+Deutsche Gerichte (u.a. BGH-Rechtsprechung) stellen bei der Frage
+"Einzelkonto vs. Gemeinschaftskonto" nahezu ausschliesslich auf das
+FORMALE VERTRAGSVERHAELTNIS mit der Bank ab - also wer im Konto-
+eroeffnungsantrag als Vertragspartner/Kontoinhaber gefuehrt wird
+(Unterschrift, Legitimationspruefung/Postident, AGB-Zustimmung).
+Nutzungsverhalten, Mittelherkunft oder wer wirtschaftlich vom Konto
+profitiert hat, sind fuer die Kontoinhaberschaft selbst rechtlich
+grundsaetzlich NICHT entscheidend (koennen aber bei Rueckforderungs-
+oder Ausgleichsanspruechen INNERHALB der Erbengemeinschaft eine Rolle
+spielen - das ist aber eine andere Frage als "wessen Konto ist das").
+
+Befunde aus den vorliegenden Finanzreporten (2012-2026, 153 Dateien):
+
+- In KEINEM der Reports wird Hille Krueger als Kontoinhaber, Mitinhaber,
+  Vollmachtnehmer oder Verfuegungsberechtigter genannt.
+
+- Anrede, Adressierung und Kontofuehrung erfolgen durchgehend
+  AUSSCHLIESSLICH auf "Herrn Klas Krueger".
+
+- Die bisherigen Befunde (gemeinsamer Freistellungsauftrag ueber
+  1.602 EUR/2.000 EUR = Ehegatten-Pauschbetrag; wiederkehrende Zahlungen
+  an eine Person namens Hille) sind reine NUTZUNGS-/BESTEUERUNGSINDIZIEN,
+  keine Nachweise einer vertraglichen Mitinhaberschaft bei comdirect.
+  Ein gemeinsamer Ehegatten-Freistellungsauftrag kann rein steuerlich
+  erteilt werden, auch wenn nur ein Ehepartner formal Kontoinhaber ist.
+
+- Die in den Reports sichtbaren "Hille"-Zahlungen gehen zudem an eine
+  EXTERNE IBAN bei einer anderen Bank (IBAN DE10280501004587351323,
+  BRLADE21LZO/SLZODE22XXX), NICHT an dieses comdirect-Konto selbst -
+  das spricht sogar eher GEGEN eine Mitinhaberschaft bei comdirect.
+
+Fazit:
+Ohne Nachweis einer vertraglichen Mitinhaberschaft (die typischerweise
+aus dem KONTOEROEFFNUNGSANTRAG selbst hervorgeht, nicht aus Monats-
+auszuegen) ist eine formale Umqualifizierung dieses comdirect-Kontos in
+ein Gemeinschaftskonto rechtlich unwahrscheinlich. Entscheidend waere,
+was im Kontoeroeffnungsantrag bei comdirect steht - diese Unterlage
+liegt nicht vor und waere der eigentlich massgebliche Beweis.
+
+Empfehlung: Kontoeroeffnungsunterlagen bei comdirect anfordern sowie
+rechtliche Beratung durch einen Fachanwalt fuer Erbrecht einholen, bevor
+im Erbstreit eine Position zur Kontoinhaberschaft eingenommen wird.
