@@ -1,7 +1,7 @@
 ===============================================================================
 ERBFALL KLAS KRUEGER - BERECHNUNG ZUGEWINNAUSGLEICH UND KLEINER PFLICHTTEIL
 Herleitung der Posten mit Belegen - fuer die Anwaeltin
-Stand 18.12.2026 - VERTRAULICH
+Stand 19.12.2026 - VERTRAULICH
 ===============================================================================
 
 Mandanten: Bernd Krueger und Fabian Krueger (Soehne und Nacherben von Klas)
@@ -22,20 +22,24 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
   Planungswert (Anrechnung der 2013 uebertragenen Wohnungshaelfte,
   ohne latente Steuer):
 
-      Zugewinnausgleich            136.720
-      kleiner Pflichtteil (1/8)    162.665
+      Zugewinnausgleich            146.720
+      kleiner Pflichtteil (1/8)    163.915
       --------------------------------------
-      Gesamtforderung Hilles       299.385
+      Gesamtforderung Hilles       310.635
 
   Mit Abzug der latenten Ertragsteuer (168.200, Abschnitt 5) nur beim
   Zugewinnausgleich:
-      Zugewinnausgleich             52.620
-      kleiner Pflichtteil (1/8)    173.178
+      Zugewinnausgleich             62.620
+      kleiner Pflichtteil (1/8)    174.428
       --------------------------------------
-      Gesamtforderung Hilles       225.797
-  (Abzug auch beim Pflichtteil: 204.772)
+      Gesamtforderung Hilles       237.047
+  (Abzug auch beim Pflichtteil: 216.022)
 
-  Spanne je nach den offenen Punkten: ca. 180.000 bis 395.000
+  Gegenueber der Fassung vom 15./18.12.2026 neu: Genussrechte "Saubere
+  Kraftwerke 3" (20.000) im Endvermoegen, die im Nachlassverzeichnis
+  fehlen (Abschnitt 5); Forderung dadurch +11.250.
+
+  Spanne je nach den offenen Punkten: ca. 190.000 bis 405.000
   (Abschnitt 7). Zum Vergleich: Abfindung Vertrag 03 = 190.000.
 
 
@@ -239,10 +243,26 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
       (Fisher-Depot, comdirect, 1/2 LzO-Gemeinschaftskonto 3.288,77)
       Belege: nachlass\nachlassverzeichnis.unteschrieben.pdf,
               nachlass\saldenbestaetigung\
+    + Genussrechte "Saubere Kraftwerke 3" (NICHT im Verzeichnis)  20.000,00
+    Aktivnachlass berichtigt                               1.464.967,56
     Beerdigungskosten                                         -6.925,15
-    Nachlass (Pflichtteilsbasis)                           1.438.042,41
+    Nachlass (Pflichtteilsbasis)                           1.458.042,41
     Fuer den Zugewinn wird der Aktivnachlass angesetzt (Beerdigungskosten
     sind keine Verbindlichkeit am Stichtag).
+
+    GENUSSRECHTE SAUBERE KRAFTWERKE 3 (neu 19.12.2026)
+      - 30.01.2012: 20.000,00 an Planet Energy, "BET-NR. 20120365
+        KD-NR. 810255" (comdirect-Report 20120202.01).
+      - Jaehrliche Ausschuettungen 2013 - 2025 (172,93 bis 1.110,33),
+        zuletzt 28.05.2026 "Geschaeftsjahr 2025" (Report 20260601.05):
+        Vertrag bestand am Todestag.
+      - Nicht zu verwechseln mit den Genossenschaftsanteilen Green Planet
+        Energy eG (1.100, im Verzeichnis) und den 2017 zurueckgezahlten
+        Genussrechten III (1.000).
+      - Angesetzt mit Nennwert 20.000; Stand 05.02.2026 wird bei Green
+        Planet Anlegerservice angefragt. Das Nachlassverzeichnis ist zu
+        berichtigen.
+      Beleg: comdirect_kto\comdirect_kto.zugewinnberechnung.txt, Abschn. 2
 
     Latente Ertragsteuer zum 05.02.2026: 168.200 (Variante; Planungswert 0
     bis zur rechtlichen Klaerung). Berechnung und Belege:
@@ -260,14 +280,24 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
         Position 27,7 - 28,0 %, steuerlicher Gewinn 97,7 % des Gewinns
         lt. Kaufwert): ca. 163.700.
 
-    Hinzurechnung § 1375 Abs. 2 (ab 05.02.2016): 0
+    Hinzurechnung § 1375 Abs. 2 (ab 05.02.2016): Planungswert 0
       - 08.10.2020: 3.000 an Merle Weniger (Hochzeit) -> Anstand
       - 2016: ca. 2.000 an Rosemarie Huettner -> sittliche Pflicht
       - 12.10.2020 / 16.06.2021: Darlehen 60.000 an Jan, zurueckgezahlt
       - 05.09.2023: 166.111,34 an Fabian = Rueckzahlung Treuhand
-        (Einzahlung 100.000 am 27.09.2018; Notiz Klas 31.01.2019: Fabian
-        17,35 %). Belege: treuhand_fabi.20190131.pdf,
+        (Einzahlung 100.000 am 10.09.2018 auf Klas' comdirect-Konto, am
+        27.09.2018 vollstaendig ins Fisher-Depot; Notiz Klas 31.01.2019:
+        Fabian 17,35 %). Belege: treuhand_fabi.20190131.pdf,
         treuhand_fabi.rueckzahlung.20231003.09.pdf
+      - NEU (comdirect-Konto, Abschn. 6), Variante 18.036, Forderung +7.900:
+          02.08.2019 je 5.000 an Bernd und Fabian "Fuehrerscheine f.
+            [Enkel] im voraus"; 20.07.2020 2.020 an Bernd "Rest f.
+            Fuehrerschein Ole"                                  12.020
+          15.02.2022 an Ilse-Marie Voss-Pernt "Heizkostenzuschuss"  2.300
+          01.11.2022 an Andrea Trueper "Kais Fuehrerschein"          917
+          Spenden 15.08.2016 (1.000) und 18.12.2023 (1.800)        2.800
+        Einordnung: Anstand / Gleichbehandlung der Enkel beider Seiten
+        (Enkelfuehrerschein-Konto, Abschnitt 6 Z3)?
       - Schenkungen an Bernd und Fabian 03/2014 und 03-04/2015 liegen vor
         dem 05.02.2016 (201503_klas_schenkungen.pdf).
 
@@ -327,21 +357,41 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
      Ausloeser der Rueckforderung, Umfang Wohnrecht). Vorbehaltene Rechte
      mindern ggf. den Wert der Zuwendung 2013: 140.000 -> Forderung
      +14.500; 115.000 -> +29.100.
+     NEU (comdirect-Konto, Abschn. 4): Klas hat die Kosten der Ueber-
+     tragung bezahlt - 25.11.2013 Schwackenberg u. Partner 930,82
+     "Notargebuehr fuer Miteigentumsuebertragung", 27.11.2013 Schwacken-
+     berg 2.833,82, 10.12.2013 AG Oldenburg 935,50 "OL A Bl.417 (8) Hille
+     Krueger" (Reports 20131202.11, 20131231.12). Die Kostenrechnungen
+     nennen den Geschaeftswert der Wohnungshaelfte -> anfordern.
 
-  Z2 KAUFPREIS 2003/04 (Alternative bzw. Ergaenzung)
-     Ueber Klas' comdirect-Konto flossen 222.500 an das LzO-Konto (12/2004),
-     darunter 67.078 aus Klas' Wertpapierverkauf 17.12.2004 und 119.500
-     "Acker" (Hilles Erloes). Beleg: zugewinnausgleich_kto_comdirect.txt,
-     Abschnitt 1 (comdirect_konto\finanzreports_all\2003 - 2005).
-     Haben Hille und Klas je 1/2 erworben, ist nur der Teil von Hilles
-     Haelfte (175.000), den Klas bezahlt hat, eine Zuwendung:
-       175.000 - 119.500 (Acker) = 55.500 (nur wenn der Rest von Klas kam).
-     OFFEN: Kaufvertrag Wehage 31.10.2003, LzO-Auszuege 2003 - 2005.
+  Z2 KAUFPREIS 2003/04 (Alternative bzw. Ergaenzung) - NEU BEWERTET
+     Bisher: Ueber Klas' comdirect-Konto flossen 222.500 an das LzO-Konto
+     (12/2004), darunter 67.078 aus Klas' Wertpapierverkauf und 119.500
+     "Acker" (Hilles Erloes).
+     NEU 19.12.2026: Saldo ALLER Buchungen zwischen Klas' comdirect-Konto
+     und dem LzO-Gemeinschaftskonto 12/2002 - 05/2005: Eingaenge vom LzO
+     149.000 vor dem Kauf (darunter Acker 119.500), Rueckfluss 38.000 im
+     Mai 2005 -> netto 42.600 von Klas. Angesetzt: Z2 = 42.600 (ersetzt
+     67.078 und 55.500).
+     Beleg: comdirect_kto\comdirect_kto.zugewinnberechnung.txt, Abschn. 3
+     (Tabelle aller 25 Buchungen); zugewinnausgleich_kto_comdirect.txt.
+     OFFEN: Kaufvertrag Wehage 31.10.2003, LzO-Auszuege 2003 - 2005
+     (Herkunft der Eingaenge auf dem Gemeinschaftskonto).
 
-  Z3 KLEINE POSTEN (nicht eingerechnet)
-     Renovierung 2025 (8.554, 2025_renovierung_uferstrasse.txt), Makler
-     15.01.2026 (3.134,46 von Klas' Konto), Zuzahlungen Klas zu Hilles
-     Fonds 2019 (9.300).
+  Z3 KLEINE / STREITIGE POSTEN (nicht eingerechnet, Empfindlichkeit)
+     - Hausgeld Uferstrasse: Klas zahlte es ab 06/2010 von seinem Konto,
+       auch nach Hilles Alleineigentum: 06.12.2013 - 05.02.2026 90.464
+       (davon ab 05.02.2016 76.406). Als Zuwendung angerechnet:
+       Forderung -49.100. Gegenargument: Wohnrecht, eigene Wohnkosten.
+     - Enkelfuehrerschein-Sparkonto "Hille u. Klas" (LzO 4587351323):
+       Klas zahlte 07/2010 - 02/2019 104 x 200 = 20.800 ein; Hilles
+       "50 %-Anteil" (ca. 20.000) schenkte sie 02/2019 an Anne und Jan.
+       Hilles Haelfte der Einzahlungen 10.400 als Zuwendung: -5.600.
+     - Renovierung 2025 (8.554, vom LzO-Gemeinschaftskonto), Makler
+       15.01.2026 (3.134,46 von Klas' comdirect-Konto).
+     - Zweitdepot fuer Hille 2019: Klas' Zuzahlung 5.000 + 220; die
+       4.300 vom 07.11.2019 waren laut Buchungstext "von Hilles SPARDA -
+       Guthaben" (bisher 9.300 angegeben).
 
 
 -------------------------------------------------------------------------------
@@ -350,11 +400,11 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
 
   HAUPTVARIANTE (Zuwendung Z1, ohne latente Steuer)
 
-    EV Klas                                              1.444.968
+    EV Klas (inkl. Genussrechte SK3 20.000)              1.464.968
     + Zuwendung Z1 indexiert (165.000 x 1,33)              219.450
     - AV Klas                                             -952.078
                                                          ---------
-    Zugewinn Klas                                          712.340
+    Zugewinn Klas                                          732.340
 
     EV Hille + Hinzurechnungen                             466.700
     - Zuwendung Z1 indexiert                              -219.450
@@ -362,36 +412,44 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
                                                          ---------
     Zugewinn Hille                                    0 (negativ)
 
-    Ausgleich rechnerisch 712.340 / 2                      356.170
+    Ausgleich rechnerisch 732.340 / 2                      366.170
     - Anrechnung Zuwendung (§ 1380 Abs. 1)                -219.450
                                                          ---------
-    ZUGEWINNAUSGLEICH                                      136.720
+    ZUGEWINNAUSGLEICH                                      146.720
 
-    Nachlass 1.438.042 - ZGA 136.720 = 1.301.322; davon 1/8
-    KLEINER PFLICHTTEIL                                    162.665
+    Nachlass 1.458.042 - ZGA 146.720 = 1.311.322; davon 1/8
+    KLEINER PFLICHTTEIL                                    163.915
 
-    GESAMT                                                 299.385
+    GESAMT                                                 310.635
 
   VARIANTEN (gerundet)
 
   Anrechnung § 1380         | lat.   | ZG Klas |     ZGA | PT 1/8 |  SUMME
   --------------------------+--------+---------+---------+--------+--------
-  keine                     |      0 | 492.900 | 246.400 |149.000 | 395.400
-  keine                     | 168 T  | 324.700 | 162.300 |159.500 | 321.800
-  2004: 67.078 (Wertpap.)   |      0 | 595.500 | 195.100 |155.400 | 350.500
-  2004: 67.078 (Wertpap.)   | 168 T  | 427.300 | 111.000 |165.900 | 276.900
-  Z1 2013: 165.000          |      0 | 712.300 | 136.700 |162.700 | 299.400
-  Z1 2013: 165.000          | 168 T  | 544.100 |  52.600 |173.200 | 225.800
-  Z1 + Z2 (55.500)          |      0 | 797.300 |  94.300 |168.000 | 262.200
-  Z1 + Z2 (55.500)          | 168 T  | 629.100 |  10.200 |178.500 | 188.600
+  keine                     |      0 | 512.900 | 256.400 |150.200 | 406.600
+  keine                     | 168 T  | 344.700 | 172.300 |160.700 | 333.100
+  Z2 2004: 42.600           |      0 | 578.100 | 223.900 |154.300 | 378.100
+  Z2 2004: 42.600           | 168 T  | 409.900 | 139.800 |164.800 | 304.500
+  Z1 2013: 165.000          |      0 | 732.300 | 146.700 |163.900 | 310.600
+  Z1 2013: 165.000          | 168 T  | 564.100 |  62.600 |174.400 | 237.000
+  Z1 + Z2 (42.600)          |      0 | 797.500 | 114.100 |168.000 | 282.100
+  Z1 + Z2 (42.600)          | 168 T  | 629.300 |  30.000 |178.500 | 208.500
   --------------------------+--------+---------+---------+--------+--------
   ErbSt Gundula nicht abgezogen (K6 brutto): jeweils ca. -9.100.
   "168 T" = latente Steuer 168.200, nur beim Zugewinn abgezogen. Auch beim
-  Pflichtteil abgezogen: PT jeweils ca. -21.000 (Z1: Summe 204.800).
+  Pflichtteil abgezogen: PT jeweils ca. -21.000 (Z1: Summe 216.000).
+  Ohne Genussrechte SK3 (Stand Nachlassverzeichnis): jeweils -11.250.
+
+  WEITERE POSTEN (nur Empfindlichkeit, Basis Z1, beide Spalten gleich)
+    Hausgeld 12/2013 - 02/2026 als Zuwendung (90.464)       ca. -49.100
+    Enkelfuehrerschein-Konto, Hilles Haelfte (10.400)       ca.  -5.600
+    Kosten der Uebertragung 2013 (1.866)                    ca.  -1.100
+    Hinzurechnung Zahlungen Klas ab 2016 (18.036)           ca.  +7.900
 
   EMPFINDLICHKEIT (Hilles Zugewinn = 0)
     je 10.000 indexiert mehr AV Klas oder latente Steuer:   ca. -4.375
     je 10.000 indexiert anrechenbare Zuwendung:             ca. -4.375
+    je 10.000 mehr Endvermoegen/Nachlass Klas:              ca. +5.625
     Werte Hilles (EV, AV, Schenkungen):                     ohne Wirkung
 
 
@@ -404,11 +462,27 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
      (steuerbescheid_1992/1993.pdf; 1994 pruefen). Nicht in der Aufstellung
      1991. Zeichnungsdatum, Wert und Schulden am 20.11.1992 unbekannt.
      Kann das AV in beide Richtungen aendern.
+     NEU: 29.04.2021 +507,64 "Hans-Peter Runkel Quotenausschuettung 25.
+     lfd. Nr. 3792 IV Bast-Bau GmbH" (comdirect-Report 20210503.04).
+     Klas war Insolvenzglaeubiger der Bast-Bau GmbH - vermutlich der
+     Initiator des Bauherrenmodells. Die Forderungsanmeldung beim
+     Insolvenzverwalter nennt Betrag und Grund.
   b) Schulden 1989 (225.608 DM) bis 1992 getilgt? (in K1 abgezogen)
   c) Hauswert Luebeck 1998 nur interpoliert (K5 b).
   d) Rueckkaufswerte der Lebensversicherungen 1992 (K4).
   e) Hilles Vermoegensverzeichnis im Einzelnen; DI Plaza, Hoeven.
   f) Genaue VPI-Faktoren.
+  g) Stand der Genussrechte SK3 am 05.02.2026 (angesetzt Nennwert 20.000).
+  h) Geldstroeme mit dem LzO-Gemeinschaftskonto: 2001 - 2024 netto
+     +317.000 an Klas' comdirect-Konto (u. a. 68.000 am 06.02.2019 =
+     Aufloesung von Klas' eigenem Praemiensparkonto 4587150725). Moeglicher
+     Ausgleichsanspruch Hilles (§ 430 BGB); dagegen: Klas' VW-Betriebsrente
+     (3.412/Monat) ging auf das Gemeinschaftskonto, belegt 05/06 2025,
+     ebenso Hilles DRV- und VBL-Rente (zusammen ca. 2.970/Monat). Die
+     Uebertraege an Klas (2016 - 2024 ca. 14.900/Jahr) deckt seine
+     VW-Rente allein (comdirect_kto\pruefung_gemeinschaftskonto.txt).
+     Daneben "Uebertrag vom Bundesschuldenkonto" 2012 - 2017 zusammen
+     39.224 - Hilles Bundesschatzbriefe (H1)? Inhaber klaeren.
 
 
 -------------------------------------------------------------------------------
@@ -427,7 +501,11 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
         Anne" dagegen?
      d) Wirkt die Anrechnung voll, obwohl Hilles Zugewinn 0 ist (so
         gerechnet)?
-     e) Ist Z2 (Kauf 2003/04) zusaetzlich anrechenbar?
+     e) Ist Z2 (Kauf 2003/04, netto 42.600) zusaetzlich anrechenbar?
+     f) Hausgeld der Wohnung (90.464 ab 12/2013), das Klas trotz Hilles
+        Alleineigentum zahlte: Zuwendung an Hille oder eigene Wohnkosten
+        wegen des Wohnrechts? Ggf. nur der Eigentuemeranteil (Ruecklage,
+        Verwaltung)?
   2. Privilegierter Erwerb
      a) Erbe Gundula: Abzug der Erbschaftsteuer (14.640) vom Erwerb?
      b) Bewertung des Hausanteils mit dem Kaufpreis 2009 statt Steuerwert?
@@ -440,11 +518,23 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
   4. Latente Steuer (168.200, berechnet): Abzug beim Zugewinn (BGH XII ZR
      40/09) und beim Pflichtteil? Ist der Mischsatz der Erben (Bernd ohne,
      Fabian mit Kirchensteuer) der richtige Ansatz?
-  5. Pflichtteil: Basis 1.438.042 (nach Beerdigungskosten) abzueglich ZGA
-     richtig? Pflichtteilsergaenzung (§ 2325) ausgeschlossen, da keine
-     Schenkungen nach dem 05.02.2016 (Treuhand Fabian, Merle)?
+  5. Pflichtteil: Basis 1.458.042 (nach Beerdigungskosten, mit Genuss-
+     rechten SK3) abzueglich ZGA richtig? Pflichtteilsergaenzung (§ 2325):
+     Sind die Fuehrerschein-Zahlungen an Bernd und Fabian 2019/2020
+     (12.020) und die kleineren Zahlungen ab 2016 (Abschnitt 5)
+     Anstandsschenkungen (§ 2330, § 1375 Abs. 2 Nr. 1)?
   6. Schenkungen Hilles 2019/2022: Hinzurechnung bei Hille unstreitig,
-     obwohl ueber Klas' Konto bzw. das Gemeinschaftskonto bezahlt?
+     obwohl ueber Klas' Konto bzw. das Gemeinschaftskonto bezahlt? Das
+     Enkelfuehrerschein-Konto (Quelle der Schenkung 2019) hat Klas allein
+     bespart.
+  7. Genussrechte SK3 fehlen im Nachlassverzeichnis vom 17.10.2026:
+     Wie und wem gegenueber berichtigen?
+  8. Renten: Bestaetigung, dass angesparte Renteneinkuenfte normaler
+     Zugewinn sind (kein privilegierter Erwerb nach § 1374 Abs. 2) und
+     Versorgungsanrechte (DRV, VW-Betriebsrente, VBL, Witwenrente) bei
+     Beendigung der Zugewinngemeinschaft durch Tod ausser Betracht
+     bleiben (§ 2 Abs. 4 VersAusglG)?
+     (comdirect_kto\bewertung_rente.txt)
 
 
 -------------------------------------------------------------------------------
@@ -467,6 +557,12 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
          | Grundbuchauszug Oldenburg A 417 vom 17.12.2026
   Z2     | zugewinnausgleich_kto_comdirect.txt,
          | ..\comdirect_konto\finanzreports_all\2003* - 2005*.pdf
+  EV K,  | ..\comdirect_kto\comdirect_kto.zugewinnberechnung.txt
+  Z1-Z3, | (Auswertung aller comdirect-Reports 2001 - 2026, je Fund
+  Hinzu. | mit Report-Datei), ..\comdirect_kto\JJJJMMTT.NN.pdf
+  Gem.kto| ..\comdirect_kto\pruefung_gemeinschaftskonto.txt,
+  Rente  | ..\comdirect_kto\bewertung_rente.txt,
+         | ..\comdirect_kto\lzo_konto.11136090.txt
   EV K   | ..\nachlass\nachlassverzeichnis.unteschrieben.pdf,
          | ..\nachlass\saldenbestaetigung\*.pdf
   lat. St| latente_steuer\latente_steuer_berechnung.txt,
@@ -481,6 +577,6 @@ Alle Betraege in EUR, soweit nicht DM angegeben. DM-Umrechnung 1,95583.
   Rechnung| berechnung_grob.py (alle Werte im Abschnitt EINGABEN)
 
 ===============================================================================
-Erstellt 13.12.2026, aktualisiert 18.12.2026 von den Mandanten.
+Erstellt 13.12.2026, aktualisiert 18./19.12.2026 von den Mandanten.
 Laienrechnung, keine Rechtsberatung. Um Pruefung und Korrektur wird gebeten.
 ===============================================================================

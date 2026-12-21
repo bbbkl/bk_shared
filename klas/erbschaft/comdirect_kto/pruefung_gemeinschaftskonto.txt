@@ -1,0 +1,317 @@
+===============================================================================
+PRUEFUNG: WURDE KLAS' COMDIRECT-KONTO "WIE EIN GEMEINSCHAFTSKONTO" GEFUEHRT?
+Behauptung Anne Weniger - Pruefung anhand aller Finanzreporte 2001 - 2026
+Stand 19.12.2026
+===============================================================================
+
+ERGEBNIS
+  Die Behauptung wird von den Kontoauszuegen NICHT gestuetzt.
+
+  - Rechtlich ist das comdirect-Konto (KNR 118 7285638: Girokonto,
+    Tagesgeld PLUS, Verrechnungskonto, Depot, Visa) ein EINZELKONTO von
+    Klas. Alle 304 Reports 2001 - 2026 sind an "Herrn Klas Krueger"
+    adressiert. Hille erscheint nirgends als Inhaberin, Mitinhaberin oder
+    Bevollmaechtigte. Ihre Rente ist nie eingegangen, sie hat nie selbst
+    verfuegt.
+  - Tatsaechlich war es Klas' Anlage- und Rentenkonto: Seine DRV-Rente,
+    seine Wertpapiere, seine Erbschaften, seine Dauerauftraege. Das
+    gemeinsame Konto der Eheleute war das LzO-Konto 11 13 60 90, und
+    beide haben es auch so bezeichnet ("Gemeinschaftskonto").
+  - NEU (LzO-Auszug 2025, lzo_konto.11136090.txt): Auf das LzO-Konto
+    gingen Hilles Renten (DRV und VBL) UND Klas' VW-Betriebsrente. Klas
+    trug mit 3.412 EUR im Monat mehr zum gemeinsamen Konto bei als Hille
+    (ca. 2.970 EUR). Die Uebertraege vom LzO-Konto auf das comdirect-Konto
+    (ca. 15.000 EUR im Jahr) betrugen nur gut ein Drittel seiner
+    VW-Rente. Klas hat also mehr ins Gemeinschaftskonto eingezahlt, als er
+    sich von dort auf sein comdirect-Konto geholt hat.
+  - Was Hilles Seite anfuehren wird (Freistellungsauftrag fuer Ehegatten,
+    viele Uebertraege vom LzO-Konto, Zahlungen fuer Hille) erklaert sich
+    ohne ein Gemeinschaftskonto. Die einzelnen Punkte stehen unten.
+  - Selbst wenn man der Behauptung folgte, waere sie fuer Hilles Seite
+    wenig ergiebig (Abschnitt 6): Die Haelfte des comdirect-Guthabens
+    (ca. 55.600) verschiebt die Forderung nur um ca. +24.000.
+
+  Einschaetzung: Die Kontoinhaberschaft ist eindeutig. Wirtschaftlich
+  gibt es einzelne gemeinsame Vorgaenge; das ganze Konto als "gemeinsam
+  gefuehrt" zu werten, tragen die Auszuege nicht.
+
+KEINE RECHTSBERATUNG. Grundlage: alle 3.792 Buchungen aus den 304
+Reports comdirect_kto\*.pdf (saldengeprueft, siehe
+comdirect_kto.zugewinnberechnung.txt, Abschnitt 0). Fruehere Kurzbewertungen:
+bewertung_comdirect_kto\pruefung_gemeinschaftskonto1.txt und ...2.txt.
+
+
+-------------------------------------------------------------------------------
+1. RECHTLICHER MASSSTAB (zur Einordnung)
+-------------------------------------------------------------------------------
+
+  - Wem ein Bankguthaben zusteht, richtet sich im Aussenverhaeltnis nach
+    dem Kontovertrag (Inhaber). Hier: nur Klas.
+  - Bei Eheleuten kann im INNENVERHAELTNIS trotzdem eine Bruchteils-
+    gemeinschaft am Guthaben eines Einzelkontos bestehen (§§ 741 ff. BGB),
+    wenn beide nach ihrer Absprache und Handhabung gemeinsam sparen
+    wollten (Rechtsprechung des BGH zum "Oder-Konto" und zum Einzelkonto
+    unter Eheleuten). Darlegen und beweisen muss das, wer es behauptet,
+    also Hilles Seite.
+  - Typische Merkmale dafuer: Einkuenfte BEIDER fliessen auf das Konto,
+    beide verfuegen, beide bestreiten daraus den Haushalt, ausdrueckliche
+    Abrede "das gehoert uns beiden".
+  - Folge, falls bejaht: Hille haette einen Anspruch auf die Haelfte des
+    Guthabens; das waere eine Schuld im Endvermoegen Klas' und Vermoegen
+    Hilles (Abschnitt 6).
+
+
+-------------------------------------------------------------------------------
+2. WAS GEGEN EIN GEMEINSCHAFTSKONTO SPRICHT
+-------------------------------------------------------------------------------
+
+  a) INHABER UND ANSCHRIFT
+     Alle Reports 06/2001 - 02/2026 an "Herrn Klas Krueger" (Kattowitzer
+     Str. 5, ab 12/2004 Uferstr. 2); ab 05/2026 "Klas Krueger NACHLASS".
+     Saldenbestaetigung comdirect 08.10.2026: Konten "Klas Krueger".
+     Kein Report nennt Hille als Inhaberin oder Bevollmaechtigte.
+
+  b) EINKUENFTE: NUR KLAS
+     - DRV-Rente Klas (97050220438K00711) monatlich direkt auf das
+       Girokonto, 06/2010 - 01/2026, zusammen 331.413 EUR (190 Zahlungen).
+       Vorher (bis 2010) ging die Rente offenbar auf das LzO-Konto:
+       25.05.2010 "START MAI 2010" 1.350, 07.06.2010 "RENTE" 1.504,47
+       (Report 20100601.05, 20100701.06).
+     - Hilles Renten (DRV 97068200837R50711, VBL 66520083768100103) sind
+       in 25 Jahren KEIN EINZIGES MAL auf dem comdirect-Konto eingegangen.
+       Sie gingen auf das LzO-Gemeinschaftskonto (Abschnitt 3 b).
+     - Dividenden/Zinsen nur aus Klas' Depot. Das Depot lautete allein auf
+       Klas; ein gemeinsames Depot gab es getrennt bei der LzO und wurde
+       2013 aufgeloest (siehe 3 d).
+
+  c) VERFUEGUNGEN: NUR KLAS
+     - Ueberweisungen, Wertpapierorders, Uebertraege: Auftraggeber stets
+       Klas. Keine Karte, keine Barabhebung, kein Auftrag, der auf Hille
+       hindeutet.
+     - Die Online-Ueberweisungen 2025/2026 (Haushaltshilfe Mehrens, Anne
+       "Hemden Klas", "Taschengeld Hille", Einkaeufe Fabian) betreffen
+       Klas' Pflege; nach Annes eigener Ueberweisung 13.06.2025
+       "Taschengeld Hille" (200 EUR, Report 20250701.06) bekam Hille Geld
+       VON Klas' Konto - sie verfuegte nicht selbst darueber.
+
+  d) KEIN HAUSHALTSKONTO
+     Vom comdirect-Konto wurden praktisch keine laufenden Haushaltskosten
+     bezahlt (kein Einkauf, keine Energie, keine Versicherung, keine
+     Lebensmittel). Bargeld/Karte 2001 - 2026 zusammen nur 3.754 EUR.
+     Der Haushalt lief ueber das LzO-Konto: Klas ueberwies dorthin z. B.
+     19.07.2010 "500 ZUM LEBEN", 24.03.2022 500 "Uebertrag fuer Lebens-
+     kosten von Hille", 26.04.2024 300 "zum Leben", 19.01.2026 4.000
+     "Kontoauffuellung von Comdirect".
+
+  e) DIE EHELEUTE HABEN SELBST UNTERSCHIEDEN
+     - Das LzO-Konto heisst in den Buchungen "HILLE UND KLAS KRUEGER",
+       "Klas Krueger Hille Krueger" und "GEMEINSCHAFTSKONTO" (04.10.2013,
+       Report 20131101.10). Im Nachlassverzeichnis und in der Salden-
+       bestaetigung der LzO ist es als Gemeinschaftskonto behandelt.
+     - Zahlungen an das LzO-Konto tragen Texte wie "UEBERTRAG AUF LZO",
+       "Kontenausgleich", "Monatsausgleich", Zahlungen von dort "UEBERTRAG
+       AUF EIGENES KONTO" (aus Klas' Sicht: auf sein Konto bei comdirect).
+     - Hilles eigenes Geld wurde ausdruecklich als ihres gekennzeichnet und
+       getrennt gehalten: Sparda-Konto Hille (2010 - 2020), Zweitdepot
+       "fuer Hille" 2019 - 2022 (Uebertrag 07.11.2019 "von Hilles SPARDA -
+       Guthaben", Report 20191203.11), Durchleitung der DI-Plaza-
+       Ausschuettung "fuer Hille" 02./03.07.2020 (Report 20200803.07).
+       Wer so genau trennt, fuehrt das comdirect-Konto nicht als
+       gemeinsames.
+     - Klas' Notiz zur Schenkung 2019 (201902_hille_schenkung.pdf) nennt
+       ausdruecklich ein "gemeinsames Praemiensparkonto" (LzO
+       4587351323) - im Gegensatz zu seinen eigenen Konten.
+
+  f) GROSSE VERMOEGENSZUFLUESSE WAREN KLAS' EIGENE
+     - Erbe Gundula 2009/2010 (u. a. "2.RATE WG.GUNDULA", "ERBE
+       GUNDULA/BHW", "HAUSANTEIL HL"), Report 20091102.10, 20100201.01.
+     - 06.02.2019 68.000: Aufloesung von Klas' eigenem Praemiensparkonto
+       4587150725 (Guthaben 53.223,43; Kontoauszug "Herrn Klas Krueger",
+       201902_klas_haus_luebeck.pdf).
+     - Treuhandgeld Fabian 10.09.2018 100.000, weitergeleitet ins
+       Fisher-Depot (Report 20181001.09).
+     - Zuwendungen an die eigenen Soehne 2014/2015 und 2019/2020 und an
+       Hilles Familie (Merle 2020, Jan-Darlehen 2020) - jeweils von Klas
+       verfuegt.
+
+
+-------------------------------------------------------------------------------
+3. WAS HILLES SEITE ANFUEHREN KOENNTE - UND WIE ES SICH ERKLAERT
+-------------------------------------------------------------------------------
+
+  a) FREISTELLUNGSAUFTRAG IN EHEGATTENHOEHE
+     Befund: Eingereichter Freibetrag 2021/2022 1.602, ab 2023 2.000 EUR
+     (= Ehegattenbetrag). Frueher 1.700 DM (2001), 870 (2002 - 2004),
+     0 (2005 - 2008, 2017 - 2020), 800 - 1.100 (2009/2010).
+     Erklaerung: Bei zusammen veranlagten Eheleuten ist ein gemeinsamer
+     Freistellungsauftrag ueblich und steuerlich bedingt. Er sagt nichts
+     darueber, wem das Guthaben gehoert. Die Hoehe schwankte jahrzehnte-
+     lang und wurde nur 2021 - 2026 voll ausgeschoepft (Fisher-Depot und
+     comdirect zusammen).
+
+  b) VIELE UEBERTRAEGE VOM LZO-GEMEINSCHAFTSKONTO
+     Befund: 2001 - 2024 kamen 336.627 EUR vom LzO-Konto, 455.164 gingen
+     dorthin (184 Buchungen). Netto floss mehr AN das Gemeinschaftskonto
+     als von dort zurueck (2001 - 2005 und 2007: stark; danach umgekehrt).
+     Davon mit Verwendungszweck 168.112, u. a.:
+       Hilles Acker fuer den Wohnungskauf 2004       119.500
+       Erbe Gundula 2009/2010                         ca. 104.000 (u. a.)
+       Klas' Praemiensparkonto 06.02.2019              68.000
+       Bundesschuldenkonto 2012 - 2017                 39.224
+       Ruecklagen Statik/Akustik 2009, "Buscha" 2014   je ca. 20.000/27.000
+     Ohne Verwendungszweck ("Ubertrag auf Pluskonto") 2010 - 2024:
+     168.515, im Schnitt ca. 12.000 EUR im Jahr.
+     Erklaerung: Bis 06/2010 ging Klas' DRV-Rente auf das LzO-Konto
+     (2.b). Seine VW-Betriebsrente ging bis zuletzt dorthin - BELEGT durch
+     den LzO-Auszug (lzo_konto.11136090.txt):
+
+       Rente auf LzO 11136090      | Mai/Juni 2025 | Jahr (x 12) | Anteil
+       ----------------------------+---------------+-------------+-------
+       Klas: VW AG Betriebsrente   |  3.412,06     |   ca. 40.900|  53 %
+         (10.05. und 30.06.2025)   |               |             |
+       Hille: DRV-Rente            |  1.951,82 /   |   ca. 24.300|
+         (30.05.2025 / ab 07.2025) |  2.024,80     |             |
+       Hille: VBL-Rente            |    946,56     |   ca. 11.400|
+       Hille zusammen              |  ca. 2.971    |   ca. 35.700|  47 %
+       ----------------------------+---------------+-------------+-------
+       Klas' DRV-Rente (2.199,21) ging dagegen auf das comdirect-Konto.
+
+     Vergleich mit den Uebertraegen LzO -> comdirect ohne Verwendungs-
+     zweck (Abschnitt 4 und comdirect_kto.zugewinnberechnung.txt):
+       2016 - 2024 zusammen 133.900, also ca. 14.900 EUR im Jahr
+       = gut ein Drittel der VW-Rente, die Klas im selben Zeitraum
+       auf das LzO-Konto einzahlte (ca. 38.000 - 41.000 EUR/Jahr).
+       2025 gar kein Uebertrag mehr; im Gegenteil 19.01.2026 4.000 EUR von
+       comdirect an das LzO-Konto ("Kontoauffuellung von Comdirect").
+
+     Folge:
+     - Die Uebertraege an Klas stammen rechnerisch voll aus seiner eigenen
+       VW-Rente. Hilles Renten reichten nicht aus, um daneben etwas fuer
+       Klas' comdirect-Konto uebrig zu lassen - sie wurden fuer den
+       gemeinsamen Haushalt verbraucht.
+     - Das spricht gegen Annes Darstellung: Nicht Hilles Geld floss auf
+       Klas' Konto, sondern Klas finanzierte mit gut 60 % seiner VW-Rente
+       (ca. 25.000 EUR im Jahr) den gemeinsamen Haushalt mit - zusaetzlich
+       zum Hausgeld der Wohnung Hilles vom comdirect-Konto.
+     - Einschraenkung: Belegt sind nur Mai/Juni 2025. Die Hoehe der Renten
+       in frueheren Jahren und die Ausgaben vom LzO-Konto (Haushalt) sind
+       nicht belegt.
+
+  c) ZAHLUNGEN FUER HILLE VOM COMDIRECT-KONTO
+     Hausgeld Uferstrasse (115.378 EUR 2010 - 2026), Ackerpacht an Hilles
+     Sparda-Konto (13.985), Enkelfuehrerschein-Konto (20.800),
+     Wanderreise 2020 "fuer Hille u. Klas" (240), Taschengeld Hille 2025.
+     Erklaerung: Klas hat FUER Hille bezahlt (Zuwendungen, Unterhalt,
+     Wohnkosten mit Wohnrecht). Dass ein Ehegatte von seinem Konto Kosten
+     des anderen traegt, macht das Konto nicht gemeinsam - im Gegenteil:
+     Das sind Leistungen Klas' an Hille (fuer § 1380 BGB eher guenstig,
+     comdirect_kto.zugewinnberechnung.txt, Abschnitt 5 und 7).
+
+  d) GEMEINSAMES AKTIENDEPOT 2013
+     04.10.2013 +25.681,23 "GEMEINSCHAFTSKONTO AKTIEN AUSZAHLUNG AKTIEN-
+     DEPOT" (Report 20131101.10). Ein gemeinsames Depot gab es - aber bei
+     der LzO, nicht bei comdirect. Der Erloes floss auf Klas' Konto. Hier
+     kann Hilles Seite ihre Haelfte (ca. 12.840 EUR) als in Klas'
+     Vermoegen gelangt ansehen; das ist ein einzelner Vorgang, kein
+     Beweis fuer ein gemeinsames comdirect-Konto.
+
+  e) BUNDESSCHULDENKONTO 2012 - 2017
+     39.224 EUR vom LzO-Konto mit Text "UEBERTRAG VOM BUNDESSCHULDEN
+     KONTO" bzw. "FAELLIGER BUNDESWERTPAPIERE" (Reports 20120202.01,
+     20120301.02, 20120502.04, 20131231.12, 20171201.11).
+     Hille hatte 1992 Bundeswertpapiere (48.000/29.000 DM, Anfangs-
+     vermoegen H1). War das Bundesschuldenkonto ihres, ist Hilles Geld in
+     Klas' Depot geflossen. Das ist der staerkste Einzelpunkt fuer Hilles
+     Seite. Er betrifft aber nur diese 39.224 EUR, nicht das Konto als
+     Ganzes, und ist eine Zuwendung Hilles an Klas (bzw. Anfangsvermoegen
+     Hilles, das sie ausgegeben hat).
+     OFFEN: Inhaber des Bundesschuldenkontos (Finanzagentur).
+
+  f) "KLAS KRUEGER HILLE KRUEGER" ALS AUFTRAGGEBER
+     Erscheint bei Eingaengen. Das ist der Kontoname des LzO-Gemeinschafts-
+     kontos, das als Auftraggeber angezeigt wird - kein Hinweis auf
+     Mitinhaberschaft bei comdirect.
+
+
+-------------------------------------------------------------------------------
+4. UEBERSICHT DER GELDSTROEME 2001 - 2026 (ohne interne Umbuchungen)
+-------------------------------------------------------------------------------
+
+  Kategorie                                 |  Eingang  |  Ausgang  | Anz.
+  ------------------------------------------+-----------+-----------+-----
+  Wertpapiere, Dividenden, Zinsen, Gebuehren| 1.214.602 |-1.668.622 | 1199
+  LzO-Gemeinschaftskonto                    |   336.627 |  -455.164 |  184
+  DRV-Rente Klas                            |   331.413 |         0 |  190
+  andere Konten/Depots Klas (Fisher,        |   191.196 |  -109.917 |   38
+    Zweitdepot, Praemiensparen, Nachlass)   |           |           |
+  Bernd/Fabian (Treuhand, Schenkungen)      |   118.456 |  -345.126 |   18
+  Hausgeld Uferstrasse                      |     3.779 |  -115.378 |  200
+  Enkelfuehrerschein-Sparkonto              |         0 |   -20.800 |  104
+  Praemiensparen Klas (Dauerauftrag)        |         0 |   -22.880 |  104
+  Ackerpacht an Hille (Sparda)              |       800 |   -13.985 |   20
+  Genussrechte / Genossenschaft             |     9.042 |   -21.045 |   31
+  Karte / Bargeld                           |        61 |    -3.754 |   26
+  sonstige Dritte                           |  (siehe comdirect_kto.zugewinn-
+                                            |   berechnung.txt, Abschn. 6, 12)
+  ------------------------------------------+-----------+-----------+-----
+  Von Hille selbst (eigene Rente, eigenes Konto) direkt eingegangen: 0
+  (ausser 2010 der Ruecklauf ihrer eigenen Sparanlage 4.900 und
+  Fondserloese 2022 fuer ihre Schenkung).
+
+
+-------------------------------------------------------------------------------
+5. WAS BEI EINER AUSEINANDERSETZUNG NOCH GEBRAUCHT WIRD
+-------------------------------------------------------------------------------
+
+  [ ] comdirect: Kontoeroeffnungsunterlagen 2001 (Inhaber, Vollmachten),
+      Bestaetigung "keine Vollmacht fuer Hille Krueger".
+  [x] LzO 11136090: Eingang VW-Betriebsrente Klas und Renten Hilles
+      (DRV, VBL) belegt fuer 05/06 2025 (lzo_konto.11136090.txt).
+  [ ] LzO 11136090: Rentenbescheide oder je ein Jahresauszug fuer z. B.
+      2015 und 2020 (Hoehe der Renten frueher), ggf. grobe Uebersicht der
+      Ausgaben (Haushalt).
+  [ ] VW-Betriebsrente: Rentenmitteilungen (Hoehe 2010 - 2025).
+  [ ] Bundesschuldenverwaltung/Finanzagentur: Inhaber des Kontos, aus dem
+      2012 - 2017 39.224 EUR kamen.
+  [ ] Bei Anne nachfragen, worauf sie ihre Behauptung stuetzt (konkrete
+      Vorgaenge, Absprachen, Unterlagen). Darlegungslast liegt bei ihr.
+
+
+-------------------------------------------------------------------------------
+6. WAS DIE BEHAUPTUNG RECHNERISCH BEDEUTEN WUERDE
+-------------------------------------------------------------------------------
+
+  Annahme: Hille stuende die Haelfte des comdirect-Guthabens am
+  05.02.2026 zu (Konten 51.487,46 + Depot 59.680,78 = 111.168,24 -> 1/2 =
+  55.584). Dann: Endvermoegen Klas und Nachlass -55.584, Endvermoegen
+  Hille +55.584 (ihr Zugewinn bleibt 0).
+
+                          | heute (Planung) | mit Behauptung | Differenz
+  ------------------------+-----------------+----------------+----------
+  ohne latente Steuer     |                 |                |
+    ZGA + PT              |     310.635     |     279.369    |
+    + Haelfte comdirect   |          -      |      55.584    |
+    Hille insgesamt       |     310.635     |     334.953    |  +24.318
+  mit latenter Steuer     |                 |                |
+    Hille insgesamt       |     237.047     |     261.366    |  +24.318
+  ------------------------+-----------------+----------------+----------
+
+  Die Wirkung ist begrenzt, weil der Vermoegensabfluss den Zugewinn-
+  ausgleich (zur Haelfte) und den Pflichtteil (zu 1/8) wieder senkt.
+
+  WICHTIG: Gefaehrlich waere nur eine Ausdehnung auf das FISHER-DEPOT
+  (1,32 Mio. EUR, ebenfalls auf Klas' Namen, gespeist aus dem comdirect-
+  Depot 09/2018 und dem Treuhandgeld Fabians). Haelfte Fisher +
+  comdirect fuer Hille: ihre Gesamtforderung stiege auf ca. 811.000 EUR.
+  Die Auszuege geben dafuer nichts her (Abschnitt 2); Klas hat das
+  Fisher-Depot 2018 allein aus seinem comdirect-Depot (ca. 540.000 EUR)
+  und Fabians 100.000 EUR aufgebaut. Darauf achten, dass die Behauptung
+  nicht stillschweigend auf "alle Konten Klas'" erweitert wird.
+
+
+===============================================================================
+Erstellt 19.12.2026 aus comdirect_kto\*.pdf (304 Reports 2001 - 2026)
+und lzo_konto.11136090.txt (Renteneingaenge LzO 05/06 2025).
+Rechnung mit zugewinn_berechnung\berechnung_grob.py (Planungsvariante Z1).
+Keine Rechtsberatung.
+===============================================================================

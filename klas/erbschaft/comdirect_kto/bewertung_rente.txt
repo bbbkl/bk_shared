@@ -1,0 +1,130 @@
+===============================================================================
+BEWERTUNG: RENTENZAHLUNGEN - EIGENES VERMOEGEN ODER ZUGEWINN?
+Stand 19.12.2026
+===============================================================================
+
+KURZ GESAGT
+  Rentenzahlungen sind kein geschuetztes Eigenvermoegen. Was Klas waehrend
+  der Ehe aus seinen Renten angespart hat und am 05.02.2026 noch vorhanden
+  war, gehoert zu seinem Zugewinn. Das ist in der Rechnung bereits so
+  enthalten - es muss nichts zusaetzlich angesetzt werden.
+
+  Die Rentenansprueche selbst (DRV, VW, VBL) fallen dagegen nicht in den
+  Zugewinnausgleich.
+
+  Die Frage, auf welches Konto welche Rente floss, entscheidet nicht, OB
+  etwas Zugewinn ist, sondern WEM das angesparte Geld gehoert (Klas oder
+  anteilig Hille).
+
+KEINE RECHTSBERATUNG. Einschaetzung der Mandanten; um Bestaetigung durch
+RAin Schulze wird gebeten (Abschnitt 5).
+
+
+-------------------------------------------------------------------------------
+1. ANGESPARTE RENTE IST ZUGEWINN
+-------------------------------------------------------------------------------
+
+  - Der Zugewinn ist reiner Stichtagsvergleich (§§ 1373 - 1375 BGB):
+      Endvermoegen 05.02.2026 - Anfangsvermoegen 20.11.1992 (indexiert).
+    Woher das Geld stammt, spielt grundsaetzlich keine Rolle.
+  - Ausgenommen sind nur die Erwerbe nach § 1374 Abs. 2 BGB: Erbschaften,
+    Schenkungen, Ausstattungen. Sie werden dem Anfangsvermoegen
+    zugerechnet. Deshalb stehen dort Erbe Mutter Else 1998 (K5) und Erbe
+    Gundula 2009 (K6).
+  - Rente, Gehalt, Dividenden und Zinsen sind KEIN privilegierter Erwerb.
+    Was davon am Stichtag noch vorhanden war - auf dem comdirect-Konto,
+    im Fisher-Depot, als Haelfte des LzO-Gemeinschaftskontos -, steckt im
+    Endvermoegen und damit im Zugewinn.
+  - Was waehrend der Ehe ausgegeben wurde (Haushalt, Hausgeld, Reisen,
+    Schenkungen ausserhalb von § 1375 Abs. 2), ist weg und zaehlt nicht.
+
+  Folge fuer die Rechnung:
+    Das Endvermoegen Klas (1.464.968 EUR inkl. Genussrechte SK3) enthaelt
+    die ueber Jahre angesparten Rentenueberschuesse bereits. Keine
+    gesonderte Position, keine Doppelzaehlung.
+
+
+-------------------------------------------------------------------------------
+2. RENTENANSPRUECHE SELBST - NICHT IM ZUGEWINN
+-------------------------------------------------------------------------------
+
+  - Anrechte auf gesetzliche Rente und Betriebsrente (DRV, VW AG, VBL)
+    werden bei Scheidung im Versorgungsausgleich geteilt (VersAusglG),
+    nicht im Zugewinnausgleich (§ 2 Abs. 4 VersAusglG).
+  - Bei Beendigung der Ehe durch Tod findet kein Versorgungsausgleich
+    statt. Klas' Rentenansprueche sind mit seinem Tod erloschen und stehen
+    mit 0 in seinem Endvermoegen.
+  - Hilles eigene Renten (DRV 97068200837R50711, VBL 66520083768100103)
+    und eine etwaige Witwenrente aus DRV oder VW sind ihre eigenen
+    Versorgungsansprueche. Sie zaehlen nicht zu ihrem Zugewinn.
+  - Anders: Kapital-Lebensversicherungen sind Vermoegen und fallen in die
+    Rechnung. Deshalb steht K4 (Lebensversicherungen 88.854 DM) im
+    Anfangsvermoegen Klas.
+
+
+-------------------------------------------------------------------------------
+3. RENTENFLUESSE - WOHIN GING WELCHE RENTE?
+-------------------------------------------------------------------------------
+
+  Rente                       | Konto               | Hoehe        | Beleg
+  ----------------------------+---------------------+--------------+----------
+  Klas DRV 97050220438K00711  | comdirect Girokonto | 2.199,21/Mon.| comdirect-
+                              | (ab 06/2010; vorher | (2025)       | Reports
+                              | LzO)                | 331.413 ges. | 2010-2026
+  Klas VW AG Betriebsrente    | LzO 11136090        | 3.412,06/Mon.| lzo_konto.
+                              |                     | (2025)       | 11136090
+  Hille DRV 97068200837R50711 | LzO 11136090        | 1.951,82 /   | lzo_konto.
+                              |                     | 2.024,80     | 11136090
+  Hille VBL 66520083768100103 | LzO 11136090        | 946,56/Mon.  | lzo_konto.
+                              |                     |              | 11136090
+  ----------------------------+---------------------+--------------+----------
+
+  Auf das LzO-Gemeinschaftskonto (Stand 2025):
+    Klas  ca. 40.900 EUR/Jahr (53 %), Hille ca. 35.700 EUR/Jahr (47 %).
+  Ueberträge LzO -> comdirect ohne Verwendungszweck 2016 - 2024:
+    133.900 EUR, ca. 14.900 EUR/Jahr = gut ein Drittel der VW-Rente.
+  Einschraenkung: belegt sind nur Mai/Juni 2025.
+
+
+-------------------------------------------------------------------------------
+4. BEDEUTUNG FUER DIE GEMEINSCHAFTSKONTO-FRAGE
+-------------------------------------------------------------------------------
+
+  - Zugewinn ist das angesparte Geld in jedem Fall. Die Frage ist nur,
+    bei WEM es steht.
+  - Stammen Klas' Ueberträge vom Gemeinschaftskonto aus seiner eigenen
+    VW-Rente (so die Zahlen 2025), gehoert das comdirect-Guthaben ihm. Es
+    steht voll in seinem Endvermoegen - so ist gerechnet.
+  - Haette Hille dort eigene Rente mitgespart, stuende ihr ein Anteil zu.
+    Das verschiebt Vermoegen von Klas zu Hille: bei der Haelfte des
+    comdirect-Guthabens (55.584 EUR) Forderung ca. +24.300 EUR
+    (pruefung_gemeinschaftskonto.txt, Abschnitt 6).
+  - Das Guthaben auf dem LzO-Gemeinschaftskonto selbst (6.577,54 EUR) ist
+    bereits je zur Haelfte angesetzt (3.288,77 im Nachlassverzeichnis).
+
+
+-------------------------------------------------------------------------------
+5. EINZELPUNKTE UND FRAGE AN DIE ANWAELTIN
+-------------------------------------------------------------------------------
+
+  - Rente Februar 2026 (30.01.2026, 2.199,21 EUR, Report 20260202.01):
+    stand Klas zu (Zahlung bis Ende des Todesmonats); im Kontostand
+    05.02.2026 und damit im Endvermoegen enthalten.
+  - 16.02.2026 +249,26 "Renten Service BEITRAEGE NACH TODESTAG"
+    (Report 20260302.02): Erstattung an den Nachlass, nach dem Stichtag,
+    unbedeutend.
+  - Witwenrente Hilles: kein Vermoegen im Sinne des Zugewinns; ohne
+    Wirkung.
+
+  FRAGE an RAin Schulze:
+    Bestaetigung, dass angesparte Renteneinkuenfte normaler Zugewinn sind
+    und Versorgungsanrechte (DRV, VW, VBL, Witwenrente) bei Beendigung
+    der Zugewinngemeinschaft durch Tod ausser Betracht bleiben.
+
+
+===============================================================================
+Grundlagen: comdirect_kto\*.pdf, lzo_konto.11136090.txt,
+            pruefung_gemeinschaftskonto.txt, comdirect_kto.zugewinn-
+            berechnung.txt, zugewinn_berechnung\berechnung_grob.py.
+Erstellt 19.12.2026. Keine Rechtsberatung.
+===============================================================================

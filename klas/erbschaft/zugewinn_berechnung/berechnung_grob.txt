@@ -1,15 +1,19 @@
 ===============================================================================
 GROBE BERECHNUNG ZUGEWINNAUSGLEICH + KLEINER PFLICHTTEIL
-Stand 18.12.2026 (latente Steuer berechnet; Grundbuch Uferstrasse liegt vor)
+Stand 19.12.2026 (Funde comdirect-Konto eingearbeitet)
 ===============================================================================
 
 KURZ GESAGT
-  Planungswert: ca. 299.000 EUR (ohne Abzug der latenten Steuer)
-      Zugewinnausgleich   ca. 136.700 EUR
-      kleiner Pflichtteil ca. 162.700 EUR
+  Planungswert: ca. 310.600 EUR (ohne Abzug der latenten Steuer)
+      Zugewinnausgleich   ca. 146.700 EUR
+      kleiner Pflichtteil ca. 163.900 EUR
   Mit Abzug der latenten Steuer (168.200 EUR) beim Zugewinnausgleich:
-                          ca. 225.800 EUR
-  Spanne: ca. 180.000 bis 395.000 EUR.
+                          ca. 237.000 EUR
+  Spanne: ca. 190.000 bis 405.000 EUR.
+
+  NEU 19.12.2026: +11.250 EUR gegenueber 18.12., weil die Genussrechte
+  "Saubere Kraftwerke 3" (20.000 EUR) im Nachlassverzeichnis fehlen und
+  jetzt im Endvermoegen stehen (Abschnitt UPDATE 19.12.2026).
 
   Vergleich: Abfindung aus Vertrag 03 = 190.000 EUR.
 
@@ -24,6 +28,53 @@ KEINE RECHTSBERATUNG. Kaufkraftfaktoren grob, nach VPI genau pruefen.
 Rechenskript: berechnung_grob.py. Ausfuehrliche Herleitung mit Belegen:
 25_anwaeltin_berechnung_posten.txt.
 
+
+-------------------------------------------------------------------------------
+UPDATE 19.12.2026 - FUNDE AUS DEM COMDIRECT-KONTO
+-------------------------------------------------------------------------------
+
+  Quelle: comdirect_kto\comdirect_kto.zugewinnberechnung.txt (alle 304
+  Finanzreporte 2001 - 2026, Buchungen saldengeprueft).
+
+  1. GENUSSRECHTE "SAUBERE KRAFTWERKE 3" - EINGERECHNET
+     - 30.01.2012 20.000 EUR an Planet Energy (Vertrag 20120365);
+       Ausschuettungen bis 28.05.2026 -> Vertrag besteht.
+     - Fehlen im Nachlassverzeichnis. Jetzt im Endvermoegen Klas und im
+       Nachlass (Pflichtteil) mit Nennwert 20.000.
+     - EV Klas 1.464.968, Pflichtteilsbasis 1.458.042.
+     - Wirkung: Forderung +11.250. Stand per 05.02.2026 anfragen;
+       Nachlassverzeichnis berichtigen.
+
+  2. KAUF UFERSTRASSE 2003 - 2005 (Z2) - NEU BEWERTET
+     - Alle Buchungen comdirect <-> LzO-Gemeinschaftskonto 12/2002 -
+       05/2005: netto 42.600 EUR von Klas (nicht 67.078, nicht 55.500).
+     - Varianten "2004: 67.078" und "2004: 55.500" ersetzt durch
+       "2004: 42.600".
+
+  3. NUR EMPFINDLICHKEIT (nicht im Planungswert)
+     Posten                                         | Forderung
+     -----------------------------------------------+-----------
+     Hausgeld Uferstr. 12/2013-02/2026 (90.464) als |   -49.100
+       Zuwendung (§ 1380) - Rechtsfrage Wohnrecht   |
+     Enkelfuehrerschein-Konto, Hilles Haelfte 2019  |    -5.600
+       (10.400), von Klas bespart                   |
+     Kosten der Uebertragung 2013 (1.866)           |    -1.100
+     Hinzurechnung Zahlungen Klas ab 2016 (18.036): |    +7.900
+       Fuehrerscheine Bernd/Fabian 12.020, Heiz-    |
+       kostenzuschuss 2.300, Andrea Trueper 917,    |
+       Spenden 2.800                                |
+     -----------------------------------------------+-----------
+     (jeweils gegenueber Planungswert; Index 2019 grob 1,24)
+
+  4. WEITERE HINWEISE
+     - Notar-/Grundbuchkosten 2013 von Klas bezahlt; Kostenrechnungen
+       nennen den Geschaeftswert der Zuwendung Z1 -> anfordern.
+     - Zweitdepot 2019: 4.300 EUR waren Hilles Sparda-Geld; Klas' eigene
+       Zuzahlung nur 5.220 (nicht 9.300). Z3, nicht eingerechnet.
+     - Insolvenzquote Bast-Bau GmbH 2021: Spur zum Bauherrenmodell 1992.
+     - Ueber 2001 - 2024 flossen netto 317.000 EUR vom Gemeinschaftskonto
+       an Klas (Risiko Ausgleichsanspruch Hilles; dagegen: VW-Betriebsrente
+       ging vermutlich auf das Gemeinschaftskonto).
 
 -------------------------------------------------------------------------------
 UPDATE 18.12.2026 - LATENTE STEUER UND GRUNDBUCH UFERSTRASSE
@@ -138,7 +189,8 @@ UPDATE 13.12.2026 - NEUE UNTERLAGEN
 2. ENDVERMOEGEN 05.02.2026 (EUR)
 -------------------------------------------------------------------------------
 
-  Klas:  1.444.968 (Aktivnachlass); Pflichtteilsbasis 1.438.042
+  Klas:  1.464.968 (Aktivnachlass 1.444.968 + Genussrechte SK3 20.000);
+         Pflichtteilsbasis 1.458.042
   Hille:   400.000 (inkl. Uferstrasse 380.000) + DI Plaza ca. 16.700
            + Schenkungen 50.000 (02/2019, 07/2022) = 466.700
 
@@ -153,28 +205,28 @@ UPDATE 13.12.2026 - NEUE UNTERLAGEN
   Formeln (Hilles Zugewinn = 0):
     ZG Klas = EV Klas - latente Steuer + Zuwendung(idx) - AV Klas
     ZGA     = ZG Klas / 2 - Zuwendung(idx)
-    PT      = (1.438.042 - ZGA) / 8
+    PT      = (1.458.042 - ZGA) / 8
 
   Anrechnung § 1380         | lat.   | ZG Klas |     ZGA | PT 1/8 |  SUMME
   --------------------------+--------+---------+---------+--------+--------
-  keine                     |      0 | 492.900 | 246.400 |149.000 | 395.400
-  keine                     | 168 T  | 324.700 | 162.300 |159.500 | 321.800
-  2004: 67.078 (Wertpap.)   |      0 | 595.500 | 195.100 |155.400 | 350.500
-  2004: 67.078 (Wertpap.)   | 168 T  | 427.300 | 111.000 |165.900 | 276.900
-  2013: 165.000 (Haelfte    |      0 | 712.300 | 136.700 |162.700 | 299.400 <-
-        Uferstrasse)        | 168 T  | 544.100 |  52.600 |173.200 | 225.800 <=
-  2004: 55.500 + 2013:      |      0 | 797.300 |  94.300 |168.000 | 262.200
-        165.000             | 168 T  | 629.100 |  10.200 |178.500 | 188.600
+  keine                     |      0 | 512.900 | 256.400 |150.200 | 406.600
+  keine                     | 168 T  | 344.700 | 172.300 |160.700 | 333.100
+  2004: 42.600 (Kauf netto) |      0 | 578.100 | 223.900 |154.300 | 378.100
+  2004: 42.600 (Kauf netto) | 168 T  | 409.900 | 139.800 |164.800 | 304.500
+  2013: 165.000 (Haelfte    |      0 | 732.300 | 146.700 |163.900 | 310.600 <-
+        Uferstrasse)        | 168 T  | 564.100 |  62.600 |174.400 | 237.000 <=
+  2004: 42.600 + 2013:      |      0 | 797.500 | 114.100 |168.000 | 282.100
+        165.000             | 168 T  | 629.300 |  30.000 |178.500 | 208.500
   --------------------------+--------+---------+---------+--------+--------
   <- Planungswert ohne Abzug, <= mit Abzug der latenten Steuer beim ZGA.
   ErbSt Gundula nicht abgezogen: jeweils ca. -9.100 EUR.
   "168 T" = latente Steuer 168.200 EUR, nur beim Zugewinn abgezogen. Wird
   sie auch beim Pflichtteil abgezogen, sinkt der PT um weitere ca. 21.000
-  (z. B. Zeile 2013: Summe ca. 204.800).
+  (z. B. Zeile 2013: Summe ca. 216.000).
 
-  "2004: 55.500" = Hilles Kaufpreishaelfte 175.000 minus ihr Ackererloes
-  119.500 EUR; nur, falls belegt ist, dass Klas den Rest bezahlt hat.
-  Die Varianten "2004: 67.078" und "2004: 55.500" schliessen sich aus.
+  "2004: 42.600" = Saldo aller Buchungen zwischen Klas' comdirect-Konto
+  und dem LzO-Gemeinschaftskonto 12/2002 - 05/2005 (Kauf 12/2004). Ersetzt
+  die frueheren Varianten 67.078 und 55.500 (19.12.2026).
 
 
 -------------------------------------------------------------------------------
@@ -203,9 +255,15 @@ UPDATE 13.12.2026 - NEUE UNTERLAGEN
    2   | Abzug latente Steuer (168.200)     | ca. -73.600    | rechtlich
        | Hoehe: ERLEDIGT (berechnet)        | (nur ZGA)      | klaeren
        |                                    |                | (RAin Schulze)
-   3   | Wer zahlte Hilles Haelfte 2003/04  | bis ca. 37.000 | Kaufvertrag
-       |                                    |                | Wehage, LzO
+   3   | Wer zahlte Hilles Haelfte 2003/04  | ca. -28.500    | Kaufvertrag
+       | (comdirect: netto 42.600 von Klas) | (Z2 42.600)    | Wehage, LzO
        |                                    |                | 2003-2005
+   3a  | Genussrechte SK3: Stand 05.02.2026 | bis -11.250    | Green Planet
+       | (eingerechnet mit 20.000)          |                | Anlegerservice
+   3b  | Hausgeld Uferstr. ab 12/2013 als   | bis ca. -49.000| Hausgeld-
+       | Zuwendung (Rechtsfrage)            |                | abrechnungen
+   3c  | Hinzurechnung Zahlungen Klas ab    | ca. +7.900     | (liegt vor)
+       | 2016 (Fuehrerscheine u. a.)        |                | rechtlich
    4   | Beteiligung FA Duesseldorf 1992/93 | offen, beide   | Zeichnungs-
        |                                    | Richtungen     | schein, Kredit
    5   | Hauswert Luebeck 1998, Anteile     | wenige Tsd.    | Grundbuch HL
@@ -238,6 +296,7 @@ UPDATE 13.12.2026 - NEUE UNTERLAGEN
 Grundlagen: berechnung_grob.py, berechnung.20261213.txt,
             25_anwaeltin_berechnung_posten.txt, zugewinn_berechnung\*.pdf,
             latente_steuer\latente_steuer_berechnung.txt,
-            Grundbuchauszug Oldenburg A 417 vom 17.12.2026
-Erstellt: 21.11.2026, aktualisiert 18.12.2026. Keine Rechtsberatung.
+            Grundbuchauszug Oldenburg A 417 vom 17.12.2026,
+            comdirect_kto\comdirect_kto.zugewinnberechnung.txt
+Erstellt: 21.11.2026, aktualisiert 18./19.12.2026. Keine Rechtsberatung.
 ===============================================================================

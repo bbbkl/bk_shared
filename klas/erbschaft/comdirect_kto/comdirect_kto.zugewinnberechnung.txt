@@ -1,0 +1,530 @@
+===============================================================================
+COMDIRECT-KONTO KLAS (KNR 118 7285638) - FUNDE FUER DIE ZUGEWINNBERECHNUNG
+Vollstaendige Durchsicht aller Finanzreporte 06/2001 bis 10/2026
+Stand 19.12.2026
+===============================================================================
+
+KURZ GESAGT
+  Gegenueber der Auswertung vom 21.11.2026 (zugewinn_berechnung\
+  zugewinnausgleich_kto_comdirect.txt) gibt es fuenf neue, wichtige Funde:
+
+  1. GENUSSRECHTE "SAUBERE KRAFTWERKE 3" (Planet/Green Planet), 20.000 EUR,
+     gezeichnet 30.01.2012, laufen ueber den Tod hinaus. Sie fehlen im
+     Nachlassverzeichnis. Endvermoegen Klas zu niedrig -> Forderung bis
+     ca. +11.000 EUR. Nachlassverzeichnis korrigieren.          (Abschn. 2)
+  2. KAUF UFERSTRASSE 2003 - 2005: Rechnet man ALLE Buchungen mit dem
+     LzO-Gemeinschaftskonto zusammen, hat Klas ueber comdirect netto nur
+     ca. 42.600 EUR beigetragen - nicht 67.078 oder 103.000 EUR.
+     Betrifft Z2 und die Variante "2004: 67.078".                (Abschn. 3)
+  3. NOTAR- UND GRUNDBUCHKOSTEN DER UEBERTRAGUNG 2013 hat Klas bezahlt
+     ("Notargebuehr fuer Miteigentumsuebertragung"). Die Kostenrechnungen
+     nennen den Geschaeftswert = Wert der Zuwendung Z1.          (Abschn. 4)
+  4. HAUSGELD DER WOHNUNG UFERSTRASSE hat Klas auch nach der Uebertragung
+     an Hille weiter allein bezahlt: 90.464 EUR (12/2013 - 02/2026),
+     davon 76.406 EUR ab 05.02.2016. Rechtsfrage: Zuwendung (§ 1380) oder
+     eigene Wohnkosten (Wohnrecht)?                              (Abschn. 5)
+  5. WEITERE ZAHLUNGEN KLAS AN DRITTE AB 05.02.2016 (§ 1375 Abs. 2):
+     Fuehrerscheine der Enkel 12.020 EUR (u. a. an Bernd und Fabian),
+     Heizkostenzuschuss 2.300 EUR, Spenden. Bisher "Hinzurechnung 0".
+     Fuer die Mandanten unguenstig, aber offenzulegen.          (Abschn. 6)
+
+  Weitere Funde: Insolvenzquote Bast-Bau GmbH 2021 (Spur zum Bauherren-
+  modell 1992), Zweitdepot fuer Hille 2019 - 2022, Enkelfuehrerschein-
+  Sparkonto, Ackerpacht, Gemeinschaftskonto-Stroeme, Treuhand Fabian.
+
+  Wirkungen grob, Planungsvariante (Hilles Zugewinn = 0):
+    Endvermoegen Klas + 10.000                          Forderung ca. +5.600
+    Hinzurechnung § 1375 Abs. 2 bei Klas + 10.000       Forderung ca. +4.400
+    anrechenbare Zuwendung an Hille + 10.000            Forderung ca. -4.400
+
+KEINE RECHTSBERATUNG. Deutungen von Buchungstexten sind als solche
+gekennzeichnet.
+
+
+-------------------------------------------------------------------------------
+0. DATENGRUNDLAGE UND VORGEHEN
+-------------------------------------------------------------------------------
+
+  - 304 Finanzreporte comdirect_kto\JJJJMMTT.NN.pdf, 08.06.2001 bis
+    01.10.2026. Es fehlt nur der Report 03/2026 (nach dem Tod). Der
+    Report 20060301.02 enthaelt keine Umsaetze.
+  - Alle Konten: Tagesgeldkonto (bis 2009), Girokonto (ab 2010),
+    Tagesgeld PLUS, Verrechnungskonto (Depot), Visa.
+  - Die Buchungen wurden direkt aus den PDFs gelesen (3.792 Buchungen).
+    Kontrolle: In allen 907 Kontoabschnitten ergibt Alter Saldo + Summe
+    der Buchungen genau den Neuen Saldo (einzige Abweichung 2 Cent,
+    09/2001, DM-Rundung). Die Liste ist also vollstaendig.
+  - Wertpapierkaeufe/-verkaeufe, Dividenden, Zinsen, Gebuehren, Rente
+    und Umbuchungen zwischen Klas' eigenen comdirect-Konten wurden als
+    Routine ausgeblendet. Alle uebrigen Buchungen wurden einzeln geprueft.
+  - Fundstelle = Report, in dem die Buchung steht (Spalte "Report").
+  - Konten, die immer wieder vorkommen:
+      LzO DE08 2805 0100 0011 1360 90  Gemeinschaftskonto Klas und Hille
+      LzO DE64 2805 0100 4587 1507 25  Praemiensparen Klas (bis 02/2019)
+      LzO DE10 2805 0100 4587 3513 23  Sparkonto "Hille u. Klas",
+                                        Enkelfuehrerscheine (bis 02/2019)
+      Sparda DE67 4006 0560 0112 3193 57  Hille (erloschen 2020)
+      comdirect DE77 2004 1133 0128 2375 00  Zweitdepot (fuer Hille)
+      comdirect DE60 2004 1111 0131 4814 00  Fisher-Depot, Verrechnung
+
+
+-------------------------------------------------------------------------------
+1. ENDVERMOEGEN 05.02.2026 - ABGLEICH MIT DEM NACHLASSVERZEICHNIS
+-------------------------------------------------------------------------------
+
+  Saldenbestaetigung comdirect per 05.02.2026 (nachlass\saldenbestaetigung\
+  comdirect_saldenbestaetigung.pdf):
+    Girokonto            21.090,09
+    Tagesgeld PLUS       25.235,34
+    Verrechnungskonto     5.162,03
+                         ---------
+    Konten               51.487,46  = Nachlassverzeichnis "Sparguthaben" OK
+    Depot                59.680,78  = Nachlassverzeichnis                OK
+
+  Report 20260202.01: Gesamtsaldo 02.02.2026 110.437,94; zwischen 02.02.
+  und 05.02.2026 nur Kursschwankung. Report 20260302.02: keine weiteren
+  Zahlungen an oder von Dritten bis 02.03.2026 ausser Hausgeld (774) und
+  Rentenservice "BEITRAEGE NACH TODESTAG" +249,26 (16.02.2026).
+
+  -> Die comdirect-Werte im Nachlassverzeichnis stimmen. Was fehlt, steht
+     in Abschnitt 2.
+
+
+-------------------------------------------------------------------------------
+2. NEU: GENUSSRECHTE "SAUBERE KRAFTWERKE 3" - FEHLEN IM NACHLASS
+-------------------------------------------------------------------------------
+
+  Datum       |     Betrag | Buchung                               | Report
+  ------------+------------+---------------------------------------+-------------
+  30.01.2012  | -20.000,00 | an PLANET ENERGY, Kto 2020050102,     | 20120202.01
+              |            | BLZ 43060967 (GLS), "BET-NR. 20120365 |
+              |            | KD-NR. 810255"                        |
+  31.05.2013  |    +669,68 | PE Anlegerservice "Auszahlung Genuss- | 20130603.05
+              |            | rechte Saubere Kraftwerke 3 fuer das  |
+              |            | Geschaeftsjahr 2012"                  |
+  2014 - 2025 |   jaehrlich| Auszahlungen 172,93 bis 1.110,33,     | jeweils Mai
+              |            | Vertragsnr. 20120365                  |
+  28.05.2026  |    +624,96 | Green Planet Anlegerservice, Auszah-  | 20260601.05
+              |            | lung "Geschaeftsjahr 2025" - NACH dem |
+              |            | Tod: Vertrag besteht noch             |
+  ------------+------------+---------------------------------------+-------------
+
+  Zu unterscheiden:
+  - Genossenschaftsanteile Green Planet Energy eG, KdNr. 5258263660,
+    1.100 EUR (Kauf 11.09.2013 -1.045,00, Report 20131001.09). Diese STEHEN
+    im Nachlassverzeichnis (planet_energy_5258263660.pdf).
+  - Genussrechte III Nr. 20060338 (Zeichnung 11.10.2006, 2 x 500 EUR,
+    klas\vertraege\Planet Energy.jpg): am 31.03.2017 mit 1.000,00 EUR
+    zurueckgezahlt (Report 20170404.03). Erledigt.
+  - Genussrechte "Saubere Kraftwerke 3", Vertrag 20120365, 20.000 EUR:
+    NICHT im Nachlassverzeichnis, NICHT in der Saldenbestaetigung.
+
+  WIRKUNG
+  - Endvermoegen Klas und Nachlass zu niedrig um den Wert am 05.02.2026
+    (hoechstens Nennwert 20.000 EUR, falls keine Tilgungen).
+  - Forderung Hilles bis ca. +11.250 EUR (ZGA +10.000, PT +1.250).
+  - Das Nachlassverzeichnis vom 17.10.2026 ist als "vollstaendig"
+    versichert. Es sollte berichtigt werden, bevor die Gegenseite den
+    Posten findet (§ 260 BGB, § 2314 BGB).
+
+  NACHFRAGEN
+  [ ] Green Planet Anlegerservice GmbH: Bestaetigung Stand Genussrechts-
+      kapital Vertrag 20120365 per 05.02.2026, Tilgungen, Rueckzahlungs-
+      bedingungen. (Die Auszahlungen schwanken stark - Zins oder Tilgung?)
+  [ ] Gibt es weitere Zeichnungen (andere Vertragsnummern)?
+
+
+-------------------------------------------------------------------------------
+3. NEU BERECHNET: KAUF UFERSTRASSE 2003 - 2005 (Z2)
+-------------------------------------------------------------------------------
+
+  Bisher wurden nur die drei Auszahlungen 12/2004 (222.500) und einzelne
+  Eingaenge betrachtet. Hier ALLE Buchungen zwischen comdirect und dem
+  LzO-Gemeinschaftskonto 11136090 von 12/2002 bis 05/2005 (+ = an Klas):
+
+  Datum       |     Betrag |  laufend | Buchungstext              | Report
+  ------------+------------+----------+---------------------------+------------
+  06.12.2002  |  +4.000,00 |   +4.000 | "UEBERTRAG"               | 20021206.11
+  21.01.2003  |  -5.000,00 |   -1.000 | an LzO                    | 20030203.01
+  03.02.2003  |  -8.000,00 |   -9.000 | an LzO                    | 20030203.01
+  26.02.2003  | +31.500,00 |  +22.500 | "UEBERTRAG KAUFPREIS"     | 20030303.02
+  21.03.2003  |    -500,00 |  +22.000 | an LzO                    | 20030403.03
+  07.07.2003  |    -800,00 |  +21.200 | an LzO                    | 20030804.07
+  04.12.2003  |  -9.500,00 |  +11.700 | an LzO                    | 20031231.12
+  07.01.2004  |  +2.000,00 |  +13.700 | "UEBERTRAG FUER AP.4.01"  | 20040202.01
+  20.01.2004  |    +500,00 |  +14.200 | "UEBERTRAG"               | 20040202.01
+  09.02.2004  |  +2.000,00 |  +16.200 | "SPARRATE APP.02.04"      | 20040301.02
+  08.03.2004  |  +3.000,00 |  +19.200 | "UEBERTRAG KAUFPREIS/MAERZ"| 20040401.03
+  05.04.2004  |  -5.600,00 |  +13.600 | an LzO                    | 20040503.04
+  11.05.2004  |  +4.000,00 |  +17.600 | "SPARSUMME.MAI.APPTMT."   | 20040601.05
+  17.05.2004  |    -700,00 |  +16.900 | an LzO                    | 20040601.05
+  01.06.2004  |  +1.200,00 |  +18.100 | "RUECKLAGE F. EST."       | 20040601.05
+  15.06.2004  | +28.000,00 |  +46.100 | "ACKER FUER APPT."        | 20040701.06
+  21.06.2004  | +91.500,00 | +137.600 | "ACKER ETC. F. CAECILIEN- | 20040701.06
+              |            |          | HOF"                      |
+  11.08.2004  |  +4.000,00 | +141.600 | "UEBERTRAG FESTGELD"      | 20040901.08
+  11.11.2004  |  +7.400,00 | +149.000 | "UEBERTRAG TAGESGELD"     | 20041201.11
+  17.12.2004  | -63.400,00 |  +85.600 | an LzO (Kauf)             | 20041231.12
+  21.12.2004  | -67.100,00 |  +18.500 | an LzO (Kauf)             | 20041231.12
+  23.12.2004  | -92.000,00 |  -73.500 | an LzO (Kauf)             | 20041231.12
+  01.03.2005  |  -6.400,00 |  -79.900 | an LzO                    | 20050301.02
+  11.04.2005  |    -700,00 |  -80.600 | an LzO                    | 20050502.04
+  03.05.2005  | +38.000,00 |  -42.600 | "TAGESGELDKONTO"          | 20050601.05
+  ------------+------------+----------+---------------------------+------------
+  Netto von Klas' comdirect an das Gemeinschaftskonto:      42.600 EUR
+
+  Nicht eingerechnet: 19.01.2005 +40.000,00 "UEBERTRAG REST HAUS" von
+  "KLAS KRUEGER" allein - kommt NICHT vom Gemeinschaftskonto, sondern von
+  einem eigenen Konto Klas' (20050201.01).
+
+  BEFUND
+  - Von den 222.500 EUR waren 149.000 EUR vorher vom Gemeinschaftskonto
+    gekommen (darunter 119.500 "Acker"). 38.000 EUR flossen im Mai 2005
+    zurueck. Klas' comdirect hat netto ca. 42.600 EUR beigesteuert.
+  - Die Variante "2004: 67.078 (Wertpapierverkauf)" in der Berechnung
+    (Abschnitt 7 der Anwaeltinnenfassung) ist damit zu hoch. Z2 (55.500)
+    liegt in der Groessenordnung; Untergrenze nach comdirect: 42.600.
+  - DEUTUNG: Wessen Geld die uebrigen Eingaenge vom Gemeinschaftskonto
+    waren (Klas' VW-Betriebsrente? Hilles Rente?), zeigt erst der
+    LzO-Kontoauszug. "REST HAUS" 40.000 waere Klas' Geld, falls es in den
+    Kauf floss - es ging aber auf sein eigenes comdirect-Konto.
+
+  WIRKUNG
+  - Z2 mit 42.600 statt 55.500: Forderung ca. +5.600 gegenueber "Z1+Z2".
+  - Variante 67.078 nicht mehr verwenden bzw. mit 42.600 rechnen.
+
+  NACHFRAGEN
+  [ ] LzO-Auszuege 11136090 12/2002 - 06/2005 (Kaufpreiszahlung an Notar
+      Wehage / Verkaeufer, Herkunft der Eingaenge). Bereits als Punkt 3 in
+      25_belege_besorgen.txt.
+  [ ] "REST HAUS" 01/2005: von welchem Konto, welches Haus?
+
+
+-------------------------------------------------------------------------------
+4. NEU: KOSTEN DER UEBERTRAGUNG 2013 - VON KLAS BEZAHLT (Z1)
+-------------------------------------------------------------------------------
+
+  Datum       |    Betrag | Empfaenger / Text                     | Report
+  ------------+-----------+---------------------------------------+------------
+  22.11.2013  | -2.400,00 | FriedWald GmbH, Re.-Nr. 14092420      | 20131202.11
+  25.11.2013  |   -930,82 | Schwackenberg u. Partner, "Notargebuehr| 20131202.11
+              |           | fuer Miteigentumsuebertragung"        |
+  27.11.2013  |    -75,00 | Amtsgericht Oldenburg, 30a IV 1353/13 | 20131202.11
+              |           | (Verwahrung Testament)                |
+  27.11.2013  | -2.833,82 | Schwackenberg u. Partner, "Re. v.     | 20131202.11
+              |           | 25.11.2013 AZ 50194 13 2"             |
+  10.12.2013  |   -935,50 | Amtsgericht Oldenburg, Re. v.         | 20131231.12
+              |           | 09.12.2013, "OL A Bl.417 (8) Hille    |
+              |           | Krueger" (Grundbuch)                  |
+  ------------+-----------+---------------------------------------+------------
+
+  BEFUND
+  - Belegt die Uebertragung 2013 zusaetzlich (neben Grundbuch A 417).
+  - Klas trug die Kosten der Uebertragung (mind. 930,82 + 935,50 =
+    1.866,32 EUR). Sie gehoeren zur Zuwendung an Hille.
+  - Wichtiger: Notar- und Grundbuchkostenrechnungen nennen den
+    GESCHAEFTSWERT. Er zeigt, mit welchem Wert die Wohnungshaelfte 2013
+    angesetzt wurde (bisher nur Klas' Schaetzung 165.000).
+  - DEUTUNG: Die Rechnung 2.833,82 betrifft vermutlich das Testament
+    UR 61/2013 und/oder UR 58/13 (Wohnrecht, Rueckuebertragung).
+
+  NACHFRAGEN
+  [ ] Kostenrechnungen Schwackenberg vom 25.11.2013 (beide) und Kosten-
+      rechnung AG Oldenburg vom 09.12.2013 (Klas' Ordner; sonst Notariat
+      bzw. Grundakte). In die Anfrage an das Notariat
+      (notar_schwackenberg_urkunde_58-13_anfrage.txt) aufnehmen.
+
+
+-------------------------------------------------------------------------------
+5. NEU: HAUSGELD UFERSTRASSE - VON KLAS BEZAHLT
+-------------------------------------------------------------------------------
+
+  Klas hat das Hausgeld der Wohnung Uferstrasse 2 (WE 4.1) ab 06/2010
+  monatlich von seinem comdirect-Girokonto bezahlt (Verwalter Grossmann,
+  T. Braatz, ab 2018 Meyerdierks; zuletzt 774 EUR/Monat). Abrechnungs-
+  guthaben gingen ebenfalls an Klas (z. B. 08.10.2025 +796,74 "Hausgeld-
+  abrechnung 2024", Report 20251103.10).
+
+    Zeitraum                               |  Summe EUR | Eigentum
+    ---------------------------------------+------------+-----------------
+    06/2010 - 05.12.2013                   |     20.361 | je 1/2
+    06.12.2013 - 05.02.2026                |     90.464 | Hille allein
+      davon 05.02.2016 - 05.02.2026        |     76.406 |
+    ---------------------------------------+------------+-----------------
+    Fundstellen: alle Reports 2010 - 2026, Lastschriften "Meyerdierks
+    Immobilien ... 1877003701" bzw. ab 01/2025 "11877.103700 Krueger Hille".
+
+  BEDEUTUNG (Rechtsfrage)
+  - Seit 06.12.2013 gehoert die Wohnung Hille allein. Klas hatte Wohnrecht
+    (Abt. II Nr. 4/5) und wohnte dort (Reports an "Uferstr. 2" bis 02/2026).
+  - Sicht der Mandanten: Die Eigentuemerlasten (Ruecklage, Verwaltung,
+    Instandhaltung) traegt die Eigentuemerin. Klas hat sie fuer Hille
+    getragen -> Zuwendung, ggf. anrechenbar (§ 1380) oder zumindest Teil
+    der Zuwendung 2013.
+  - Sicht der Gegenseite: Klas nutzte die Wohnung; Hausgeld = eigene
+    Wohnkosten (Betriebskosten, Heizung); ehebezogener Unterhalt.
+  - Grob: je 10.000 EUR anrechenbar ca. -4.400 EUR Forderung. Selbst nur
+    der Eigentuemeranteil (Ruecklage, Verwaltung; geschaetzt 1/4 bis 1/3)
+    waere 20.000 - 30.000 EUR.
+
+  NACHFRAGEN
+  [ ] Hausgeldabrechnungen 2014 - 2025 (Meyerdierks): Aufteilung
+      Betriebskosten / Ruecklage / Verwaltung.
+  [ ] Regelt UR 58/13 die Lastentragung beim Wohnrecht?
+
+
+-------------------------------------------------------------------------------
+6. ZAHLUNGEN KLAS AN DRITTE AB 05.02.2016 (§ 1375 Abs. 2 BGB) - VOLLSTAENDIG
+-------------------------------------------------------------------------------
+
+  Datum        |     Betrag | an / Text                     | Report      | Einordnung
+  -------------+------------+-------------------------------+-------------+-----------
+  03.03. -     |   2.000,00 | Rosemarie Huettner, "Renten-  | 20160404.03 | bekannt,
+  05.12.2016   | (10 x 200) | ergaenzung"                   | - 20170101.12| sittl. Pfl.
+  15.08.2016   |   1.000,00 | an LzO, "Uebertrag wg. Spende | 20160902.08 | Spende
+               |            | an Ansgari"                   |             |
+  02.08.2019   |   5.000,00 | Bernd, "Fuehrerscheine f. Piet| 20190902.08 | NEU
+               |            | u. Jons im voraus"            |             |
+  02.08.2019   |   5.000,00 | Fabian, "Fuehrerscheine f.    | 20190902.08 | NEU
+               |            | Jantje u. Wiebke im voraus"   |             |
+  20.07.2020   |   2.020,00 | Bernd, "Rest f. Fuehrerschein | 20200803.07 | NEU
+               |            | Ole"                          |             |
+  20.07.2020   |     240,00 | Bettina von Alten, "Wander-   | 20200803.07 | Lebens-
+               |            | reise 2020 fuer Hille u. Klas"|             | fuehrung
+  08.10.2020   |   3.000,00 | Merle Weniger, Hochzeit       | 20201102.10 | bekannt
+  12.10.2020   |  60.000,00 | Jan Trueper, "Darlehen Neben- | 20201102.10 | zurueck
+               |            | kosten Wohnung"; zurueck      | 20210701.06 | 16.06.2021
+  15.02.2022   |   2.300,00 | Ilse-Marie Voss-Pernt,        | 20220301.02 | NEU, wer?
+               |            | "Heizkostenzuschuss"          |             |
+  01.11.2022   |     916,50 | Andrea Trueper, "Auslagen     | 20221101.10 | NEU (Enkel
+               |            | fuer Kais Fuehrerschein"      |             | Hilles)
+  05.09.2023   | 166.111,34 | Fabian, "Rueckzahlung"        | 20231003.09 | Treuhand,
+               |            |                               |             | s. Abschn. 9
+  18.12.2023   |   1.800,00 | 8 Spenden (SOS Kinderdorf,    | 20231231.12 | NEU
+               |            | Krebshilfe, Greenpeace u. a.) |             |
+  -------------+------------+-------------------------------+-------------+-----------
+  Ohne Darlehen und Treuhand: ca. 23.300 EUR. Davon neu: ca. 18.000 EUR.
+
+  Keine Schenkung, nur Erstattungen/Haushalt: Anne Weniger 02.06.2025
+  459,78 "Hemden Klas", 13.06.2025 200,00 "Taschengeld Hille"; Fabian
+  2025 Einkaeufe (38,30 / 37,00 / 27,00 / 296,00); Haushaltshilfe Mehrens.
+
+  BEDEUTUNG
+  - Die Fuehrerschein-Zahlungen an Bernd und Fabian (12.020 EUR) sind fuer
+    die Mandanten unguenstig: Wird hinzugerechnet, Forderung ca. +5.300.
+    Argument dagegen: Gleichbehandlung mit Hilles Enkeln (Enkelfuehrer-
+    scheinkonto, Abschnitt 7; Andrea Trueper 2022), Anstandsschenkung.
+  - Heizkostenzuschuss 2.300 und Spenden: klein, ggf. Anstand.
+  - Auf Nachfrage vollstaendig angeben (§ 1379 BGB).
+
+
+-------------------------------------------------------------------------------
+7. ENKELFUEHRERSCHEIN-KONTO UND HILLES SCHENKUNG 02/2019
+-------------------------------------------------------------------------------
+
+  - Klas zahlte von 07/2010 bis 02/2019 monatlich 200 EUR von seinem
+    comdirect-Konto auf das LzO-Sparkonto "Hille u. Klas Krueger"
+    4587351323 ("Enkelfuehrerscheine"): 104 x 200 = 20.800 EUR.
+    (Reports 20100802.07 bis 20190301.02; ab 03/2019 auf sein eigenes
+    Tagesgeld umgeleitet, "Enkelfuehrerscheine, nachf.")
+  - Eine Einzahlung Hilles ist im comdirect-Konto nicht zu sehen.
+  - 02/2019 aufgeloest (ca. 40.000 EUR); "Hilles 50 %-Anteil" ging als
+    Schenkung je 10.000 EUR an Anne und Jan (201902_hille_schenkung.pdf).
+  - DEUTUNG: Wenn Klas das Konto (fast) allein bespart hat, hat er Hilles
+    Haelfte finanziert: Zuwendung an Hille ca. 10.400 EUR (+ Zinsen).
+    Anrechenbar (§ 1380): Forderung ca. -4.500 EUR. Gleichzeitig spricht
+    das fuer die Fuehrerschein-Zahlungen an Bernd/Fabian 2019/2020 als
+    Ausgleich fuer Klas' Seite (Abschnitt 6).
+
+  NACHFRAGE
+  [ ] LzO-Auszuege 4587351323 (Einzahlungen, Saldo bei Aufloesung).
+
+
+-------------------------------------------------------------------------------
+8. HILLES GELD UEBER KLAS' KONTEN: SPARDA, ZWEITDEPOT, ACKERPACHT
+-------------------------------------------------------------------------------
+
+  ACKERPACHT an Hilles Sparda-Konto, von Klas' comdirect-Girokonto
+    jaehrlich 800 (Mai) + 665 (Nov), 11/2010 - 05/2019; 04.05.2020 zurueck
+    "Konto erloschen" (20200602.05). Summe 12.935 EUR, davon ab 05.02.2016
+    5.195 EUR. 27.04.2012 +250 "Uebertrag fuer Ackerpacht" vom LzO-Konto.
+    DEUTUNG: Die Pacht ging vermutlich auf das Gemeinschaftskonto; Klas
+    leitete den Gegenwert weiter. Dann keine Zuwendung.
+
+  SPARDA HILLE
+    27.05.2010  -4.900,00  an Hille Sparda "SPARANLAGE/HILLE/SPARDA"
+    08.06.2010  +4.900,00  vom LzO "RUECKUEBERTRAG HILLE"   (20100701.06)
+    07.06.2013  +5.000,00  vom LzO "UEBERTRAG SPARDA HILLE" (20130701.06)
+
+  ZWEITDEPOT 102 1282375 (auf Klas' Namen, "gehoert Hille")
+    18.10.2019  -5.000,00  "Uebertrag fuer Stuttgarter Aktienfonds"
+                                                            (20191101.10)
+    07.11.2019  -4.300,00  "von Hilles SPARDA - Guthaben"   (20191203.11)
+    20.02.2020    -220,00  "Uebertrag aufs Verrechnungskonto des
+                            Zweitdepots"                    (20200302.02)
+    02./03.07.2020 +375/-375 DI-Plaza-Ausschuettung "fuer Hille"
+                            durchgeleitet                   (20200803.07)
+    15.-21.07.2022 +29.131,24 vier Eingaenge "Uebertrag comdirect bank"
+                            (Fondsverkauf)                  (20220801.07)
+    15.-25.07.2022 -24.000,00 an LzO: "Teil-Schenkung v. Hille an Jan"
+                            12.057, "an Tochter Anne" 2.943, "Uebertrag
+                            fuer Hilles Schenkung" 9.000    (20220801.07)
+    18.07.2022  -4.500,00  an LzO "Uebertrag auf eigenes Konto"
+    04.11.2022      -7,52  "Kontenausgleich" (Aufloesung)   (20221201.11)
+
+  BEFUND
+  - Die 4.300 EUR von 11/2019 sind laut Buchungstext HILLES Geld (Sparda),
+    nicht Klas' Zuzahlung. Klas' eigene Zuzahlung: 5.000 (+220).
+    In der Berechnung Z3 steht "Zuzahlungen Klas zu Hilles Fonds 2019
+    (9.300)" - richtig waere eher 5.220.
+  - Vom Fondserloes 2022 (29.131) gingen 24.000 in Hilles Schenkung
+    2022, ca. 5.100 blieben bei Klas bzw. gingen aufs Gemeinschaftskonto.
+    Gering, ohne Wirkung.
+
+
+-------------------------------------------------------------------------------
+9. TREUHAND FABIAN - ZAHLUNGSWEG BELEGT
+-------------------------------------------------------------------------------
+
+    10.09.2018  +100.000,00  von "FABIAN JOERG KRUEGER", Text "KLAS KRUEGER
+                             BEKANNT"                         (20181001.09)
+    27.09.2018  -100.001,00  an Fisher-Depot DE60 2004 1111 0131 4814 00,
+                             "Uebertrag auf Verrechnungskonto des Depots"
+                                                              (20181001.09)
+    05.09.2023  -166.111,34  an Fabian, "Rueckzahlung"        (20231003.09)
+
+  BEFUND: Fabians Geld ging binnen 17 Tagen vollstaendig in das Fisher-
+  Depot. Das stuetzt die Treuhand-Notiz (treuhand_fabi.20190131.pdf).
+  Offen bleibt der Abgleich 166.111,34 = 17,35 % des Depotwerts 09/2023.
+
+
+-------------------------------------------------------------------------------
+10. NEU: BAST-BAU GMBH - SPUR ZUM BAUHERRENMODELL 1992 (Punkt 8 a)
+-------------------------------------------------------------------------------
+
+    29.04.2021  +507,64  "Hans-Peter Runkel Quotenausschuettung 25. lfd.
+                         Nr. 3792 IV Bast-Bau GmbH"           (20210503.04)
+
+  BEFUND
+  - Klas war Glaeubiger im Insolvenzverfahren der Bast-Bau GmbH
+    (Insolvenzverwalter Runkel). Die Beteiligung "Bauherren-/Erwerber-
+    gemeinschaft" (FA Duesseldorf, Verluste 1992/93) ist wahrscheinlich
+    ein Bast-Bau-Objekt und ist gescheitert.
+  - Die Forderungsanmeldung im Insolvenzverfahren nennt Betrag und Grund
+    der Forderung - also vermutlich Zeichnungsbetrag und -datum.
+  - Fuer das Anfangsvermoegen 1992: Wert der Beteiligung am 20.11.1992
+    abzueglich Finanzierung. Ein spaeteres Scheitern aendert den Wert 1992
+    nicht, kann aber zeigen, dass sie schon damals wenig wert war.
+
+  NACHFRAGEN
+  [ ] Insolvenzverwalter Runkel (Bast-Bau GmbH): Forderungsanmeldung
+      lfd. Nr. 3792, Tabellenauszug, Az. des Verfahrens.
+  [ ] Klas' Ordner: Schriftverkehr Bast-Bau / Insolvenz.
+
+
+-------------------------------------------------------------------------------
+11. GELDSTROEME MIT DEM GEMEINSCHAFTSKONTO (RISIKO "AUSGLEICH")
+-------------------------------------------------------------------------------
+
+  Summe aller Buchungen zwischen comdirect und LzO 11136090:
+
+    Jahr  | an Klas (+) | an LzO (-) |   netto
+    ------+-------------+------------+----------
+    2001-05 |   217.100 |   -291.788 |  -74.688
+    2006-10 |   206.503 |   -112.919 |  +93.584
+    2011-15 |   117.497 |          0 | +117.497
+    2016-19 |   145.422 |     -3.087 | +142.335
+    2020-24 |    63.204 |    -24.590 |  +38.614
+    ------+-------------+------------+----------
+    gesamt  |   749.726 |   -432.384 | +317.342
+
+    (2016-19 enthaelt 68.000 vom 06.02.2019: Aufloesung von Klas' eigenem
+    Praemiensparkonto 4587150725, Guthaben 53.223,43 lt. 201902_klas_haus_
+    luebeck.pdf, ueberwiesen ueber das Gemeinschaftskonto.)
+
+  Ab ca. 2015 fast monatlich 1.000 - 5.700 EUR "Ubertrag auf Pluskonto"
+  vom Gemeinschaftskonto auf Klas' Tagesgeld.
+
+  BEDEUTUNG
+  - Hilles Seite koennte einen Ausgleich fuer Ueberweisungen vom
+    Gemeinschaftskonto auf Klas' Konto verlangen (§ 430 BGB). Das waere
+    eine Schuld in Klas' Endvermoegen und senkte die Forderung, wuerde
+    aber als eigener Anspruch Hilles gegen den Nachlass geltend gemacht.
+  - Gegenargumente: Klas' VW-Betriebsrente ging NICHT auf das comdirect-
+    Konto, sondern auf das Gemeinschaftskonto - BELEGT fuer 05/06 2025
+    (lzo_konto.11136090.txt): VW AG 3.412,06/Monat (ca. 40.900/Jahr);
+    Hille dort DRV 1.951,82 bzw. 2.024,80 + VBL 946,56 (ca. 35.700/Jahr).
+    Die Uebertraege an Klas ohne Verwendungszweck 2016 - 2024 (133.900,
+    ca. 14.900/Jahr) waren nur gut ein Drittel seiner VW-Rente; 2025 gab
+    es keine mehr. Klas hat netto mehr ins Gemeinschaftskonto gegeben.
+    Zudem trug Klas das Hausgeld der Wohnung Hilles (Abschnitt 5).
+    Ausfuehrlich: pruefung_gemeinschaftskonto.txt.
+  - Weitere Hinweise auf gemeinsames Vermoegen (bekannt): gemeinsames
+    Aktiendepot aufgeloest 04.10.2013 +25.681,23 (20131101.10); "Ueber-
+    trag vom Bundesschuldenkonto" 2012/2013/2017 zusammen 39.224 EUR
+    (20120202.01, 20120301.02, 20120502.04, 20131231.12, 20171201.11).
+    DEUTUNG zu Bundesschuld: Hille hatte 1992 Bundesschatzbriefe (H1,
+    48.000/29.000 DM). Floss Hilles Anfangsvermoegen 2012/13 an Klas,
+    erhoeht das Klas' Zugewinn. Klaeren, wessen Bundesschuldkonto es war.
+
+  NACHFRAGEN
+  [x] LzO 11136090: VW-Betriebsrente Klas und Renten Hilles gehen auf das
+      Gemeinschaftskonto (belegt 05/06 2025, lzo_konto.11136090.txt).
+      Offen nur noch: Hoehe in frueheren Jahren.
+  [ ] Bundesschuldenverwaltung (Finanzagentur): Inhaber des Kontos.
+
+
+-------------------------------------------------------------------------------
+12. SONSTIGE FUNDE (GERING ODER OHNE WIRKUNG)
+-------------------------------------------------------------------------------
+
+  - Darlehen El Hindi 2012/13: -5.000 "Startkapital f. El Hindi" (an LzO,
+    01.10.2012), -2.000 an Ayman El Hindi "Erhoehung des Darlehens"
+    (29.10.2012); zurueck 1.000 + 1.000 + 6.000 (02/04/11.2013).
+    Erledigt.                          (20121001.09 - 20131202.11)
+  - Jan Trueper "HAUSKAUF" 13.12.2012 -11.100, dazu 325 / 175 / 270
+    "Haus Jan" an LzO (12/2012 - 01/2013). Vor 2016, keine Hinzurechnung.
+                                       (20121231.12, 20130201.01)
+  - Erbe Gundula 2009 - 2011: wie in erbschaft_klas_von_gundula.txt;
+    zusaetzlich 03./04.11.2009 +9.500 und +10.000 "Ruecklage Akustik/
+    Statik" vom LzO (Herkunft offen) (20091201.11).
+  - 2016: Kolkmeyer und Delaneau je +602,91 "Grabgestaltung Else Krueger"
+    bzw. "Frais obseques" (Kostenerstattung, 20160704.06).
+  - "Gehalt Klas" 30.06.2014 +2.400 vom LzO (20140702.06).
+  - Unterhalt an Hille, klein: 19.07.2010 500 "zum Leben", 24.03.2022 500
+    "Lebenskosten von Hille", 26.04.2024 300 "zum Leben".
+  - Freistellungsauftrag 1.602 / 2.000 EUR = Ehegattenbetrag (bekannt,
+    bewertung_comdirect_kto\pruefung_gemeinschaftskonto1.txt). Das
+    comdirect-Konto selbst lautet nur auf Klas.
+  - Nach dem Tod: 18.05.2026 +200.000,00 "Uebertrag auf Auszahlungskonto"
+    von einem Konto Klas' (20260601.05) - vermutlich Fisher. Die Abrechnung
+    dieses Verkaufs zeigt die TATSAECHLICHE Steuer und waere die beste
+    Kontrolle der latenten Steuer.
+
+
+-------------------------------------------------------------------------------
+13. ZUSAMMENFASSUNG DER WIRKUNGEN (grob, Planungsvariante)
+-------------------------------------------------------------------------------
+
+  Posten                                      | Wirkung auf Hilles Forderung
+  --------------------------------------------+-----------------------------
+  Genussrechte SK3 im EV/Nachlass (20.000)    | bis ca. +11.250
+  Z2 42.600 statt 55.500 (Variante Z1+Z2)     | ca. +5.600
+  Variante "67.078" -> 42.600                 | ca. +10.700
+  Hausgeld ab 12/2013 als Zuwendung           | je 10.000 ca. -4.400
+  Enkelfuehrerschein-Konto, Hilles Haelfte    | ca. -4.500
+  Hinzurechnung Fuehrerscheine Bernd/Fabian   | ca. +5.300
+  Heizkostenzuschuss, Spenden, Andrea Trueper | zusammen ca. +2.200
+  Z3 Fonds 5.220 statt 9.300                  | gering (Z3 nicht eingerechnet)
+  Kostenrechnungen 2013 (Geschaeftswert Z1)   | offen, je nach Wert
+  Bast-Bau (Anfangsvermoegen 1992)            | offen
+  --------------------------------------------+-----------------------------
+
+  Uebernahme in 25_anwaeltin_berechnung_posten.txt und berechnung_grob
+  steht aus.
+
+
+===============================================================================
+Erstellt 19.12.2026 aus allen 304 Finanzreporten comdirect_kto\*.pdf.
+Keine Rechtsberatung.
+===============================================================================
